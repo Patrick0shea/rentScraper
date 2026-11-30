@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-29T21:17:04+00:00",
+  "run_at": "2026-11-30T01:20:05+00:00",
   "search": {
     "occupants": 4,
     "max_total_monthly_rent_eur": 4000,
@@ -15,17 +15,17 @@
       "detail_pages_fetched": 12,
       "errors": [],
       "message": "160 listings",
-      "duration_s": 93.9
+      "duration_s": 94.2
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 772,
+      "listings": 773,
       "pages_fetched": 17,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "772 listings",
-      "duration_s": 77.1
+      "message": "773 listings",
+      "duration_s": 75.5
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 33,
       "errors": [],
       "message": "53 listings",
-      "duration_s": 163.5
+      "duration_s": 168.3
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 19.0
+      "duration_s": 18.9
     },
     {
       "source": "propertyie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.5
+      "duration_s": 0.2
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.9
+      "duration_s": 0.5
     },
     {
       "source": "roomsforrent",
@@ -90,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.roomsforrent.ie', port=443): Failed to resolve 'www.roomsforrent.ie' ([Errno -2] Name or service not known)\"))",
-      "duration_s": 0.0
+      "duration_s": 0.1
     }
   ],
-  "total_listings": 985,
+  "total_listings": 986,
   "shortlisted": 95,
-  "duplicate_groups": 112,
-  "new": 0,
+  "duplicate_groups": 111,
+  "new": 2,
   "price_changes": 0,
-  "removed": 37,
-  "relisted": 6,
+  "removed": 7,
+  "relisted": 9,
   "contacted_hidden": 0
 }
