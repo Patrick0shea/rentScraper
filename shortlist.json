@@ -18,7 +18,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-10-22",
     "extra": {
       "agent": "Herbert & Lansdowne Estate Agents",
@@ -81,7 +81,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-11-20",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -134,7 +134,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-24T18:56:12+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-11-24",
     "extra": {
       "agent": "Owen Reilly",
@@ -189,7 +189,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T16:55:59+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2021-01-26",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -245,7 +245,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T16:55:59+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-10-09",
     "extra": {
       "agent": "Get Property Estate Agents",
@@ -301,7 +301,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -361,7 +361,7 @@
     "available_from": "2027-01-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -421,7 +421,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-08-10",
     "extra": {
       "agent": "Compass Rock",
@@ -461,40 +461,95 @@
     "tier_label": "3 bed entire property (sofa bed needed)"
   },
   {
-    "source": "spotahome",
-    "source_id": "597205",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/597205",
-    "title": "Bed in a shared room for rent in Phibsborough, Dublin",
-    "rent_monthly_eur": 693.0,
-    "rent_text": "from €693 / month",
-    "address": "Blessington St, D07 C596, Dublin (Phibsborough)",
-    "bedrooms": 16,
+    "source": "housinganywhere",
+    "source_id": "ut1106519",
+    "url": "https://housinganywhere.com/room/ut1106519/ie/Dublin/royal-canal-terrace",
+    "title": "Shared room in Royal Canal Terrace, Dublin",
+    "rent_monthly_eur": 650.0,
+    "rent_text": "€650 /month, incl. some utilities",
+    "address": "Royal Canal Terrace, Dublin",
+    "bedrooms": null,
     "bathrooms": null,
-    "property_type": "Room in shared property",
-    "description": "A Fully Furnished Bed in a shared room in an 8-Bedroom Apartment for rent on Blessington St. The property includes wi-fi, a fully equipped kitchen, an oven, and much more. It is located close to shops and restaurants within walking distance, and you can find transports nearby enabling easy travel into other parts of the city. Important: We haven’t visited this place... yet. We send Homecheckers to visit every apartment on Spotahome, so come back soon for a guided tour plus 360° and HD photos.",
+    "property_type": "Shared room",
+    "description": "Shared room for rent for €650 per month in Dublin, Royal Canal Terrace: Furnished, 1 bedroom(s), Private bathroom, Shared kitchen, WiFi, Student and working professionals.",
     "accommodation": "shared",
-    "latitude": 53.3564,
-    "longitude": -6.26852,
+    "latitude": 53.35582,
+    "longitude": -6.27373,
+    "coords_approximate": false,
+    "available_from": null,
+    "available_to": null,
+    "date_found": "2026-11-16T14:07:04+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "10 m²",
+      "availability_text": "Available now"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 4.07,
+      "Dogpatch Labs": 1.79
+    },
+    "total_monthly_for_group_eur": 2600.0,
+    "cost_per_person_eur": 650.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [
+      "Dates not stated in search data – check availability for Jan–May 2027 on the site"
+    ],
+    "notes": [
+      "Price is per room – 4 rooms needed (assumes same price each)",
+      "Relisted (was removed 2026-12-01)",
+      "Also advertised on: spotahome"
+    ],
+    "score": 58.5,
+    "duplicate_group": "c6b7d04ba8",
+    "duplicate_urls": [
+      "https://www.spotahome.com/dublin/for-rent:residences/997646",
+      "https://www.spotahome.com/dublin/for-rent:residences/997647",
+      "https://www.spotahome.com/dublin/for-rent:residences/997648",
+      "https://housinganywhere.com/room/ut1221652/ie/Dublin/royal-canal-terrace?page=3",
+      "https://housinganywhere.com/room/ut880859/ie/Dublin/royal-canal-terrace?page=3"
+    ],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 4,
+    "uid": "housinganywhere:ut1106519",
+    "tier_label": "Shared accommodation"
+  },
+  {
+    "source": "housinganywhere",
+    "source_id": "ut1199468",
+    "url": "https://housinganywhere.com/room/ut1199468/ie/Dublin/blessington-street?page=5",
+    "title": "Shared room in Blessington Street, Dublin",
+    "rent_monthly_eur": 693.0,
+    "rent_text": "€693 /month, incl. some utilities",
+    "address": "Blessington Street, Dublin",
+    "bedrooms": null,
+    "bathrooms": null,
+    "property_type": "Shared room",
+    "description": "Shared room for rent for €693 per month in Dublin, Blessington Street: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
+    "accommodation": "shared",
+    "latitude": 53.35641,
+    "longitude": -6.26609,
     "coords_approximate": false,
     "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
-      "bills_included": "some",
-      "capacity": null,
-      "allows_permanent_contract": false,
-      "verified": true,
-      "price_is_from": true,
-      "flat_bedrooms": 16,
-      "bed_in_shared_room": true
+      "size": "10 m²",
+      "availability_text": "Available from 8 January 2027"
     },
-    "area": "Dublin 7",
+    "area": null,
     "area_priority": 0,
     "distances_km": {
-      "AWS Ballsbridge": 3.88,
-      "Dogpatch Labs": 1.53
+      "AWS Ballsbridge": 3.78,
+      "Dogpatch Labs": 1.4
     },
     "total_monthly_for_group_eur": 2772.0,
     "cost_per_person_eur": 693.0,
@@ -503,17 +558,19 @@
     "availability_flags": [],
     "notes": [
       "Price is per room – 4 rooms needed (assumes same price each)",
-      "This is a bed in a shared bedroom",
-      "Spotahome shows a 'from' price; actual price can depend on dates",
-      "16 near-identical adverts merged"
+      "Relisted (was removed 2026-11-20)",
+      "Also advertised on: spotahome"
     ],
-    "score": 56.4,
-    "duplicate_group": "9e454895d5",
+    "score": 56.8,
+    "duplicate_group": "4dbce57773",
     "duplicate_urls": [
+      "https://www.spotahome.com/dublin/for-rent:rooms/597205",
       "https://www.spotahome.com/dublin/for-rent:rooms/608344",
       "https://www.spotahome.com/dublin/for-rent:rooms/608345",
       "https://www.spotahome.com/dublin/for-rent:rooms/609713",
       "https://www.spotahome.com/dublin/for-rent:rooms/610046",
+      "https://housinganywhere.com/room/ut1148118/ie/Dublin/blessington-street?page=6",
+      "https://housinganywhere.com/room/ut1106702/ie/Dublin/blessington-street?page=6",
       "https://www.spotahome.com/dublin/for-rent:rooms/597207",
       "https://www.spotahome.com/dublin/for-rent:rooms/609717",
       "https://www.spotahome.com/dublin/for-rent:rooms/597204",
@@ -531,7 +588,7 @@
     "is_new": false,
     "contacted": false,
     "occupants": 4,
-    "uid": "spotahome:597205",
+    "uid": "housinganywhere:ut1199468",
     "tier_label": "Shared accommodation"
   },
   {
@@ -553,7 +610,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -614,7 +671,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -668,7 +725,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-11-16",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -730,7 +787,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -797,7 +854,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-10-30",
     "extra": {
       "agent": "Owen Reilly",
@@ -854,7 +911,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2025-11-14",
     "extra": {
       "agent": "Compass Rock",
@@ -912,7 +969,7 @@
     "available_from": "2026-12-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -938,11 +995,12 @@
       "Price is per room – 4 rooms needed (assumes same price each)",
       "This is a bed in a shared bedroom",
       "Spotahome shows a 'from' price; actual price can depend on dates",
-      "2 near-identical adverts merged"
+      "Also advertised on: housinganywhere"
     ],
     "score": 53.4,
-    "duplicate_group": "2518b173e2",
+    "duplicate_group": "1440e55870",
     "duplicate_urls": [
+      "https://housinganywhere.com/room/ut1274939/ie/Dublin/blessington-street?page=7",
       "https://www.spotahome.com/dublin/for-rent:rooms/609697"
     ],
     "status": "active",
@@ -972,7 +1030,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-10-15",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1040,7 +1098,7 @@
     "available_from": "2027-02-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1097,7 +1155,7 @@
     "available_from": "2027-01-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1159,7 +1217,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2026-10-15",
     "extra": {
       "agent": "MOVEHOME ESTATE AGENTS",
@@ -1216,7 +1274,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1276,7 +1334,7 @@
     "available_from": "2027-01-11",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1341,7 +1399,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1399,7 +1457,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1438,8 +1496,8 @@
   },
   {
     "source": "housinganywhere",
-    "source_id": "ut1618937",
-    "url": "https://housinganywhere.com/room/ut1618937/ie/Dublin/shanard-road?page=3",
+    "source_id": "ut1618935",
+    "url": "https://housinganywhere.com/room/ut1618935/ie/Dublin/shanard-road",
     "title": "Shared room in Shanard Road, Dublin",
     "rent_monthly_eur": 650.0,
     "rent_text": "€650 /month, incl. some utilities",
@@ -1454,8 +1512,8 @@
     "coords_approximate": false,
     "available_from": "2027-01-12",
     "available_to": null,
-    "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_found": "2026-11-26T02:12:39+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "13 m²",
@@ -1473,17 +1531,21 @@
     "within_budget": true,
     "availability_flags": [],
     "notes": [
-      "Price is per room – 4 rooms needed (assumes same price each)"
+      "Price is per room – 4 rooms needed (assumes same price each)",
+      "Relisted (was removed 2026-12-01)",
+      "2 near-identical adverts merged"
     ],
     "score": 47.1,
-    "duplicate_group": null,
-    "duplicate_urls": [],
+    "duplicate_group": "e0489b891b",
+    "duplicate_urls": [
+      "https://housinganywhere.com/room/ut1618937/ie/Dublin/shanard-road?page=3"
+    ],
     "status": "active",
     "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 4,
-    "uid": "housinganywhere:ut1618937",
+    "uid": "housinganywhere:ut1618935",
     "tier_label": "Shared accommodation"
   },
   {
@@ -1505,7 +1567,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1536,7 +1598,7 @@
       "Also advertised on: housinganywhere"
     ],
     "score": 47.1,
-    "duplicate_group": "cdd7b37b44",
+    "duplicate_group": "d9246263f7",
     "duplicate_urls": [
       "https://www.spotahome.com/dublin/for-rent:residences/997652",
       "https://www.spotahome.com/dublin/for-rent:residences/997642",
@@ -1545,8 +1607,7 @@
       "https://www.spotahome.com/dublin/for-rent:residences/997649",
       "https://www.spotahome.com/dublin/for-rent:residences/997650",
       "https://www.spotahome.com/dublin/for-rent:residences/997651",
-      "https://housinganywhere.com/room/ut1374930/ie/Dublin/royal-canal-terrace?page=2",
-      "https://housinganywhere.com/room/ut1370224/ie/Dublin/royal-canal-terrace?page=2",
+      "https://housinganywhere.com/room/ut1375191/ie/Dublin/royal-canal-terrace?page=6",
       "https://housinganywhere.com/room/ut1370621/ie/Dublin/royal-canal-terrace?page=6",
       "https://housinganywhere.com/room/ut1370101/ie/Dublin/royal-canal-terrace?page=6"
     ],
@@ -1577,7 +1638,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1634,7 +1695,7 @@
     "available_from": "2027-01-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1694,7 +1755,7 @@
     "available_from": "2027-03-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -1757,7 +1818,7 @@
     "available_from": "2027-02-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1820,7 +1881,7 @@
     "available_from": "2026-12-21",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -1881,7 +1942,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1941,7 +2002,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -1995,7 +2056,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -2049,7 +2110,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2105,7 +2166,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -2126,7 +2187,6 @@
     ],
     "notes": [
       "Price is per room – 4 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-11-20)",
       "3 near-identical adverts merged"
     ],
     "score": 43.6,
@@ -2162,7 +2222,7 @@
     "available_from": "2026-12-02",
     "available_to": null,
     "date_found": "2026-11-27T21:57:41+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -2222,7 +2282,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -2266,59 +2326,6 @@
     "tier_label": "Shared accommodation"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1427592",
-    "url": "https://housinganywhere.com/room/ut1427592/ie/Dublin/royal-canal-terrace?page=6",
-    "title": "Shared room in Royal Canal Terrace, Dublin",
-    "rent_monthly_eur": 780.0,
-    "rent_text": "€780 /month, incl. some utilities",
-    "address": "Royal Canal Terrace, Dublin",
-    "bedrooms": null,
-    "bathrooms": null,
-    "property_type": "Shared room",
-    "description": "Shared room for rent for €780 per month in Dublin, Royal Canal Terrace: Furnished, 1 bedroom(s), Private bathroom, Shared kitchen, WiFi, Student and working professionals.",
-    "accommodation": "shared",
-    "latitude": 53.35582,
-    "longitude": -6.27373,
-    "coords_approximate": false,
-    "available_from": "2027-03-11",
-    "available_to": null,
-    "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "10 m²",
-      "availability_text": "Available from 11 March 2027"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 4.07,
-      "Dogpatch Labs": 1.79
-    },
-    "total_monthly_for_group_eur": 3120.0,
-    "cost_per_person_eur": 780.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 11 Mar 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 4 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-11-26)"
-    ],
-    "score": 41.4,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 4,
-    "uid": "housinganywhere:ut1427592",
-    "tier_label": "Shared accommodation"
-  },
-  {
     "source": "spotahome",
     "source_id": "1560276",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/1560276",
@@ -2337,7 +2344,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2394,7 +2401,7 @@
     "available_from": "2027-01-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -2449,7 +2456,7 @@
     "available_from": "2027-03-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2508,7 +2515,7 @@
     "available_from": "2027-02-09",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2567,7 +2574,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2628,7 +2635,7 @@
     "available_from": "2026-12-02",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2688,7 +2695,7 @@
     "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2743,7 +2750,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2798,7 +2805,7 @@
     "available_from": "2026-12-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2853,7 +2860,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2908,7 +2915,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2965,7 +2972,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:50:27+00:00",
+    "date_scraped": "2026-12-01T08:57:52+00:00",
     "listed_on": "2021-10-16",
     "extra": {
       "agent": "Greystar Europe",
@@ -3023,7 +3030,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
@@ -3079,7 +3086,7 @@
     "available_from": "2027-01-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3141,7 +3148,7 @@
     "available_from": "2026-12-21",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3181,7 +3188,7 @@
   {
     "source": "housinganywhere",
     "source_id": "ut712109",
-    "url": "https://housinganywhere.com/room/ut712109/ie/Dublin/killester-park?page=6",
+    "url": "https://housinganywhere.com/room/ut712109/ie/Dublin/killester-park?page=5",
     "title": "Private room in Killester Park, Dublin",
     "rent_monthly_eur": 900.0,
     "rent_text": "€900 /month, incl. utilities",
@@ -3197,7 +3204,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -3215,8 +3222,7 @@
     "within_budget": true,
     "availability_flags": [],
     "notes": [
-      "Price is per room – 4 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-11-17)"
+      "Price is per room – 4 rooms needed (assumes same price each)"
     ],
     "score": 33.6,
     "duplicate_group": null,
@@ -3227,6 +3233,59 @@
     "contacted": false,
     "occupants": 4,
     "uid": "housinganywhere:ut712109",
+    "tier_label": "Shared accommodation"
+  },
+  {
+    "source": "housinganywhere",
+    "source_id": "ut1460397",
+    "url": "https://housinganywhere.com/room/ut1460397/ie/Dublin/royal-canal-terrace?page=7",
+    "title": "Private room in Royal Canal Terrace, Dublin",
+    "rent_monthly_eur": 895.0,
+    "rent_text": "€895 /month, incl. some utilities",
+    "address": "Royal Canal Terrace, Dublin",
+    "bedrooms": null,
+    "bathrooms": null,
+    "property_type": "Private room",
+    "description": "Private room for rent for €895 per month in Dublin, Royal Canal Terrace: Furnished, 1 bedroom(s), Private bathroom, Shared kitchen, WiFi, Student and working professionals.",
+    "accommodation": "shared",
+    "latitude": 53.35582,
+    "longitude": -6.27373,
+    "coords_approximate": false,
+    "available_from": "2027-03-22",
+    "available_to": null,
+    "date_found": "2026-11-17T02:28:55+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "5 m²",
+      "availability_text": "Available from 22 March 2027"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 4.07,
+      "Dogpatch Labs": 1.79
+    },
+    "total_monthly_for_group_eur": 3580.0,
+    "cost_per_person_eur": 895.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [
+      "Available only from 22 Mar 2027 (after 01 Jan 2027)"
+    ],
+    "notes": [
+      "Price is per room – 4 rooms needed (assumes same price each)",
+      "Relisted (was removed 2026-12-01)"
+    ],
+    "score": 33.3,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 4,
+    "uid": "housinganywhere:ut1460397",
     "tier_label": "Shared accommodation"
   },
   {
@@ -3248,7 +3307,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3304,7 +3363,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3361,7 +3420,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3416,7 +3475,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3473,7 +3532,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3535,7 +3594,7 @@
     "available_from": "2026-12-20",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3595,7 +3654,7 @@
     "available_from": "2027-04-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3652,7 +3711,7 @@
     "available_from": "2027-01-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3709,7 +3768,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3766,7 +3825,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3825,7 +3884,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -3846,7 +3905,6 @@
     ],
     "notes": [
       "Price is per room – 4 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-11-20)",
       "Also advertised on: spotahome"
     ],
     "score": 30.4,
@@ -3881,7 +3939,7 @@
     "available_from": "2027-02-25",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3941,7 +3999,7 @@
     "available_from": "2026-12-02",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3965,12 +4023,13 @@
     "notes": [
       "Price is per room – 4 rooms needed (assumes same price each)",
       "Spotahome shows a 'from' price; actual price can depend on dates",
-      "2 near-identical adverts merged"
+      "Also advertised on: housinganywhere"
     ],
     "score": 29.0,
-    "duplicate_group": "1d85c05437",
+    "duplicate_group": "f928a55760",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/1757501"
+      "https://www.spotahome.com/dublin/for-rent:rooms/1757501",
+      "https://housinganywhere.com/room/ut1754359/ie/Beaumont/shanowen-drive?page=7"
     ],
     "status": "active",
     "price_change": null,
@@ -3999,7 +4058,7 @@
     "available_from": "2026-12-24",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4061,7 +4120,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4118,7 +4177,7 @@
     "available_from": "2027-04-11",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4183,7 +4242,7 @@
     "available_from": "2026-12-21",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4240,7 +4299,7 @@
     "available_from": "2027-02-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4300,7 +4359,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-21T20:05:29+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4365,7 +4424,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4423,7 +4482,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4483,7 +4542,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4540,7 +4599,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4579,58 +4638,6 @@
     "tier_label": "Shared accommodation"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1349846",
-    "url": "https://housinganywhere.com/room/ut1349846/ie/Dublin/shanard-road",
-    "title": "Private room in Shanard Road, Dublin",
-    "rent_monthly_eur": 823.0,
-    "rent_text": "€823 /month, incl. some utilities",
-    "address": "Shanard Road, Dublin",
-    "bedrooms": null,
-    "bathrooms": null,
-    "property_type": "Private room",
-    "description": "Private room for rent for €823 per month in Dublin, Shanard Road: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
-    "accommodation": "shared",
-    "latitude": 53.3908289,
-    "longitude": -6.2582869,
-    "coords_approximate": false,
-    "available_from": "2027-03-02",
-    "available_to": null,
-    "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "10 m²",
-      "availability_text": "Available from 2 March 2027"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 7.05,
-      "Dogpatch Labs": 4.73
-    },
-    "total_monthly_for_group_eur": 3292.0,
-    "cost_per_person_eur": 823.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 02 Mar 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 4 rooms needed (assumes same price each)"
-    ],
-    "score": 27.0,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 4,
-    "uid": "housinganywhere:ut1349846",
-    "tier_label": "Shared accommodation"
-  },
-  {
     "source": "spotahome",
     "source_id": "267500",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/267500",
@@ -4649,7 +4656,7 @@
     "available_from": "2027-04-30",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4706,7 +4713,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4768,7 +4775,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4825,7 +4832,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4886,7 +4893,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4943,7 +4950,7 @@
     "available_from": "2027-02-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4982,6 +4989,59 @@
     "tier_label": "Shared accommodation"
   },
   {
+    "source": "housinganywhere",
+    "source_id": "ut1527265",
+    "url": "https://housinganywhere.com/room/ut1527265/ie/Dublin/killary-grove?page=7",
+    "title": "Private room in Killary Grove, Dublin",
+    "rent_monthly_eur": 780.0,
+    "rent_text": "€780 /month, incl. utilities",
+    "address": "Killary Grove, Dublin",
+    "bedrooms": null,
+    "bathrooms": null,
+    "property_type": "Private room",
+    "description": "Private room for rent for €780 per month in Dublin, Killary Grove: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
+    "accommodation": "shared",
+    "latitude": 53.39459,
+    "longitude": -6.16599,
+    "coords_approximate": false,
+    "available_from": "2027-05-01",
+    "available_to": null,
+    "date_found": "2026-11-23T19:17:00+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "10 m²",
+      "availability_text": "Available from 1 May 2027"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 8.42,
+      "Dogpatch Labs": 7.54
+    },
+    "total_monthly_for_group_eur": 3120.0,
+    "cost_per_person_eur": 780.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [
+      "Available only from 01 May 2027 (after 01 Jan 2027)"
+    ],
+    "notes": [
+      "Price is per room – 4 rooms needed (assumes same price each)",
+      "Relisted (was removed 2026-11-25)"
+    ],
+    "score": 22.0,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 4,
+    "uid": "housinganywhere:ut1527265",
+    "tier_label": "Shared accommodation"
+  },
+  {
     "source": "spotahome",
     "source_id": "983942",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/983942",
@@ -5000,7 +5060,7 @@
     "available_from": "2027-04-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5061,7 +5121,7 @@
     "available_from": "2027-04-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -5081,8 +5141,7 @@
       "Available only from 06 Apr 2027 (after 01 Jan 2027)"
     ],
     "notes": [
-      "Price is per room – 4 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-11-20)"
+      "Price is per room – 4 rooms needed (assumes same price each)"
     ],
     "score": 21.6,
     "duplicate_group": null,
@@ -5114,7 +5173,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
@@ -5164,7 +5223,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5222,7 +5281,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5282,7 +5341,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5341,7 +5400,7 @@
     "available_from": "2026-12-26",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5396,7 +5455,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5453,7 +5512,7 @@
     "available_from": "2026-12-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -5509,7 +5568,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-01T03:52:01+00:00",
+    "date_scraped": "2026-12-01T08:59:28+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5551,48 +5610,47 @@
   },
   {
     "source": "housinganywhere",
-    "source_id": "ut1618579",
-    "url": "https://housinganywhere.com/room/ut1618579/ie/Dublin/blackhorse-avenue?page=7",
-    "title": "Private room in Blackhorse Avenue, Dublin",
-    "rent_monthly_eur": 1100.0,
-    "rent_text": "€1100 - €1200 /month, incl. utilities",
-    "address": "Blackhorse Avenue, Dublin",
+    "source_id": "ut1225998",
+    "url": "https://housinganywhere.com/room/ut1225998/ie/Dublin/bracken-hill?page=7",
+    "title": "Private room in Bracken Hill, Dublin",
+    "rent_monthly_eur": 950.0,
+    "rent_text": "€950 /month, incl. utilities",
+    "address": "Bracken Hill, Dublin",
     "bedrooms": null,
     "bathrooms": null,
     "property_type": "Private room",
-    "description": "Private room for rent for €1100 per month in Dublin, Blackhorse Avenue: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
+    "description": "Private room for rent for €950 per month in Dublin, Bracken Hill: Furnished, 1 bedroom(s), Private bathroom, Shared kitchen, WiFi, Students only.",
     "accommodation": "shared",
-    "latitude": 53.363993,
-    "longitude": -6.3164549,
+    "latitude": 53.27062,
+    "longitude": -6.23813,
     "coords_approximate": false,
-    "available_from": "2027-05-01",
+    "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-01T03:53:14+00:00",
+    "date_scraped": "2026-12-01T09:00:43+00:00",
     "listed_on": null,
     "extra": {
-      "size": "17 m²",
-      "availability_text": "Available from 1 May 2027"
+      "size": "18 m²",
+      "availability_text": "Available from 1 March 2027"
     },
     "area": null,
     "area_priority": 0,
     "distances_km": {
-      "AWS Ballsbridge": 6.84,
-      "Dogpatch Labs": 4.76
+      "AWS Ballsbridge": 6.58,
+      "Dogpatch Labs": 8.7
     },
-    "total_monthly_for_group_eur": 4400.0,
-    "cost_per_person_eur": 1100.0,
+    "total_monthly_for_group_eur": 3800.0,
+    "cost_per_person_eur": 950.0,
     "tier": 3,
     "within_budget": true,
     "availability_flags": [
-      "Available only from 01 May 2027 (after 01 Jan 2027)"
+      "Available only from 01 Mar 2027 (after 01 Jan 2027)"
     ],
     "notes": [
       "Price is per room – 4 rooms needed (assumes same price each)",
-      "Above the €4,000 target by about €400/month (within the stretch budget)",
-      "Relisted (was removed 2026-11-29)"
+      "Relisted (was removed 2026-11-28)"
     ],
-    "score": 8.0,
+    "score": 11.4,
     "duplicate_group": null,
     "duplicate_urls": [],
     "status": "active",
@@ -5600,7 +5658,7 @@
     "is_new": false,
     "contacted": false,
     "occupants": 4,
-    "uid": "housinganywhere:ut1618579",
+    "uid": "housinganywhere:ut1225998",
     "tier_label": "Shared accommodation"
   }
 ]
