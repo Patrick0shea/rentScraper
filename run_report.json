@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-01T08:57:52+00:00",
+  "run_at": "2026-12-02T04:35:15+00:00",
   "search": {
     "occupants": 4,
     "max_total_monthly_rent_eur": 4000,
@@ -10,32 +10,32 @@
     {
       "source": "myhome",
       "status": "ok",
-      "listings": 165,
+      "listings": 170,
       "pages_fetched": 11,
       "detail_pages_fetched": 12,
       "errors": [],
-      "message": "165 listings",
-      "duration_s": 95.9
+      "message": "170 listings",
+      "duration_s": 96.2
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 774,
+      "listings": 788,
       "pages_fetched": 17,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "774 listings",
-      "duration_s": 75.2
+      "message": "788 listings",
+      "duration_s": 77.3
     },
     {
       "source": "housinganywhere",
       "status": "ok",
-      "listings": 64,
-      "pages_fetched": 8,
-      "detail_pages_fetched": 39,
+      "listings": 56,
+      "pages_fetched": 7,
+      "detail_pages_fetched": 33,
       "errors": [],
-      "message": "64 listings",
-      "duration_s": 200.0
+      "message": "56 listings",
+      "duration_s": 164.6
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 16.7
+      "duration_s": 18.8
     },
     {
       "source": "propertyie",
@@ -60,7 +60,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.1
+      "duration_s": 0.2
     },
     {
       "source": "rentie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.3
+      "duration_s": 0.2
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.4
+      "duration_s": 0.5
     },
     {
       "source": "roomsforrent",
@@ -90,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.roomsforrent.ie', port=443): Failed to resolve 'www.roomsforrent.ie' ([Errno -2] Name or service not known)\"))",
-      "duration_s": 0.0
+      "duration_s": 0.1
     }
   ],
-  "total_listings": 1003,
-  "shortlisted": 97,
+  "total_listings": 1014,
+  "shortlisted": 93,
   "duplicate_groups": 114,
-  "new": 3,
-  "price_changes": 0,
-  "removed": 45,
-  "relisted": 15,
+  "new": 26,
+  "price_changes": 4,
+  "removed": 9,
+  "relisted": 23,
   "contacted_hidden": 0
 }
