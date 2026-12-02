@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-02T04:35:15+00:00",
+  "run_at": "2026-12-02T11:47:43+00:00",
   "search": {
     "occupants": 4,
     "max_total_monthly_rent_eur": 4000,
@@ -10,22 +10,22 @@
     {
       "source": "myhome",
       "status": "ok",
-      "listings": 170,
+      "listings": 169,
       "pages_fetched": 11,
       "detail_pages_fetched": 12,
       "errors": [],
-      "message": "170 listings",
-      "duration_s": 96.2
+      "message": "169 listings",
+      "duration_s": 96.0
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 788,
+      "listings": 802,
       "pages_fetched": 17,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "788 listings",
-      "duration_s": 77.3
+      "message": "802 listings",
+      "duration_s": 99.6
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 33,
       "errors": [],
       "message": "56 listings",
-      "duration_s": 164.6
+      "duration_s": 168.7
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 18.8
+      "duration_s": 16.0
     },
     {
       "source": "propertyie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.1
     },
     {
       "source": "letie",
@@ -90,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.roomsforrent.ie', port=443): Failed to resolve 'www.roomsforrent.ie' ([Errno -2] Name or service not known)\"))",
-      "duration_s": 0.1
+      "duration_s": 0.2
     }
   ],
-  "total_listings": 1014,
+  "total_listings": 1027,
   "shortlisted": 93,
   "duplicate_groups": 114,
-  "new": 26,
-  "price_changes": 4,
-  "removed": 9,
-  "relisted": 23,
+  "new": 21,
+  "price_changes": 1,
+  "removed": 49,
+  "relisted": 8,
   "contacted_hidden": 0
 }
