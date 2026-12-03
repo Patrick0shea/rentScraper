@@ -18,7 +18,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2020-11-19",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -57,6 +57,126 @@
   },
   {
     "source": "myhome",
+    "source_id": "5031496",
+    "url": "https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496",
+    "title": "2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4",
+    "rent_monthly_eur": 2450.0,
+    "rent_text": "€2,450 / month",
+    "address": "Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "property_type": "Apartment",
+    "description": "**Available Immediately** **Fully furnished** Sherry FitzGerald Lettings presents this lovely two bedroom (double and single), one bathroom ground floor apartment, extending to approx. 54sqm located in the sought after area of Ballsbridge. Accommodation in brief consists of an entrance hallway, an open style kitchen and a living/dining room. The kitchen is fully fitted with a fridge/freezer, 4 ring hob, oven, microwave, washing machine and dryer. Both bedrooms are equipped with fitted wardrobes and the master bedroom has access to the outdoor patio. Bathroom fitted with a stand up bath shower. Viewing is a must. **Professionally Managed by Sherry Fitzgerald Lettings**\n\nBER: C3",
+    "accommodation": "entire",
+    "latitude": 53.33734130859375,
+    "longitude": -6.237209796905518,
+    "coords_approximate": false,
+    "available_from": null,
+    "available_to": null,
+    "date_found": "2026-11-16T14:07:04+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
+    "listed_on": "2026-10-01",
+    "extra": {
+      "agent": "Sherry FitzGerald Lettings Sheehy",
+      "private_landlord": false,
+      "size_m2": 54,
+      "sale_agreed_or_let": false,
+      "locality": "Ballsbridge",
+      "features": [
+        "Furnished",
+        "Central Heating",
+        "Washing Machine",
+        "Dryer",
+        "Dishwasher",
+        "Microwave"
+      ],
+      "site_price_change": "-€150.00 6th Nov 26"
+    },
+    "area": "Ballsbridge (Dublin 4)",
+    "area_priority": 3,
+    "distances_km": {
+      "AWS Ballsbridge": 0.95,
+      "Dogpatch Labs": 1.5
+    },
+    "total_monthly_for_group_eur": 2450.0,
+    "cost_per_person_eur": 816.67,
+    "tier": 2,
+    "within_budget": true,
+    "availability_flags": [
+      "Available now – landlord may expect rent from before January"
+    ],
+    "notes": [
+      "2 bed – one person needs the sofa bed / couch; check the living room suits"
+    ],
+    "score": 69.0,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": "€2,600 → €2,450 (−€150)",
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "myhome:5031496",
+    "tier_label": "2 bed entire property (sofa bed needed)"
+  },
+  {
+    "source": "myhome",
+    "source_id": "5043853",
+    "url": "https://www.myhome.ie/rentals/brochure/40-spencer-house-custom-house-square-dublin-1/5043853",
+    "title": "2 beds Apartment – 40 Spencer House, Custom House Square, Dublin 1",
+    "rent_monthly_eur": 2500.0,
+    "rent_text": "€2,500 / month",
+    "address": "40 Spencer House, Custom House Square, Dublin 1, D01 Y303",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "property_type": "Apartment",
+    "description": "Available now.\n\nGet-let is delighted to offer this spacious and bright two bed, one bath third floor apartment to the market. Located in the heart of the IFSC, Custom House Square is one of the most well established and sought-after developments in the area. It is a secure and a gated development with communal gardens and courtyard. \n\nThe accommodation briefly comprises of an entrance hall, a large light filled open plan living/dining room, a kitchen with all mod cons, two good sized double bedrooms with built in wardrobes and a main bathroom. There is a large balcony which can be accessed from both the living room and one of the bedrooms. As the apartment is located on the third floor there is next to no noise pollution. The convenience of the location cannot be overstated having every conceivable amenity within walking distance.\n\nThe apartment is served by a wide-ranging public transport network including trains and DART from Connolly Station, Dublin Bus services and the Mayor Square LUAS stop is opposite the development.\n\nTo register your interest please email Emma Raleigh of Get Let by clicking on `Email Advertiser` to the right of this advertisement. Please submit a brief application with how many people it is for and when you wish to move home. All viewings shall be private, Get Let does not do group viewings. Private viewings shall take place by appointment only.\n\nGet Let is a subsidiary of Get Property Limited, PSRA number 002324.\n\nNotice\nAll photographs are provided for guidance only.\n\nBER: D<br>BER No: 101755676<br>Energy Performance Indicator: 238.45 kWh/m2/yr\n\nEmma Raleigh",
+    "accommodation": "entire",
+    "latitude": 53.34992218017578,
+    "longitude": -6.244928359985352,
+    "coords_approximate": false,
+    "available_from": null,
+    "available_to": null,
+    "date_found": "2026-12-03T15:52:06+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
+    "listed_on": "2026-12-03",
+    "extra": {
+      "agent": "Get Property Estate Agents",
+      "private_landlord": false,
+      "size_m2": 0,
+      "sale_agreed_or_let": false,
+      "eircode": "D01 Y303",
+      "locality": "Dublin 1"
+    },
+    "area": "Custom House (Dublin 1)",
+    "area_priority": 3,
+    "distances_km": {
+      "AWS Ballsbridge": 2.44,
+      "Dogpatch Labs": 0.34
+    },
+    "total_monthly_for_group_eur": 2500.0,
+    "cost_per_person_eur": 833.33,
+    "tier": 2,
+    "within_budget": true,
+    "availability_flags": [
+      "Available now – landlord may expect rent from before January"
+    ],
+    "notes": [
+      "2 bed – one person needs the sofa bed / couch; check the living room suits"
+    ],
+    "score": 67.6,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": true,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "myhome:5043853",
+    "tier_label": "2 bed entire property (sofa bed needed)"
+  },
+  {
+    "source": "myhome",
     "source_id": "5043453",
     "url": "https://www.myhome.ie/rentals/brochure/6-barrow-house-custom-house-square-ifsc-dublin-1-dublin-1-dublin/5043453",
     "title": "2 beds Apartment – 6 Barrow House Custom House Square IFSC Dublin 1, Dublin 1, Dublin",
@@ -74,7 +194,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-02T04:35:15+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-12-01",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -117,6 +237,62 @@
   },
   {
     "source": "myhome",
+    "source_id": "5043409",
+    "url": "https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409",
+    "title": "2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Grand Canal Dk, Dublin 4, D04XR44",
+    "rent_monthly_eur": 2425.0,
+    "rent_text": "€2,425 / month",
+    "address": "Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Grand Canal Dk, Dublin 4, D04XR44",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "property_type": "Apartment",
+    "description": "A lovely, bright and spacious two-bedroom, one-bathroom apartment in Dublin 4. The apartment comes fully furnished and has everything you need to feel comfortable at home from the first day. The walls have also been freshly painted, giving the place a nice, fresh feel.\r\n\r\nThe location is a big plus, especially if you work in the area. Google’s offices are nearby, along with plenty of other businesses and offices, making it a really convenient place to live if you work in tech or in one of the surrounding companies. There are also cafés, restaurants, shops and good transport links close by.\r\n\r\nThe apartment has been rented for a long time and will be available from January 15th.\r\n\r\nA comfortable, well-located home in a great part of Dublin.",
+    "accommodation": "entire",
+    "latitude": 53.3395,
+    "longitude": -6.238,
+    "coords_approximate": true,
+    "available_from": null,
+    "available_to": null,
+    "date_found": "2026-12-02T15:38:04+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
+    "listed_on": "2026-12-03",
+    "extra": {
+      "agent": "MyHome.ie Users",
+      "private_landlord": true,
+      "size_m2": 70,
+      "sale_agreed_or_let": false,
+      "eircode": "D04XR44",
+      "locality": "Grand Canal Dk"
+    },
+    "area": "Grand Canal Dk (Dublin 4)",
+    "area_priority": 3,
+    "distances_km": {
+      "AWS Ballsbridge": 1.19,
+      "Dogpatch Labs": 1.27
+    },
+    "total_monthly_for_group_eur": 2425.0,
+    "cost_per_person_eur": 808.33,
+    "tier": 2,
+    "within_budget": true,
+    "availability_flags": [
+      "Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord"
+    ],
+    "notes": [
+      "2 bed – one person needs the sofa bed / couch; check the living room suits"
+    ],
+    "score": 67.3,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": "€2,525 → €2,425 (−€100)",
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "myhome:5043409",
+    "tier_label": "2 bed entire property (sofa bed needed)"
+  },
+  {
+    "source": "myhome",
     "source_id": "5042215",
     "url": "https://www.myhome.ie/rentals/brochure/buckingham-street-lower-amiens-street-dublin-1-dublin-1-dublin/5042215",
     "title": "2 beds Apartment – Buckingham Street Lower Amiens Street Dublin 1 , Dublin 1, Dublin",
@@ -134,7 +310,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-20",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -199,7 +375,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-20",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -247,62 +423,6 @@
   },
   {
     "source": "myhome",
-    "source_id": "5043409",
-    "url": "https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409",
-    "title": "2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Grand Canal Dk, Dublin 4, D04XR44",
-    "rent_monthly_eur": 2525.0,
-    "rent_text": "€2,525 / month",
-    "address": "Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Grand Canal Dk, Dublin 4, D04XR44",
-    "bedrooms": 2,
-    "bathrooms": 1,
-    "property_type": "Apartment",
-    "description": "A lovely, bright and spacious two-bedroom, one-bathroom apartment in Dublin 4. The apartment comes fully furnished and has everything you need to feel comfortable at home from the first day. The walls have also been freshly painted, giving the place a nice, fresh feel.\r\n\r\nThe location is a big plus, especially if you work in the area. Google’s offices are nearby, along with plenty of other businesses and offices, making it a really convenient place to live if you work in tech or in one of the surrounding companies. There are also cafés, restaurants, shops and good transport links close by.\r\n\r\nThe apartment has been rented for a long time and will be available from January 15th.\r\n\r\nA comfortable, well-located home in a great part of Dublin.",
-    "accommodation": "entire",
-    "latitude": 53.3400764465332,
-    "longitude": -6.236763954162598,
-    "coords_approximate": false,
-    "available_from": null,
-    "available_to": null,
-    "date_found": "2026-12-02T15:38:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
-    "listed_on": "2026-12-03",
-    "extra": {
-      "agent": "MyHome.ie Users",
-      "private_landlord": true,
-      "size_m2": 70,
-      "sale_agreed_or_let": false,
-      "eircode": "D04XR44",
-      "locality": "Grand Canal Dk"
-    },
-    "area": "Grand Canal Dk (Dublin 4)",
-    "area_priority": 3,
-    "distances_km": {
-      "AWS Ballsbridge": 1.23,
-      "Dogpatch Labs": 1.27
-    },
-    "total_monthly_for_group_eur": 2525.0,
-    "cost_per_person_eur": 841.67,
-    "tier": 2,
-    "within_budget": true,
-    "availability_flags": [
-      "Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord"
-    ],
-    "notes": [
-      "2 bed – one person needs the sofa bed / couch; check the living room suits"
-    ],
-    "score": 66.9,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "myhome:5043409",
-    "tier_label": "2 bed entire property (sofa bed needed)"
-  },
-  {
-    "source": "myhome",
     "source_id": "5042446",
     "url": "https://www.myhome.ie/rentals/brochure/18-shelbourne-park-mews-25-ringsend-road-ringsend-dublin-4/5042446",
     "title": "2 beds Apartment – 18 Shelbourne Park Mews, 25 Ringsend Road, Ringsend, Dublin 4",
@@ -320,7 +440,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-23T19:17:00+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-23",
     "extra": {
       "agent": "Allen & Jacobs",
@@ -376,7 +496,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-22",
     "extra": {
       "agent": "Herbert & Lansdowne Estate Agents",
@@ -437,7 +557,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-02T04:35:15+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-12-01",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -497,7 +617,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-19",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -535,70 +655,6 @@
   },
   {
     "source": "myhome",
-    "source_id": "5031496",
-    "url": "https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496",
-    "title": "2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4",
-    "rent_monthly_eur": 2600.0,
-    "rent_text": "€2,600 / month",
-    "address": "Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4",
-    "bedrooms": 2,
-    "bathrooms": 1,
-    "property_type": "Apartment",
-    "description": "**Available Immediately** **Fully furnished** Sherry FitzGerald Lettings presents this lovely two bedroom (double and single), one bathroom ground floor apartment, extending to approx. 54sqm located in the sought after area of Ballsbridge. Accommodation in brief consists of an entrance hallway, an open style kitchen and a living/dining room. The kitchen is fully fitted with a fridge/freezer, 4 ring hob, oven, microwave, washing machine and dryer. Both bedrooms are equipped with fitted wardrobes and the master bedroom has access to the outdoor patio. Bathroom fitted with a stand up bath shower. Viewing is a must. **Professionally Managed by Sherry Fitzgerald Lettings**\n\nBER: C3",
-    "accommodation": "entire",
-    "latitude": 53.33734130859375,
-    "longitude": -6.237209796905518,
-    "coords_approximate": false,
-    "available_from": null,
-    "available_to": null,
-    "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
-    "listed_on": "2026-10-01",
-    "extra": {
-      "agent": "Sherry FitzGerald Lettings Sheehy",
-      "private_landlord": false,
-      "size_m2": 54,
-      "sale_agreed_or_let": false,
-      "locality": "Ballsbridge",
-      "features": [
-        "Furnished",
-        "Central Heating",
-        "Washing Machine",
-        "Dryer",
-        "Dishwasher",
-        "Microwave"
-      ],
-      "site_price_change": "-€150.00 6th Nov 26"
-    },
-    "area": "Ballsbridge (Dublin 4)",
-    "area_priority": 3,
-    "distances_km": {
-      "AWS Ballsbridge": 0.95,
-      "Dogpatch Labs": 1.5
-    },
-    "total_monthly_for_group_eur": 2600.0,
-    "cost_per_person_eur": 866.67,
-    "tier": 2,
-    "within_budget": true,
-    "availability_flags": [
-      "Available now – landlord may expect rent from before January"
-    ],
-    "notes": [
-      "2 bed – one person needs the sofa bed / couch; check the living room suits"
-    ],
-    "score": 64.7,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "myhome:5031496",
-    "tier_label": "2 bed entire property (sofa bed needed)"
-  },
-  {
-    "source": "myhome",
     "source_id": "5037748",
     "url": "https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ringsend-dublin-4/5037748",
     "title": "2 beds Apartment – Cranmer Place, Cranmer Lane, Ringsend, Dublin 4",
@@ -616,7 +672,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-22",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -681,7 +737,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Eoin O'Neill Property Advisers",
@@ -742,7 +798,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Owen Reilly",
@@ -798,7 +854,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-05-07",
     "extra": {
       "agent": "Owen Reilly",
@@ -854,7 +910,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2021-06-15",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -910,7 +966,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-16",
     "extra": {
       "agent": "Owen Reilly",
@@ -972,7 +1028,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-08",
     "extra": {
       "agent": "Lisney Sotheby's International Realty Ballsbridge",
@@ -1028,7 +1084,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2023-08-14",
     "extra": {
       "agent": "Get Property Estate Agents",
@@ -1083,7 +1139,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-02T04:35:15+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-12-01",
     "extra": {
       "agent": "Get Property Estate Agents",
@@ -1139,7 +1195,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2023-11-23",
     "extra": {
       "agent": "Clare Connolly Estate Agents",
@@ -1192,10 +1248,10 @@
     "latitude": 53.35683,
     "longitude": -6.26693,
     "coords_approximate": false,
-    "available_from": "2027-01-05",
+    "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1224,11 +1280,11 @@
       "Also advertised on: housinganywhere"
     ],
     "score": 60.6,
-    "duplicate_group": "31fff4c4cd",
+    "duplicate_group": "e54d7bede9",
     "duplicate_urls": [
+      "https://housinganywhere.com/room/ut1117402/ie/Dublin/blessington-street?page=2",
       "https://www.spotahome.com/dublin/for-rent:rooms/294250",
-      "https://www.spotahome.com/dublin/for-rent:rooms/393446",
-      "https://housinganywhere.com/room/ut1181795/ie/Dublin/blessington-street?page=4"
+      "https://www.spotahome.com/dublin/for-rent:rooms/393446"
     ],
     "status": "active",
     "price_change": null,
@@ -1257,7 +1313,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-30",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1301,6 +1357,65 @@
     "tier_label": "2 bed entire property (sofa bed needed)"
   },
   {
+    "source": "housinganywhere",
+    "source_id": "ut1153001",
+    "url": "https://housinganywhere.com/room/ut1153001/ie/Dublin/royal-canal-terrace?page=2",
+    "title": "Shared room in Royal Canal Terrace, Dublin",
+    "rent_monthly_eur": 628.0,
+    "rent_text": "€628 /month, incl. some utilities",
+    "address": "Royal Canal Terrace, Dublin",
+    "bedrooms": null,
+    "bathrooms": null,
+    "property_type": "Shared room",
+    "description": "Shared room for rent for €628 per month in Dublin, Royal Canal Terrace: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
+    "accommodation": "shared",
+    "latitude": 53.35569,
+    "longitude": -6.27372,
+    "coords_approximate": false,
+    "available_from": "2027-01-12",
+    "available_to": null,
+    "date_found": "2026-11-16T14:07:04+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "12 m²",
+      "availability_text": "Available from 12 January 2027"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 4.06,
+      "Dogpatch Labs": 1.78
+    },
+    "total_monthly_for_group_eur": 1884.0,
+    "cost_per_person_eur": 628.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [],
+    "notes": [
+      "Price is per room – 3 rooms needed (assumes same price each)",
+      "Relisted (was removed 2026-12-01)",
+      "Also advertised on: spotahome"
+    ],
+    "score": 59.6,
+    "duplicate_group": "e5fdcefcf2",
+    "duplicate_urls": [
+      "https://housinganywhere.com/room/ut1361546/ie/Dublin/royal-canal-terrace?page=4",
+      "https://www.spotahome.com/dublin/for-rent:residences/997647",
+      "https://www.spotahome.com/dublin/for-rent:residences/997648",
+      "https://www.spotahome.com/dublin/for-rent:residences/997646",
+      "https://housinganywhere.com/room/ut1375643/ie/Dublin/royal-canal-terrace?page=5",
+      "https://housinganywhere.com/room/ut1375638/ie/Dublin/royal-canal-terrace?page=5"
+    ],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "housinganywhere:ut1153001",
+    "tier_label": "Shared accommodation"
+  },
+  {
     "source": "myhome",
     "source_id": "5040326",
     "url": "https://www.myhome.ie/rentals/brochure/alexander-court-fenian-street-dublin-2/5040326",
@@ -1319,7 +1434,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-09",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -1374,7 +1489,7 @@
     "available_from": "2027-01-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1434,7 +1549,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2025-11-20",
     "extra": {
       "agent": "DNG Lettings",
@@ -1496,7 +1611,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T16:55:59+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-17",
     "extra": {
       "agent": "Lisney Sotheby's International Realty Ballsbridge",
@@ -1552,7 +1667,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-02",
     "extra": {
       "agent": "Galvin Property & Finance",
@@ -1616,7 +1731,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-09-17",
     "extra": {
       "agent": "Bartholomew McElhatton",
@@ -1679,7 +1794,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-12",
     "extra": {
       "agent": "DFM",
@@ -1742,7 +1857,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-23",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1806,7 +1921,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Owen Reilly",
@@ -1862,7 +1977,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-26T17:46:30+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-26",
     "extra": {
       "agent": "Flynn & Associates Castleknock",
@@ -1918,7 +2033,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-23T19:17:00+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2025-04-14",
     "extra": {
       "agent": "Ed Dempsey & Associates",
@@ -1957,59 +2072,51 @@
   },
   {
     "source": "myhome",
-    "source_id": "5030990",
-    "url": "https://www.myhome.ie/rentals/brochure/apt-towerville-st-john-s-road-dublin-4-sandymount-dublin-4/5030990",
-    "title": "2 beds Apartment – Apt,Towerville, St John's Road, Dublin 4, Sandymount, Dublin 4",
-    "rent_monthly_eur": 2695.0,
-    "rent_text": "€2,695 / month",
-    "address": "Apt,Towerville, St John's Road, Dublin 4, Sandymount, Dublin 4, D04 DK76",
+    "source_id": "5040834",
+    "url": "https://www.myhome.ie/rentals/brochure/46-donnybrook-manor-belmont-avenue-donnybrook-dublin-4/5040834",
+    "title": "2 beds Terraced House – 46 Donnybrook Manor, Belmont Avenue, Donnybrook, Dublin 4",
+    "rent_monthly_eur": 2750.0,
+    "rent_text": "€2,750 / month",
+    "address": "46 Donnybrook Manor, Belmont Avenue, Donnybrook, Dublin 4, D04 X7H5",
     "bedrooms": 2,
     "bathrooms": 1,
-    "property_type": "Apartment",
-    "description": "**Available immediately****Furnished** Sherry FitzGerald Lettings presents this newly spacious two double bedroom, one bathroom apartment extending to approx. 76sqm just off the Sandymount strand. Accommodation in brief consists of entrance hallway leading into open plan living room with bright aspect, with a kitchen, fridge freezer and microwave. The property consists of two double bedrooms, both with ample built in wardrobe space. There is a walk in electric shower bathroom just off the hallway. Viewing highly recommended of this lovely apartment. **Professionally managed by Sherry FitzGerald Lettings**\n\nBER: C3",
+    "property_type": "Terraced House",
+    "description": "This bright and spacious fully furnished home is presented to an exceptionally high standard throughout. Well laid out and offering generous sized rooms, the accommodation briefly comprises entrance hall, an open plan living/ dining room with gas fire, kitchen with all modern cons, two double bedrooms and a superbly appointed family bathroom. The property also has a beautifully manicured rear garden complete with garden furniture and ample off street communal parking. \n\nDonnybrook Manor is a mature development of modern houses set amid beautifully manicured gardens and grounds. Within close proximity of a host of amenities on the doorstep with Ballsbridge and Ranelagh villages just a short walk away. Local schools including St. Marys National School, Muckross Park College, Alexandra College, St. Michaels and University College Dublin are all within a short distance and Dublin Bus provides easy access to the City Centre and suburbs.The elegant and charming Donnybrook village with Herbert Park is literally within a stone's throw.\n \nInspection of this beautiful home is highly recommended...\n\n<ul><li> 2 Bedrooms</li><li> Living Room</li><li> Bright Spacious Accommodation</li><li> Recently Refurbished Throughout</li><li> Premier Dublin 4 Location</li><li> Well Served By Public Transport</li><li> Within A Gentle Stroll Of Herbert Park</ul>\n\nBER: C3\nBER No: 100459965\nEnergy Performance Indicator: 330.41 kWh/m2/yr\n\nEdwin Dempsey",
     "accommodation": "entire",
-    "latitude": 53.32480239868164,
-    "longitude": -6.2072343826293945,
+    "latitude": 53.32073211669922,
+    "longitude": -6.238562107086182,
     "coords_approximate": false,
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
-    "listed_on": "2026-09-28",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
+    "listed_on": "2026-11-11",
     "extra": {
-      "agent": "Sherry FitzGerald Lettings Sheehy",
+      "agent": "Ed Dempsey & Associates",
       "private_landlord": false,
-      "size_m2": 49,
+      "size_m2": 64,
       "sale_agreed_or_let": false,
-      "eircode": "D04 DK76",
-      "locality": "Sandymount",
-      "features": [
-        "Furnished",
-        "Central Heating",
-        "Washing Machine",
-        "Dryer",
-        "Dishwasher",
-        "Microwave"
-      ],
-      "site_price_change": "-€100.00 9th Nov 26"
+      "eircode": "D04 X7H5",
+      "locality": "Donnybrook"
     },
-    "area": "Sandymount (Dublin 4)",
+    "area": "Donnybrook (Dublin 4)",
     "area_priority": 3,
     "distances_km": {
-      "AWS Ballsbridge": 1.67,
-      "Dogpatch Labs": 3.86
+      "AWS Ballsbridge": 1.11,
+      "Dogpatch Labs": 3.18
     },
-    "total_monthly_for_group_eur": 2695.0,
-    "cost_per_person_eur": 898.33,
+    "total_monthly_for_group_eur": 2750.0,
+    "cost_per_person_eur": 916.67,
     "tier": 2,
     "within_budget": true,
     "availability_flags": [
-      "Available now – landlord may expect rent from before January"
+      "Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord"
     ],
     "notes": [
-      "2 bed – one person needs the sofa bed / couch; check the living room suits"
+      "2 bed – one person needs the sofa bed / couch; check the living room suits",
+      "Relisted (was removed 2026-11-28)"
     ],
-    "score": 57.0,
+    "score": 57.8,
     "duplicate_group": null,
     "duplicate_urls": [],
     "status": "active",
@@ -2017,7 +2124,7 @@
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "myhome:5030990",
+    "uid": "myhome:5040834",
     "tier_label": "2 bed entire property (sofa bed needed)"
   },
   {
@@ -2039,7 +2146,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-05",
     "extra": {
       "agent": "Owen Reilly",
@@ -2096,7 +2203,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-03T09:08:11+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-12-03",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -2135,7 +2242,7 @@
     "duplicate_urls": [],
     "status": "active",
     "price_change": null,
-    "is_new": true,
+    "is_new": false,
     "contacted": false,
     "occupants": 3,
     "uid": "myhome:5043780",
@@ -2160,7 +2267,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Owen Reilly",
@@ -2216,7 +2323,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-16",
     "extra": {
       "agent": "Quillsen",
@@ -2272,7 +2379,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-19T21:29:58+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2024-01-30",
     "extra": {
       "agent": "Quillsen",
@@ -2328,7 +2435,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T16:55:59+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-17",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -2374,8 +2481,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "597205",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/597205",
+    "source_id": "608344",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/608344",
     "title": "Bed in a shared room for rent in Phibsborough, Dublin",
     "rent_monthly_eur": 693.0,
     "rent_text": "from €693 / month",
@@ -2391,7 +2498,7 @@
     "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2422,13 +2529,13 @@
     "score": 54.7,
     "duplicate_group": "ab7a61b3c3",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/608344",
       "https://www.spotahome.com/dublin/for-rent:rooms/608345",
       "https://www.spotahome.com/dublin/for-rent:rooms/609713",
       "https://www.spotahome.com/dublin/for-rent:rooms/610046",
       "https://www.spotahome.com/dublin/for-rent:rooms/597207",
       "https://www.spotahome.com/dublin/for-rent:rooms/609717",
       "https://www.spotahome.com/dublin/for-rent:rooms/609716",
+      "https://www.spotahome.com/dublin/for-rent:rooms/609718",
       "https://www.spotahome.com/dublin/for-rent:rooms/610045",
       "https://www.spotahome.com/dublin/for-rent:rooms/597203",
       "https://www.spotahome.com/dublin/for-rent:rooms/597204",
@@ -2436,7 +2543,7 @@
       "https://www.spotahome.com/dublin/for-rent:rooms/597208",
       "https://www.spotahome.com/dublin/for-rent:rooms/609714",
       "https://www.spotahome.com/dublin/for-rent:rooms/609715",
-      "https://www.spotahome.com/dublin/for-rent:rooms/609718",
+      "https://www.spotahome.com/dublin/for-rent:rooms/597205",
       "https://housinganywhere.com/room/ut1103360/ie/Dublin/blessington-street?page=3"
     ],
     "status": "active",
@@ -2444,7 +2551,7 @@
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:597205",
+    "uid": "spotahome:608344",
     "tier_label": "Shared accommodation"
   },
   {
@@ -2466,7 +2573,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-19T16:37:53+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-17",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -2531,7 +2638,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2020-05-20",
     "extra": {
       "agent": "Greystar Europe",
@@ -2594,7 +2701,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2658,7 +2765,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-29",
     "extra": {
       "agent": "Moovingo",
@@ -2713,7 +2820,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-21T15:25:40+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2025-10-31",
     "extra": {
       "agent": "Hopkins Ward Estate Agents",
@@ -2769,7 +2876,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2025-08-14",
     "extra": {
       "agent": "Dowling Property",
@@ -2837,7 +2944,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-09",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -2892,7 +2999,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-25T18:00:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-25",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -2947,7 +3054,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-07-02",
     "extra": {
       "agent": "Allen & Jacobs",
@@ -3003,7 +3110,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-12-03",
     "extra": {
       "agent": "MyHome.ie Users",
@@ -3059,7 +3166,7 @@
     "available_from": "2026-12-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3119,7 +3226,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2023-10-27",
     "extra": {
       "agent": "Bergins Valuers & Estate Agents Ltd",
@@ -3185,7 +3292,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-03-30",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -3244,7 +3351,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T16:55:59+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-09",
     "extra": {
       "agent": "Get Property Estate Agents",
@@ -3298,7 +3405,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-10-29",
     "extra": {
       "agent": "Herman White Estates",
@@ -3353,7 +3460,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3407,7 +3514,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3449,63 +3556,6 @@
     "tier_label": "Shared accommodation"
   },
   {
-    "source": "myhome",
-    "source_id": "5038634",
-    "url": "https://www.myhome.ie/rentals/brochure/25-fleming-road-drumcondra-dublin-9/5038634",
-    "title": "2 beds Terraced House – 25 Fleming Road, Drumcondra, Dublin 9",
-    "rent_monthly_eur": 2500.0,
-    "rent_text": "€2,500 / month",
-    "address": "25 Fleming Road, Drumcondra, Dublin 9, D09 Y9X4",
-    "bedrooms": 2,
-    "bathrooms": 1,
-    "property_type": "Terraced House",
-    "description": "MOVEHOME ESTATE AGENTS are delighted to present 25 Fleming Road to the rental market. This charming and recently renovated two-bedroom home is ideally positioned in a quiet cul-de-sac neighbourhood on a mature residential street, offering a peaceful setting while remaining within walking distance of Drumcondra Village and its excellent selection of shops, cafés, restaurants and everyday amenities.\r\n\r\nBeautifully refreshed throughout, this attractive property combines contemporary finishes with a warm and welcoming atmosphere. Recent upgrades include new oak herringbone flooring, new carpets, new kitchen appliances, new beds and mattresses, and a new TV stand, creating a fresh, modern and comfortable home ready for its next tenants.\r\n\r\nThe accommodation briefly comprises a welcoming entrance hall, a spacious open-plan living and dining room, a separate kitchen fitted with new appliances, and a convenient downstairs WC. Upstairs, there are two generous double bedrooms, both featuring fitted wardrobes, along with a family shower room. The property benefits from bright, well-proportioned accommodation and gas-fired central heating.\r\n\r\nOne of the standout features of this delightful home is the sunny, south-facing rear garden, providing a lovely outdoor space to relax and enjoy throughout the year. The front garden is laid in lawn, adding to the property's attractive presentation.\r\n\r\nThe location is second to none. Situated in a peaceful cul-de-sac, Fleming Road offers a quiet residential environment while being just a short walk from Drumcondra Village, approximately five minutes away on foot. The village boasts an excellent selection of local shops, cafés, restaurants and public transport links. Griffith Park and the National Botanic Gardens are also nearby, offering wonderful green spaces for walking, exercise and relaxation.\r\n\r\nThe property is particularly well positioned for access to Dublin City University, St Patrick's College, local primary and secondary schools, and a variety of sporting facilities and clubs. Dublin city centre is easily accessible, while the M1, M50 and Dublin Airport are all within convenient reach, making this an excellent choice for commuters.\r\n\r\nWith its recently renovated interiors, stylish oak herringbone flooring, brand-new furnishings and appliances, two spacious double bedrooms, sunny south-facing rear garden and exceptionally convenient location, 25 Fleming Road presents an excellent opportunity to rent a beautifully refreshed home in a peaceful cul-de-sac in one of North Dublin's most established residential areas.\r\n\r\nEarly viewing is highly recommended and strictly by appointment with Gosia Nowicka MIPAV MMCEPI, PSRA Licence No. 001747-009962, MOVEHOME ESTATE AGENTS.\r\n\r\nFeatures\r\nRecently renovated two-bedroom home\r\nQuiet cul-de-sac neighbourhood offering a peaceful residential setting\r\nTwo generous double bedrooms with fitted wardrobes\r\nNew oak herringbone flooring\r\nNew carpets throughout\r\nNew kitchen appliances\r\nNew beds and mattresses\r\nNew TV stand\r\nBright open-plan living and dining area\r\nSeparate kitchen\r\nConvenient downstairs WC\r\nSunny, south-facing rear garden\r\nFront garden laid in lawn\r\nGas-fired central heating\r\nApproximately a five-minute walk to Drumcondra Village\r\nClose to Griffith Park and the National Botanic Gardens\r\nConvenient access to Dublin city centre, the M1, M50 and Dublin Airport\r\nBER Details\r\nBER rating and details available on request.\r\n\r\nImportant Information\r\n\r\nPlease note that all measurements and floor plans, where provided, are approximate and for guidance purposes only.\r\n\r\nAll information provided is to the best of our knowledge. The utmost care and attention have been taken to ensure the accuracy of these particulars; however, MOVEHOME ESTATE AGENTS accepts no responsibility for mistakes, errors or inaccuracies in this advertisement. All prospective tenants are advised to satisfy themselves regarding any information contained herein and to obtain specialist advice where appropriate.",
-    "accommodation": "entire",
-    "latitude": 53.37200164794922,
-    "longitude": -6.260038375854492,
-    "coords_approximate": false,
-    "available_from": null,
-    "available_to": null,
-    "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
-    "listed_on": "2026-10-29",
-    "extra": {
-      "agent": "MOVEHOME ESTATE AGENTS",
-      "private_landlord": false,
-      "size_m2": null,
-      "sale_agreed_or_let": false,
-      "eircode": "D09 Y9X4",
-      "locality": "Drumcondra",
-      "site_price_change": "-€200.00 16th Nov 26"
-    },
-    "area": "Dublin 9",
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 5.09,
-      "Dogpatch Labs": 2.69
-    },
-    "total_monthly_for_group_eur": 2500.0,
-    "cost_per_person_eur": 833.33,
-    "tier": 2,
-    "within_budget": true,
-    "availability_flags": [
-      "Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord"
-    ],
-    "notes": [
-      "2 bed – one person needs the sofa bed / couch; check the living room suits"
-    ],
-    "score": 48.4,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "myhome:5038634",
-    "tier_label": "2 bed entire property (sofa bed needed)"
-  },
-  {
     "source": "housinganywhere",
     "source_id": "ut1734155",
     "url": "https://housinganywhere.com/room/ut1734155/ie/Dublin/beaumont-road?page=4",
@@ -3524,7 +3574,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-19T01:13:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "13 m²",
@@ -3544,8 +3594,7 @@
       "Dates not stated in search data – check availability for Jan–May 2027 on the site"
     ],
     "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-12-01)"
+      "Price is per room – 3 rooms needed (assumes same price each)"
     ],
     "score": 48.1,
     "duplicate_group": null,
@@ -3577,7 +3626,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-09-11",
     "extra": {
       "agent": "Stokes Property Consultants Ltd",
@@ -3634,7 +3683,7 @@
     "available_from": "2027-02-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3697,7 +3746,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-03",
     "extra": {
       "agent": "Flynn & Associates Castleknock",
@@ -3753,7 +3802,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-12-03",
     "extra": {
       "agent": "MyHome.ie Users",
@@ -3808,7 +3857,7 @@
     "available_from": "2027-01-11",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3837,15 +3886,15 @@
       "Also advertised on: housinganywhere"
     ],
     "score": 46.9,
-    "duplicate_group": "e9eb31cf78",
+    "duplicate_group": "df5db2ead8",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/227636",
-      "https://housinganywhere.com/room/ut1191017/ie/Dublin/the-rise?page=3",
       "https://housinganywhere.com/room/ut879941/ie/Dublin/the-rise?page=3",
       "https://www.spotahome.com/dublin/for-rent:rooms/226699",
       "https://www.spotahome.com/dublin/for-rent:rooms/394336",
       "https://www.spotahome.com/dublin/for-rent:rooms/227639",
-      "https://www.spotahome.com/dublin/for-rent:rooms/392302"
+      "https://www.spotahome.com/dublin/for-rent:rooms/392302",
+      "https://www.spotahome.com/dublin/for-rent:rooms/227636",
+      "https://housinganywhere.com/room/ut1268724/ie/Dublin/the-rise?page=3"
     ],
     "status": "active",
     "price_change": null,
@@ -3874,7 +3923,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3932,7 +3981,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-03T09:08:11+00:00",
+    "date_scraped": "2026-12-03T15:52:06+00:00",
     "listed_on": "2026-11-20",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -3993,10 +4042,10 @@
     "latitude": 53.37477,
     "longitude": -6.26908,
     "coords_approximate": false,
-    "available_from": "2027-03-31",
+    "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -4018,7 +4067,7 @@
     "tier": 3,
     "within_budget": true,
     "availability_flags": [
-      "Available only from 31 Mar 2027 (after 01 Jan 2027)"
+      "Available only from 01 Apr 2027 (after 01 Jan 2027)"
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
@@ -4059,7 +4108,7 @@
     "available_from": "2027-01-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4101,6 +4150,70 @@
     "tier_label": "Shared accommodation"
   },
   {
+    "source": "housinganywhere",
+    "source_id": "ut1171834",
+    "url": "https://housinganywhere.com/room/ut1171834/ie/Dublin/royal-canal-terrace?page=3",
+    "title": "Shared room in Royal Canal Terrace, Dublin",
+    "rent_monthly_eur": 693.0,
+    "rent_text": "€693 /month, incl. some utilities",
+    "address": "Royal Canal Terrace, Dublin",
+    "bedrooms": null,
+    "bathrooms": null,
+    "property_type": "Shared room",
+    "description": "Shared room for rent for €693 per month in Dublin, Royal Canal Terrace: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
+    "accommodation": "shared",
+    "latitude": 53.35582,
+    "longitude": -6.27373,
+    "coords_approximate": false,
+    "available_from": "2027-03-18",
+    "available_to": null,
+    "date_found": "2026-12-03T15:52:06+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "10 m²",
+      "availability_text": "Available from 18 March 2027"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 4.07,
+      "Dogpatch Labs": 1.79
+    },
+    "total_monthly_for_group_eur": 2079.0,
+    "cost_per_person_eur": 693.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [
+      "Available only from 18 Mar 2027 (after 01 Jan 2027)"
+    ],
+    "notes": [
+      "Price is per room – 3 rooms needed (assumes same price each)",
+      "Also advertised on: spotahome"
+    ],
+    "score": 45.9,
+    "duplicate_group": "dd78973838",
+    "duplicate_urls": [
+      "https://housinganywhere.com/room/ut1152177/ie/Dublin/royal-canal-terrace?page=3",
+      "https://housinganywhere.com/room/ut1099692/ie/Dublin/royal-canal-terrace?page=3",
+      "https://www.spotahome.com/dublin/for-rent:residences/997644",
+      "https://www.spotahome.com/dublin/for-rent:residences/997652",
+      "https://www.spotahome.com/dublin/for-rent:residences/997642",
+      "https://www.spotahome.com/dublin/for-rent:residences/997643",
+      "https://www.spotahome.com/dublin/for-rent:residences/997645",
+      "https://www.spotahome.com/dublin/for-rent:residences/997649",
+      "https://www.spotahome.com/dublin/for-rent:residences/997650",
+      "https://www.spotahome.com/dublin/for-rent:residences/997651"
+    ],
+    "status": "active",
+    "price_change": null,
+    "is_new": true,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "housinganywhere:ut1171834",
+    "tier_label": "Shared accommodation"
+  },
+  {
     "source": "spotahome",
     "source_id": "931763",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/931763",
@@ -4119,7 +4232,7 @@
     "available_from": "2027-02-10",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4182,7 +4295,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4238,7 +4351,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4296,7 +4409,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4353,7 +4466,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -4407,7 +4520,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4467,7 +4580,7 @@
     "available_from": "2027-03-25",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4531,7 +4644,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
@@ -4585,7 +4698,7 @@
     "available_from": "2027-02-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4641,7 +4754,7 @@
     "available_from": "2027-03-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -4662,7 +4775,6 @@
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
-      "Relisted (was removed 2026-12-01)",
       "Also advertised on: spotahome"
     ],
     "score": 40.5,
@@ -4698,7 +4810,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-27T21:57:41+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -4757,7 +4869,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4813,7 +4925,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4867,7 +4979,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4928,7 +5040,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4985,7 +5097,7 @@
     "available_from": "2027-01-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -5005,14 +5117,11 @@
       "Available only from 29 Jan 2027 (after 01 Jan 2027)"
     ],
     "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)",
-      "2 near-identical adverts merged"
+      "Price is per room – 3 rooms needed (assumes same price each)"
     ],
     "score": 36.5,
-    "duplicate_group": "dae52728a3",
-    "duplicate_urls": [
-      "https://housinganywhere.com/room/ut1255047/ie/Dublin/phibsborough-road?page=6"
-    ],
+    "duplicate_group": null,
+    "duplicate_urls": [],
     "status": "active",
     "price_change": null,
     "is_new": false,
@@ -5040,7 +5149,7 @@
     "available_from": "2027-03-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5099,7 +5208,7 @@
     "available_from": "2027-02-09",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5158,7 +5267,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5220,7 +5329,7 @@
     "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5275,7 +5384,7 @@
     "available_from": "2027-01-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "100 m²",
@@ -5325,7 +5434,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5380,7 +5489,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5434,7 +5543,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5474,8 +5583,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "1540125",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1540125",
+    "source_id": "1540126",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1540126",
     "title": "Shared room for rent in Northside, Dublin (7 bedrooms)",
     "rent_monthly_eur": 749.0,
     "rent_text": "from €749 / month",
@@ -5491,7 +5600,7 @@
     "available_from": "2027-01-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5522,7 +5631,7 @@
     "score": 31.8,
     "duplicate_group": "2755097e6c",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/1540126",
+      "https://www.spotahome.com/dublin/for-rent:rooms/1540125",
       "https://www.spotahome.com/dublin/for-rent:rooms/1540123",
       "https://www.spotahome.com/dublin/for-rent:rooms/1540122"
     ],
@@ -5531,7 +5640,7 @@
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:1540125",
+    "uid": "spotahome:1540126",
     "tier_label": "Shared accommodation"
   },
   {
@@ -5553,7 +5662,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5610,7 +5719,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5667,7 +5776,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5729,7 +5838,7 @@
     "available_from": "2026-12-24",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5789,7 +5898,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5846,7 +5955,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5901,7 +6010,7 @@
     "available_from": "2027-01-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5958,7 +6067,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6012,7 +6121,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6071,7 +6180,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -6128,7 +6237,7 @@
     "available_from": "2027-02-25",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6185,7 +6294,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6242,7 +6351,7 @@
     "available_from": "2027-04-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6299,7 +6408,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6361,7 +6470,7 @@
     "available_from": "2026-12-24",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6421,7 +6530,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6476,7 +6585,7 @@
     "available_from": "2026-12-03",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6537,7 +6646,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6594,7 +6703,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -6646,7 +6755,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6691,22 +6800,22 @@
     "source": "spotahome",
     "source_id": "1430445",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/1430445",
-    "title": "Shared room for rent in Southside, Dublin - 14 bedrooms",
+    "title": "Shared room for rent in Southside, Dublin, 14 bedrooms",
     "rent_monthly_eur": 990.0,
     "rent_text": "from €990 / month",
     "address": "Kimmage Rd Lower, D6W YD73, Dublin (Southside)",
     "bedrooms": 14,
     "bathrooms": 7,
     "property_type": "Room in shared property",
-    "description": "This furnished room is in a shared 14-bedroom apartment for professionals and students. The apartment has an equipped kitchen, balcony or terrace, central heating and parking. A dishwasher and oven are available, while the washing machine and dryer are shared. Bed linen is provided, and all bills are included. Couples, pets, smoking and overnight guests are not allowed. Although this listing has not been personally verified by a homechecker, all Spotahome landlords go through a complete vetting process. Located on Kimmage Road Lower in Southside, the property is close to supermarkets including Tesco Kimmage Express, around 244m away, and SuperValu, around 270m away. Nearby restaurants include Sakura Sushi and Red Rice, both approximately 107m from the property.",
+    "description": "Furnished shared room in a 14-bedroom apartment with an equipped kitchen, balcony or terrace, parking, central heating, and common washing machine and dryer. A dishwasher and oven are available. Electricity, water, gas and Wi-Fi are included, and bed linen is provided. Couples, pets, smoking and overnight guests are not allowed. Students and professionals are welcome. Although this listing has not been personally verified by a homechecker, all Spotahome landlords go through a complete vetting process. The property is on Kimmage Road Lower in Southside. Tesco Kimmage Express and SuperValu are within around 270 metres. Nearby restaurants include Sakura Sushi, Red Rice and CMY Restaurants, all within around 110 metres.",
     "accommodation": "shared",
-    "latitude": 53.31629,
-    "longitude": -6.29353,
+    "latitude": 53.31641,
+    "longitude": -6.2936,
     "coords_approximate": false,
     "available_from": "2026-12-24",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6721,7 +6830,7 @@
     "area_priority": 0,
     "distances_km": {
       "AWS Ballsbridge": 4.41,
-      "Dogpatch Labs": 4.63
+      "Dogpatch Labs": 4.62
     },
     "total_monthly_for_group_eur": 2970.0,
     "cost_per_person_eur": 990.0,
@@ -6768,7 +6877,7 @@
     "available_from": "2027-02-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6828,7 +6937,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6885,7 +6994,7 @@
     "available_from": "2027-04-30",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6942,7 +7051,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6999,7 +7108,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -7056,7 +7165,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-23T19:17:00+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
+    "date_scraped": "2026-12-03T15:58:16+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -7108,7 +7217,7 @@
     "available_from": "2027-02-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -7165,7 +7274,7 @@
     "available_from": "2027-04-11",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -7225,7 +7334,7 @@
     "available_from": "2027-04-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -7268,58 +7377,6 @@
     "tier_label": "Shared accommodation"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1347102",
-    "url": "https://housinganywhere.com/room/ut1347102/ie/Dublin/shanard-road?page=7",
-    "title": "Private room in Shanard Road, Dublin",
-    "rent_monthly_eur": 900.0,
-    "rent_text": "€900 /month, incl. some utilities",
-    "address": "Shanard Road, Dublin",
-    "bedrooms": null,
-    "bathrooms": null,
-    "property_type": "Private room",
-    "description": "Private room for rent for €900 per month in Dublin, Shanard Road: Furnished, 1 bedroom(s), Private bathroom, Shared kitchen, WiFi, Student and working professionals.",
-    "accommodation": "shared",
-    "latitude": 53.3908289,
-    "longitude": -6.2582869,
-    "coords_approximate": false,
-    "available_from": "2027-04-06",
-    "available_to": null,
-    "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:14:17+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "10 m²",
-      "availability_text": "Available from 6 April 2027"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 7.05,
-      "Dogpatch Labs": 4.73
-    },
-    "total_monthly_for_group_eur": 2700.0,
-    "cost_per_person_eur": 900.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 06 Apr 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)"
-    ],
-    "score": 16.4,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "housinganywhere:ut1347102",
-    "tier_label": "Shared accommodation"
-  },
-  {
     "source": "spotahome",
     "source_id": "988031",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/988031",
@@ -7338,7 +7395,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -7398,7 +7455,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -7455,7 +7512,7 @@
     "available_from": "2026-12-26",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -7510,7 +7567,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-03T09:12:59+00:00",
+    "date_scraped": "2026-12-03T15:56:52+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
