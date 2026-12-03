@@ -1,6 +1,6 @@
 # Dublin rental search – results
 
-Run: **2026-12-03T15:52:06+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
+Run: **2026-12-03T20:11:01+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
 
 Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0–100 (price, bedrooms, proximity, area). ≈ means the position is estimated from the area name. Every listing comes from the linked advert; nothing is invented. Always confirm details with the advertiser.
 
@@ -8,8 +8,8 @@ Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0
 
 | Source | Status | Listings | Pages | Notes |
 |---|---|---:|---:|---|
-| myhome | ok | 169 | 11 | 169 listings |
-| spotahome | ok | 824 | 18 | 824 listings |
+| myhome | ok | 170 | 11 | 170 listings |
+| spotahome | ok | 823 | 18 | 823 listings |
 | housinganywhere | ok | 56 | 7 | 56 listings |
 | daft | partial | 0 | 0 | 0 listings |
 | propertyie | blocked | 0 | 0 | https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403) |
@@ -17,7 +17,7 @@ Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0
 | letie | ok | 0 | 1 | Let.ie redirects to Daft.ie; listings are covered by the daft source |
 | roomsforrent | unreachable | 0 | 0 | could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (C |
 
-Total listings collected: **1049** · Matching requirements (after de-duplication): **130** (3+ bed: 2, 2-bed + sofa: 62, shared: 66)
+Total listings collected: **1049** · Matching requirements (after de-duplication): **131** (3+ bed: 2, 2-bed + sofa: 63, shared: 66)
 
 ## Best 3+ bedroom properties
 
@@ -31,10 +31,10 @@ Total listings collected: **1049** · Matching requirements (after de-duplicatio
 | Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
 | 76.3 | [2 beds Apartment – Spencer House, Custom House Square, IFSC, Dublin 1](https://www.myhome.ie/rentals/brochure/spencer-house-custom-house-square-ifsc-dublin-1/4468636) | Custom House (Dublin 1) | 2 | €2,200 | €733 | 2.4 km | 0.4 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
-| 69.0 | [2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4](https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496) price €2,600 → €2,450 (−€150) | Ballsbridge (Dublin 4) | 2 | €2,450 | €817 | 0.9 km | 1.5 km | Available now – landlord may expect rent from before January | myhome |
-| 67.6 | [2 beds Apartment – 40 Spencer House, Custom House Square, Dublin 1](https://www.myhome.ie/rentals/brochure/40-spencer-house-custom-house-square-dublin-1/5043853) 🆕 | Custom House (Dublin 1) | 2 | €2,500 | €833 | 2.4 km | 0.3 km | Available now – landlord may expect rent from before January | myhome |
+| 69.0 | [2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4](https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496) | Ballsbridge (Dublin 4) | 2 | €2,450 | €817 | 0.9 km | 1.5 km | Available now – landlord may expect rent from before January | myhome |
+| 67.6 | [2 beds Apartment – 40 Spencer House, Custom House Square, Dublin 1](https://www.myhome.ie/rentals/brochure/40-spencer-house-custom-house-square-dublin-1/5043853) | Custom House (Dublin 1) | 2 | €2,500 | €833 | 2.4 km | 0.3 km | Available now – landlord may expect rent from before January | myhome |
 | 67.6 | [2 beds Apartment – 6 Barrow House Custom House Square IFSC Dublin 1, Dublin 1, D](https://www.myhome.ie/rentals/brochure/6-barrow-house-custom-house-square-ifsc-dublin-1-dublin-1-dublin/5043453) | Custom House (Dublin 1) | 2 | €2,500 | €833 | 2.4 km | 0.5 km | Available now – landlord may expect rent from before January | myhome |
-| 67.3 | [2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Gran](https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409) price €2,525 → €2,425 (−€100) | Grand Canal Dk (Dublin 4) | 2 | €2,425 | €808 | 1.2 km ≈ | 1.3 km ≈ | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
+| 67.3 | [2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Gran](https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409) | Grand Canal Dk (Dublin 4) | 2 | €2,425 | €808 | 1.2 km ≈ | 1.3 km ≈ | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 67.0 | [2 beds Apartment – Buckingham Street Lower Amiens Street Dublin 1 , Dublin 1, Du](https://www.myhome.ie/rentals/brochure/buckingham-street-lower-amiens-street-dublin-1-dublin-1-dublin/5042215) | Dublin 1 | 2 | €2,400 | €800 | 3.0 km | 0.6 km | Available now – landlord may expect rent from before January | myhome |
 | 67.0 | [2 beds Apartment – Oisin Court , Sandymount, Dublin 4](https://www.myhome.ie/rentals/brochure/oisin-court-sandymount-dublin-4/5042290) | Sandymount (Dublin 4) | 2 | €2,500 | €833 | 0.7 km | 2.6 km | Available now – landlord may expect rent from before January | myhome |
 | 66.1 | [2 beds Apartment – 18 Shelbourne Park Mews, 25 Ringsend Road, Ringsend, Dublin 4](https://www.myhome.ie/rentals/brochure/18-shelbourne-park-mews-25-ringsend-road-ringsend-dublin-4/5042446) | Ringsend (Dublin 4) | 2 | €2,550 | €850 | 1.3 km | 1.3 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
@@ -45,7 +45,7 @@ Total listings collected: **1049** · Matching requirements (after de-duplicatio
 
 | Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
-| 60.6 | [Bed in shared apartment for rent in Inns Quay, Dublin.](https://www.spotahome.com/dublin/for-rent:rooms/753498) +3 duplicate ad(s) | Dublin 7 | room | €628 /room | €628 | 3.9 km | 1.5 km | — | spotahome |
+| 60.6 | [Shared room in Blessington Street, Dublin](https://housinganywhere.com/room/ut1117402/ie/Dublin/blessington-street?page=2) +3 duplicate ad(s) | — | room | €628 /room | €628 | 3.9 km | 1.5 km | — | housinganywhere |
 | 59.6 | [Shared room in Royal Canal Terrace, Dublin](https://housinganywhere.com/room/ut1153001/ie/Dublin/royal-canal-terrace?page=2) +6 duplicate ad(s) | — | room | €628 /room | €628 | 4.1 km | 1.8 km | — | housinganywhere |
 | 58.9 | [Bed in shared 9-bedroom flat for rent, Inns Quay.](https://www.spotahome.com/dublin/for-rent:rooms/609671) +1 duplicate ad(s) | Dublin 7 | room | €628 /room | €628 | 4.3 km | 1.9 km | — | spotahome |
 | 54.7 | [Bed in a shared room for rent in Phibsborough, Dublin](https://www.spotahome.com/dublin/for-rent:rooms/608344) +16 duplicate ad(s) | Dublin 7 | room | €693 /room | €693 | 3.9 km | 1.5 km | — | spotahome |
@@ -60,7 +60,7 @@ Total listings collected: **1049** · Matching requirements (after de-duplicatio
 
 | Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
-| 60.6 | [Bed in shared apartment for rent in Inns Quay, Dublin.](https://www.spotahome.com/dublin/for-rent:rooms/753498) +3 duplicate ad(s) | Dublin 7 | room | €628 /room | €628 | 3.9 km | 1.5 km | — | spotahome |
+| 60.6 | [Shared room in Blessington Street, Dublin](https://housinganywhere.com/room/ut1117402/ie/Dublin/blessington-street?page=2) +3 duplicate ad(s) | — | room | €628 /room | €628 | 3.9 km | 1.5 km | — | housinganywhere |
 | 59.6 | [Shared room in Royal Canal Terrace, Dublin](https://housinganywhere.com/room/ut1153001/ie/Dublin/royal-canal-terrace?page=2) +6 duplicate ad(s) | — | room | €628 /room | €628 | 4.1 km | 1.8 km | — | housinganywhere |
 | 58.9 | [Bed in shared 9-bedroom flat for rent, Inns Quay.](https://www.spotahome.com/dublin/for-rent:rooms/609671) +1 duplicate ad(s) | Dublin 7 | room | €628 /room | €628 | 4.3 km | 1.9 km | — | spotahome |
 | 45.9 | [Bed for rent in shared apartment in Dublin](https://www.spotahome.com/dublin/for-rent:rooms/1350066) +2 duplicate ad(s) | Dublin 9 | room | €628 /room | €628 | 5.6 km | 3.2 km | Available only from 01 Apr 2027 (after 01 Jan 2027) | spotahome |
@@ -76,8 +76,8 @@ Total listings collected: **1049** · Matching requirements (after de-duplicatio
 | Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
 | 58.8 | [2 beds Apartment – 14 The Lansdowne Pembroke Square Ballsbridge , Ballsbridge, D](https://www.myhome.ie/rentals/brochure/14-the-lansdowne-pembroke-square-ballsbridge-ballsbridge-dublin-4/5037876) | Ballsbridge (Dublin 4) | 2 | €2,800 | €933 | 0.5 km | 2.0 km | Available now – landlord may expect rent from before January | myhome |
-| 69.0 | [2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4](https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496) price €2,600 → €2,450 (−€150) | Ballsbridge (Dublin 4) | 2 | €2,450 | €817 | 0.9 km | 1.5 km | Available now – landlord may expect rent from before January | myhome |
-| 67.3 | [2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Gran](https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409) price €2,525 → €2,425 (−€100) | Grand Canal Dk (Dublin 4) | 2 | €2,425 | €808 | 1.2 km ≈ | 1.3 km ≈ | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
+| 69.0 | [2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4](https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496) | Ballsbridge (Dublin 4) | 2 | €2,450 | €817 | 0.9 km | 1.5 km | Available now – landlord may expect rent from before January | myhome |
+| 67.3 | [2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Gran](https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409) | Grand Canal Dk (Dublin 4) | 2 | €2,425 | €808 | 1.2 km ≈ | 1.3 km ≈ | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 64.7 | [2 beds Apartment – Cranmer Place, Cranmer Lane, Ringsend, Dublin 4](https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ringsend-dublin-4/5037748) | Ringsend (Dublin 4) | 2 | €2,600 | €867 | 0.9 km | 1.5 km | Available now – landlord may expect rent from before January | myhome |
 | 55.9 | [2 beds Terraced House – Byrne's Lane, Grand Canal Dk, Dublin 2](https://www.myhome.ie/rentals/brochure/byrne-s-lane-grand-canal-dk-dublin-2/5043780) | Grand Canal Dk (Dublin 2) | 2 | €2,900 | €967 | 1.7 km | 0.7 km | Available now – landlord may expect rent from before January | myhome |
 | 52.0 | [2 beds Terraced House – 14 Albert Court East, Dublin 2](https://www.myhome.ie/rentals/brochure/14-albert-court-east-dublin-2/5010235) | Dublin 2 | 2 | €2,950 | €983 | 1.3 km | 1.1 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
@@ -101,53 +101,46 @@ Total listings collected: **1049** · Matching requirements (after de-duplicatio
 | 45.0 | [2-bedroom apartment for rent in Docklands South, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/1340367) | Docklands (Dublin 2) | 2 | €3,300 | €1,100 | 1.5 km | 1.0 km | Available only from 01 Feb 2027 (after 01 Jan 2027) | spotahome |
 | 42.8 | [3 beds Semi-Detached – 42 High Park, Drumcondra, Dublin 9](https://www.myhome.ie/rentals/brochure/42-high-park-drumcondra-dublin-9/5035205) | Dublin 9 | 3 | €3,300 | €1,100 | 5.7 km | 3.6 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 
-## New matching listings this run (2)
+## New matching listings this run (1)
 
 | Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
-| 67.6 | [2 beds Apartment – 40 Spencer House, Custom House Square, Dublin 1](https://www.myhome.ie/rentals/brochure/40-spencer-house-custom-house-square-dublin-1/5043853) 🆕 | Custom House (Dublin 1) | 2 | €2,500 | €833 | 2.4 km | 0.3 km | Available now – landlord may expect rent from before January | myhome |
-| 45.9 | [Shared room in Royal Canal Terrace, Dublin](https://housinganywhere.com/room/ut1171834/ie/Dublin/royal-canal-terrace?page=3) 🆕 +10 duplicate ad(s) | — | room | €693 /room | €693 | 4.1 km | 1.8 km | Available only from 18 Mar 2027 (after 01 Jan 2027) | housinganywhere |
+| 53.0 | [2 beds Apartment – The Moorings, Ringsend, Dublin 4](https://www.myhome.ie/rentals/brochure/the-moorings-ringsend-dublin-4/5043867) 🆕 | Ringsend (Dublin 4) | 2 | €3,000 | €1,000 | 1.3 km | 1.7 km | Available now – landlord may expect rent from before January | myhome |
 
 ## Price changes
 
-- [2 beds Apartment – Apartment 32, The Dock Mill, Grand Mill Quay, Barrow St, Grand Canal Dk, Dublin 4, D04XR44](https://www.myhome.ie/rentals/brochure/apartment-32-the-dock-mill-grand-mill-quay-barrow-st-grand-canal-dk-dublin-4-d04xr44/5043409) – €2,525 → €2,425 (−€100) (myhome)
-- [1 bed Apartment – 4 Molesworth Place, South City Centre, Dublin 2, D02 XV02](https://www.myhome.ie/rentals/brochure/4-molesworth-place-south-city-centre-dublin-2-d02-xv02/5029550) – €2,150 → €2,075 (−€75) (myhome)
-- [2 beds Apartment – Cranmer Place, Cranmer Lane, Ballsbridge, Dublin 4](https://www.myhome.ie/rentals/brochure/cranmer-place-cranmer-lane-ballsbridge-dublin-4/5031496) – €2,600 → €2,450 (−€150) (myhome)
-- [Studio for rent in Portobello, Dublin](https://www.spotahome.com/dublin/for-rent:studios/612586) – €2,450 → €2,295 (−€155) (spotahome)
-- [Apartment in Ballsbridge Avenue, Dublin](https://housinganywhere.com/room/ut1527420/ie/Dublin/ballsbridge-avenue) – €2,500 → €2,350 (−€150) (housinganywhere)
+- [Studio for rent in Southside, Dublin](https://www.spotahome.com/dublin/for-rent:studios/1751383) – €1,695 → €1,895 (+€200) (spotahome)
 
 ## Removed since last run
 
-- [Shared room in Blessington Street, Dublin](https://housinganywhere.com/room/ut1118216/ie/Dublin/blessington-street?page=3) – €693, None bed, first seen 2026-11-16, last seen 2026-12-02 (housinganywhere)
-- [Shared room in Blessington Street, Dublin](https://housinganywhere.com/room/ut1150151/ie/Dublin/blessington-street?page=4) – €628, None bed, first seen 2026-11-20, last seen 2026-12-02 (housinganywhere)
-- [Shared room in Royal Canal Terrace, Dublin](https://housinganywhere.com/room/ut1221652/ie/Dublin/royal-canal-terrace?page=3) – €650, None bed, first seen 2026-11-16, last seen 2026-12-02 (housinganywhere)
-- [Private room in Bracken Hill, Dublin](https://housinganywhere.com/room/ut1225998/ie/Dublin/bracken-hill?page=7) – €950, None bed, first seen 2026-11-20, last seen 2026-12-02 (housinganywhere)
-- [Shared room in Shanard Road, Dublin](https://housinganywhere.com/room/ut1618937/ie/Dublin/shanard-road?page=3) – €650, None bed, first seen 2026-11-20, last seen 2026-12-02 (housinganywhere)
-- [Private room in High Park, Whitehall](https://housinganywhere.com/room/ut1734545/ie/Whitehall/high-park?page=4) – €860, None bed, first seen 2026-11-24, last seen 2026-12-02 (housinganywhere)
-- [Private room in Blackhorse Avenue, Dublin](https://housinganywhere.com/room/ut1745719/ie/Dublin/blackhorse-avenue?page=4) – €1,140, None bed, first seen 2026-11-20, last seen 2026-12-02 (housinganywhere)
-- [Private room in Francis Street, The Coombe](https://housinganywhere.com/room/ut1751352/ie/The%20Coombe/francis-street?page=2) – €1,250, None bed, first seen 2026-11-24, last seen 2026-12-02 (housinganywhere)
-- [Private room in Shanowen Drive, Beaumont](https://housinganywhere.com/room/ut1754358/ie/Beaumont/shanowen-drive?page=5) – €1,350, None bed, first seen 2026-11-24, last seen 2026-12-02 (housinganywhere)
-- [Private room in The Rise, Dublin](https://housinganywhere.com/room/ut879152/ie/Dublin/the-rise?page=6) – €1,140, None bed, first seen 2026-11-16, last seen 2026-12-02 (housinganywhere)
-- [Private room in Royal Canal Terrace, Dublin](https://housinganywhere.com/room/ut972220/ie/Dublin/royal-canal-terrace?page=5) – €1,180, None bed, first seen 2026-11-16, last seen 2026-12-02 (housinganywhere)
-- [2 beds Apartment – 10 Sandymount Green, Sandymount, Dublin 4](https://www.myhome.ie/rentals/brochure/10-sandymount-green-sandymount-dublin-4/4910873) – €4,200, 2 bed, first seen 2026-11-16, last seen 2026-12-02 (myhome)
-- [2 beds House – Joy Street, Ringsend, Dublin 4](https://www.myhome.ie/rentals/brochure/joy-street-ringsend-dublin-4/4928735) – €2,750, 2 bed, first seen 2026-11-16, last seen 2026-12-02 (myhome)
-- [4 beds House – Sandymount Avenue, Sandymount, Dublin 4](https://www.myhome.ie/rentals/brochure/sandymount-avenue-sandymount-dublin-4/5032552) – €10,500, 4 bed, first seen 2026-11-16, last seen 2026-12-02 (myhome)
-- [1 bed Apartment – Camden Street Lower, Dublin 2, Dublin](https://www.myhome.ie/rentals/brochure/camden-street-lower-dublin-2-dublin/5042482) – €1,850, 1 bed, first seen 2026-11-23, last seen 2026-12-02 (myhome)
-- [2-bed apartment for rent in South-West Inner City, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/1761176) – €3,694, 2 bed, first seen 2026-11-26, last seen 2026-12-02 (spotahome)
-- [Room for rent in student residence, Grangegorman](https://www.spotahome.com/dublin/for-rent:residences/315917) – €1,150, 1 bed, first seen 2026-11-29, last seen 2026-12-02 (spotahome)
-- [Room to rent in Student Hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/394985) – €1,122, 30 bed, first seen 2026-11-24, last seen 2026-12-02 (spotahome)
-- [Room to rent in Student Hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/395108) – €1,165, 21 bed, first seen 2026-12-02, last seen 2026-12-02 (spotahome)
-- [Room to rent in Student Hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/395126) – €1,126, 5 bed, first seen 2026-11-23, last seen 2026-12-02 (spotahome)
-- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/406902) – €5,550, 1 bed, first seen 2026-11-17, last seen 2026-12-02 (spotahome)
-- [Studio for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:studios/407212) – €5,100, 0 bed, first seen 2026-11-17, last seen 2026-12-02 (spotahome)
-- [Serviced 1 Bedroom Apartment to Rent in Dublin 2](https://www.spotahome.com/dublin/for-rent:apartments/410158) – €5,550, 1 bed, first seen 2026-11-17, last seen 2026-12-02 (spotahome)
-- [Serviced 2 Bedroom Apartment to Rent in Dublin 2](https://www.spotahome.com/dublin/for-rent:apartments/410187) – €7,200, 2 bed, first seen 2026-11-21, last seen 2026-12-02 (spotahome)
-- [Serviced 1 Bedroom Apartment to Rent in Dublin 18](https://www.spotahome.com/dublin/for-rent:apartments/412758) – €5,344, 1 bed, first seen 2026-11-16, last seen 2026-12-02 (spotahome)
-- [Rooms for rent in a Residence in Northside, Dublin](https://www.spotahome.com/dublin/for-rent:residences/443355) – €1,062, 1 bed, first seen 2026-12-02, last seen 2026-12-02 (spotahome)
-- [Room for rent in a Residence in Northside, Dublin](https://www.spotahome.com/dublin/for-rent:residences/443441) – €1,148, 1 bed, first seen 2026-12-02, last seen 2026-12-02 (spotahome)
-- [Ensuite Rooms in Student Residence in Dublin 1](https://www.spotahome.com/dublin/for-rent:residences/519929) – €1,180, 8 bed, first seen 2026-11-16, last seen 2026-12-02 (spotahome)
-- [Studio apartment for rent in Inchicore, Dublin](https://www.spotahome.com/dublin/for-rent:studios/623272) – €3,191, 0 bed, first seen 2026-12-02, last seen 2026-12-02 (spotahome)
-- [Studio apartment for rent in Dublin Docklands, Dublin](https://www.spotahome.com/dublin/for-rent:studios/701031) – €2,889, 0 bed, first seen 2026-11-21, last seen 2026-12-02 (spotahome)
+- [Private room in The Rise, Dublin](https://housinganywhere.com/room/ut1106439/ie/Dublin/the-rise?page=3) – €1,235, None bed, first seen 2026-11-19, last seen 2026-12-03 (housinganywhere)
+- [Private room in Seven Oaks, Dublin](https://housinganywhere.com/room/ut1127503/ie/Dublin/seven-oaks?page=3) – €975, None bed, first seen 2026-11-17, last seen 2026-12-03 (housinganywhere)
+- [Shared room in Blessington Street, Dublin](https://housinganywhere.com/room/ut1181795/ie/Dublin/blessington-street?page=4) – €628, None bed, first seen 2026-11-20, last seen 2026-12-03 (housinganywhere)
+- [Shared room in The Rise, Dublin](https://housinganywhere.com/room/ut1191017/ie/Dublin/the-rise?page=3) – €693, None bed, first seen 2026-11-16, last seen 2026-12-03 (housinganywhere)
+- [Apartment in Saint Joseph's Avenue, Dublin](https://housinganywhere.com/room/ut1243562/ie/Dublin/saint-joseph-s-avenue?page=2) – €1,850, 1 bed, first seen 2026-11-19, last seen 2026-12-03 (housinganywhere)
+- [Shared room in Phibsborough Road, Dublin](https://housinganywhere.com/room/ut1255047/ie/Dublin/phibsborough-road?page=6) – €790, None bed, first seen 2026-11-16, last seen 2026-12-03 (housinganywhere)
+- [Private room in Shanard Road, Dublin](https://housinganywhere.com/room/ut1347102/ie/Dublin/shanard-road?page=7) – €900, None bed, first seen 2026-11-16, last seen 2026-12-03 (housinganywhere)
+- [Shared room in Royal Canal Terrace, Dublin](https://housinganywhere.com/room/ut1370224/ie/Dublin/royal-canal-terrace?page=2) – €700, None bed, first seen 2026-11-30, last seen 2026-12-03 (housinganywhere)
+- [House in East Wall Road, Dublin](https://housinganywhere.com/room/ut1648817/ie/Dublin/east-wall-road?page=6) – €3,150, 2 bed, first seen 2026-11-27, last seen 2026-12-03 (housinganywhere)
+- [Studio in East Wall Road, Dublin](https://housinganywhere.com/room/ut1648847/ie/Dublin/east-wall-road?page=5) – €2,760, 0 bed, first seen 2026-12-01, last seen 2026-12-03 (housinganywhere)
+- [Private room in Shanowen Drive, Beaumont](https://housinganywhere.com/room/ut1754360/ie/Beaumont/shanowen-drive?page=5) – €1,350, None bed, first seen 2026-11-24, last seen 2026-12-03 (housinganywhere)
+- [2 beds Apartment – Apt,Towerville, St John's Road, Dublin 4, Sandymount, Dublin 4](https://www.myhome.ie/rentals/brochure/apt-towerville-st-john-s-road-dublin-4-sandymount-dublin-4/5030990) – €2,695, 2 bed, first seen 2026-11-16, last seen 2026-12-03 (myhome)
+- [2 beds Terraced House – 25 Fleming Road, Drumcondra, Dublin 9](https://www.myhome.ie/rentals/brochure/25-fleming-road-drumcondra-dublin-9/5038634) – €2,500, 2 bed, first seen 2026-11-16, last seen 2026-12-03 (myhome)
+- [3 beds Apartment – Lime House, Glass Bottle Ave, Dublin 4, Sandymount, Co. Dublin](https://www.myhome.ie/rentals/brochure/lime-house-glass-bottle-ave-dublin-4-sandymount-co-dublin/5042211) – €4,200, 3 bed, first seen 2026-12-03, last seen 2026-12-03 (myhome)
+- [1 bed Apartment – Lime House, Glass Bottle Avenue, Dublin 4, Sandymount, Co. Dublin](https://www.myhome.ie/rentals/brochure/lime-house-glass-bottle-avenue-dublin-4-sandymount-co-dublin/5042212) – €2,555, 1 bed, first seen 2026-12-03, last seen 2026-12-03 (myhome)
+- [2 beds Apartment – Lime House, Glass Bottle Ave, Dublin 4, Sandymount, Co. Dublin](https://www.myhome.ie/rentals/brochure/lime-house-glass-bottle-ave-dublin-4-sandymount-co-dublin/5042213) – €3,195, 2 bed, first seen 2026-12-03, last seen 2026-12-03 (myhome)
+- [1 bed Apartment – Rathlin House, Custom House Square, Mayor Street Lower, I.F.S.C., D1](https://www.myhome.ie/rentals/brochure/rathlin-house-custom-house-square-mayor-street-lower-i-f-s-c-d1/5043003) – €2,200, 1 bed, first seen 2026-11-26, last seen 2026-12-03 (myhome)
+- [3 beds Apartment – Lime House, Glass Bottle Ave, Dublin 4, D04 YRV1](https://www.myhome.ie/rentals/brochure/lime-house-glass-bottle-ave-dublin-4-d04-yrv1/5043751) – €4,200, 3 bed, first seen 2026-12-03, last seen 2026-12-03 (myhome)
+- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/406909) – €5,550, 1 bed, first seen 2026-11-18, last seen 2026-12-03 (spotahome)
+- [Serviced 1 Bedroom Apartment to Rent in Dublin 2](https://www.spotahome.com/dublin/for-rent:apartments/410179) – €5,550, 1 bed, first seen 2026-11-17, last seen 2026-12-03 (spotahome)
+- [Serviced 1 Bedroom Apartment to Rent in Dublin 18](https://www.spotahome.com/dublin/for-rent:apartments/412760) – €5,344, 1 bed, first seen 2026-11-17, last seen 2026-12-03 (spotahome)
+- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413761) – €5,550, 1 bed, first seen 2026-11-18, last seen 2026-12-03 (spotahome)
+- [Rooms for rent in a Residence in Northside, Dublin](https://www.spotahome.com/dublin/for-rent:residences/443350) – €1,062, 1 bed, first seen 2026-11-28, last seen 2026-12-03 (spotahome)
+- [Room for rent in a Residence in Northside, Dublin](https://www.spotahome.com/dublin/for-rent:residences/443401) – €1,196, 1 bed, first seen 2026-11-26, last seen 2026-12-03 (spotahome)
+- [Studio apartment for rent in Inchicore, Dublin](https://www.spotahome.com/dublin/for-rent:studios/623290) – €3,191, 0 bed, first seen 2026-12-03, last seen 2026-12-03 (spotahome)
+- [Studio apartment for rent in Dublin Docklands, Dublin](https://www.spotahome.com/dublin/for-rent:studios/701033) – €2,889, 0 bed, first seen 2026-11-16, last seen 2026-12-03 (spotahome)
+- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766701) – €3,850, 2 bed, first seen 2026-11-18, last seen 2026-12-03 (spotahome)
+- [Serviced studio apartment for rent in North City, Dublin](https://www.spotahome.com/dublin/for-rent:studios/866930) – €5,763, 0 bed, first seen 2026-11-18, last seen 2026-12-03 (spotahome)
 
 ## Notes
 
