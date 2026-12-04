@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import hashlib
+import re
 from dataclasses import asdict, dataclass, field
 from typing import Any, Optional
 
@@ -32,6 +33,27 @@ def tier_labels(occupants: int = DEFAULT_OCCUPANTS) -> dict[int, str]:
 def sofa_fallback(search_cfg: dict) -> bool:
     """Whether a place one bedroom short (one person on the sofa bed) still counts."""
     return bool(search_cfg.get("sofa_bed_fallback", True))
+
+
+def studio_fallback(search_cfg: dict) -> bool:
+    """Whether a studio counts as the sofa-bed option: only for two people (one bed + one sofa bed)."""
+    occupants = int(search_cfg.get("occupants", DEFAULT_OCCUPANTS))
+    return occupants == 2 and sofa_fallback(search_cfg) and bool(search_cfg.get("sofa_bed_includes_studios", False))
+
+
+def include_shared(search_cfg: dict) -> bool:
+    """Whether rooms in shared properties make the shortlist."""
+    return bool(search_cfg.get("include_shared", True))
+
+
+_STUDIO_RE = re.compile(r"\bstudio\b", re.I)
+
+
+def is_studio(lst: "Listing") -> bool:
+    """A one-room apartment: no separate bedroom."""
+    if lst.bedrooms == 0:
+        return True
+    return lst.bedrooms is None and bool(_STUDIO_RE.search(f"{lst.property_type or ''} {lst.title or ''}"))
 
 
 def budget_limits(search_cfg: dict) -> tuple[float, float]:

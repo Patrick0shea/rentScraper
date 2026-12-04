@@ -81,9 +81,9 @@ def test_full_pipeline_offline(offline_cfg):
     shortlist = json.loads((out / "shortlist.json").read_text())
     uids = {x["uid"] for x in shortlist}
     assert "myhome:4" not in uids  # €3,200 over budget
-    assert "myhome:3" not in uids  # studio
-    assert "myhome:2" not in uids  # 1 bed: two bedrooms needed
-    assert "spotahome:502" in uids  # shared, €900/room
+    assert "myhome:3" in uids  # studio + sofa bed
+    assert "myhome:2" in uids  # 1-bed + sofa bed
+    assert "spotahome:502" not in uids  # shared rooms are left out
     # the cross-site duplicate appears once in the shortlist
     assert len({"myhome:1", "spotahome:501"} & uids) == 1
     best = shortlist[0]
@@ -101,9 +101,9 @@ def test_full_pipeline_offline(offline_cfg):
         assert float(row["cost_per_person_eur"]) <= 1000
 
     summary = (out / "summary.md").read_text()
-    for heading in ("Best 2+ bedroom", "Cheapest per person", "Best locations", "Sources this run"):
+    for heading in ("Best 2+ bedroom", "Best 1-bed or studio alternatives", "Cheapest per person", "Best locations", "Sources this run"):
         assert heading in summary
-    assert "sofa bed" not in summary
+    assert "Shared accommodation" not in summary and "| studio |" in summary
     assert "https://www.myhome.ie/rentals/brochure/test-1/1" in summary or "https://www.spotahome.com/dublin/for-rent:apartments/501" in summary
     assert "blocked" in summary
 

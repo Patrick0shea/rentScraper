@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from ..http import BlockedError, PoliteSession, RobotsDisallowedError, ScrapeError
-from ..models import DEFAULT_OCCUPANTS, Listing, budget_limits, sofa_fallback
+from ..models import DEFAULT_OCCUPANTS, Listing, budget_limits, include_shared, is_studio, sofa_fallback, studio_fallback
 
 # Source run statuses
 OK = "ok"  # every configured search page was fetched
@@ -88,7 +88,9 @@ class Source:
         if rent is None:
             return False
         if listing.accommodation == "shared":
-            return rent <= max_pp
+            return include_shared(self.search_cfg) and rent <= max_pp
+        if is_studio(listing) and studio_fallback(self.search_cfg):
+            return rent <= max_total
         if listing.bedrooms is not None and listing.bedrooms < min_beds:
             return False
         return rent <= max_total

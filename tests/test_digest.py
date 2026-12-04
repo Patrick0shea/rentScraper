@@ -35,6 +35,18 @@ def test_title_and_highlights(out):
     assert "€3,200/month (€800 each)](https://example.test/myhome:2)" in hl
 
 
+def test_studios_and_no_shared_section(out):
+    report = json.loads((out / "run_report.json").read_text())
+    report["search"] = {"occupants": 2, "sofa_bed_includes_studios": True, "include_shared": False}
+    (out / "run_report.json").write_text(json.dumps(report))
+    title, hl = digest.headline(out)
+    assert "1× 1-bed or studio + sofa" in title
+    assert "(1 2+ bed, 1 1-bed or studio + sofa)" in hl
+    body = digest.build_body(out, None, None, None)
+    assert "1 bed or studio entire properties (one person on the sofa bed)" in body
+    assert "Shared" not in body and "rs:spotahome:3" not in body
+
+
 def test_no_sofa_section_when_fallback_off(out):
     report = json.loads((out / "run_report.json").read_text())
     report["search"] = {"occupants": 2, "sofa_bed_fallback": False}

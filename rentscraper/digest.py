@@ -26,10 +26,10 @@ SECTION_LIMITS = {1: 40, 2: 30, 3: 15}
 DEFAULT_OCCUPANTS = 2
 
 
-def section_titles(n: int) -> dict[int, str]:
+def section_titles(n: int, studios: bool = False) -> dict[int, str]:
     return {
         1: f"🏠 {n}+ bed entire properties",
-        2: f"🛋️ {n - 1} bed entire properties (one person on the sofa bed)",
+        2: f"🛋️ {n - 1} bed{' or studio' if studios else ''} entire properties (one person on the sofa bed)",
         3: "🚪 Shared – price is per room (last resort)",
     }
 
@@ -40,6 +40,19 @@ def _occupants(report: dict) -> int:
 
 def _use_sofa(report: dict) -> bool:
     return (report.get("search") or {}).get("sofa_bed_fallback", True) is not False
+
+
+def _use_shared(report: dict) -> bool:
+    return (report.get("search") or {}).get("include_shared", True) is not False
+
+
+def _studios(report: dict) -> bool:
+    s = report.get("search") or {}
+    return _use_sofa(report) and bool(s.get("sofa_bed_includes_studios")) and _occupants(report) == 2
+
+
+def _tiers(report: dict) -> tuple[int, ...]:
+    return tuple(t for t, on in ((1, True), (2, _use_sofa(report)), (3, _use_shared(report))) if on)
 
 
 def _load(out_dir: Path) -> tuple[dict, list[dict]]:
@@ -63,11 +76,16 @@ def headline(out_dir: Path) -> tuple[str, str]:
     shared = [x for x in shortlist if x.get("tier") == 3]
     new = [x for x in shortlist if x.get("is_new")]
     new_full = [x for x in new if x.get("tier") == 1]
-    sofa_txt = f"{len(sofa)}× {n - 1}-bed + sofa, " if _use_sofa(report) else ""
+    sofa_kind = f"{n - 1}-bed" + (" or studio" if _studios(report) else "")
+    sofa_txt = f"{len(sofa)}× {sofa_kind} + sofa, " if _use_sofa(report) else ""
     title = f"Dublin rentals – {date}: {len(full)}× {n}-bed, {sofa_txt}{len(new)} new"
-    sofa_txt = f"{len(sofa)} {n - 1}-bed + sofa, " if _use_sofa(report) else ""
+    counts = [f"{len(full)} {n}+ bed"]
+    if _use_sofa(report):
+        counts.append(f"{len(sofa)} {sofa_kind} + sofa")
+    if _use_shared(report):
+        counts.append(f"{len(shared)} shared")
     bits = [
-        f"**{len(shortlist)}** matching listings ({len(full)} {n}+ bed, {sofa_txt}{len(shared)} shared)",
+        f"**{len(shortlist)}** matching listings ({', '.join(counts)})",
         f"**{len(new)}** new since the last run" + (f", including **{len(new_full)} {n}+ bed**" if new_full else ""),
         f"{report.get('price_changes', 0)} price changes, {report.get('removed', 0)} removed",
     ]
@@ -96,7 +114,8 @@ def checkbox_line(x: dict) -> str:
         size = "room"
     else:
         price = f"**€{rent:,.0f}/mo** (€{each:,.0f} each)" if rent is not None and each is not None else "**price ?**"
-        size = f"{x['bedrooms']} bed" if x.get("bedrooms") is not None else "? bed"
+        beds = x.get("bedrooms")
+        size = "studio" if beds == 0 else (f"{beds} bed" if beds is not None else "? bed")
     dists = x.get("distances_km") or {}
     dist = " / ".join(f"{name.split()[0]} {km:.1f} km" for name, km in dists.items())
     approx = "≈" if x.get("coords_approximate") and dist else ""
@@ -124,7 +143,7 @@ def checkbox_line(x: dict) -> str:
 def build_body(out_dir: Path, mention: Optional[str], run_url: Optional[str], data_url: Optional[str]) -> str:
     _, highlights = headline(out_dir)
     report, shortlist = _load(out_dir)
-    titles = section_titles(_occupants(report))
+    titles = section_titles(_occupants(report), _studios(report))
     links = []
     if data_url:
         links.append(f"[full summary – cheapest, best locations, near misses, removed]({data_url})")
@@ -140,7 +159,7 @@ def build_body(out_dir: Path, mention: Optional[str], run_url: Optional[str], da
     )
     if links:
         out.append(" · ".join(links) + "\n")
-    for tier in (1, 2, 3) if _use_sofa(report) else (1, 3):
+    for tier in _tiers(report):
         items = sorted([x for x in shortlist if x.get("tier") == tier], key=lambda x: -(x.get("score") or 0))
         out.append(f"\n### {titles[tier]} ({len(items)})\n")
         if not items:

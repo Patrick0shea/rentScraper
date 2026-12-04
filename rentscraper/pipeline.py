@@ -92,7 +92,7 @@ def run(
         "run_at": run_ts,
         "search": {k: cfg["search"].get(k) for k in (
             "occupants", "max_total_monthly_rent_eur", "max_per_person_monthly_eur", "budget_stretch_pct",
-            "sofa_bed_fallback")},
+            "sofa_bed_fallback", "sofa_bed_includes_studios", "include_shared")},
         "sources": source_dicts,
         "total_listings": len(listings),
         "shortlisted": len(shortlist),

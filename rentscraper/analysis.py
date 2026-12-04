@@ -17,7 +17,10 @@ from .models import (
     UNKNOWN,
     Listing,
     budget_limits,
+    include_shared,
+    is_studio,
     sofa_fallback,
+    studio_fallback,
 )
 from .parsing import parse_date
 
@@ -42,7 +45,9 @@ def classify_accommodation(lst: Listing) -> str:
                 return SHARED
         return lst.accommodation
     text = f"{lst.title} {lst.property_type or ''} {lst.description or ''}"
-    return SHARED if SHARED_PATTERNS.search(text) else (ENTIRE if lst.bedrooms else UNKNOWN)
+    if SHARED_PATTERNS.search(text):
+        return SHARED
+    return ENTIRE if lst.bedrooms or is_studio(lst) else UNKNOWN
 
 
 def _months(n: int, unit: str) -> int:
@@ -200,6 +205,9 @@ def enrich(lst: Listing, cfg: dict, today: Optional[date] = None) -> Listing:
         lst.notes.append(
             f"{lst.bedrooms} bed – one person needs the sofa bed / couch; check the living room suits"
         )
+    elif lst.accommodation == ENTIRE and is_studio(lst) and studio_fallback(s):
+        lst.tier = TIER_SOFA
+        lst.notes.append("Studio – one room for both of you; one person on the sofa bed. Check there is one")
     else:
         lst.tier = TIER_OTHER
 
@@ -228,6 +236,8 @@ def score(lst: Listing, cfg: dict) -> Optional[float]:
     _, max_pp = budget_limits(cfg["search"])
     price_s = _lin(lst.cost_per_person_eur, target_pp * 0.6, max_pp) if lst.cost_per_person_eur <= max_pp else 0.0
     bed_s = {TIER_FULL: 1.0, TIER_SOFA: 0.6, TIER_SHARED: 0.25}.get(lst.tier, 0.0)
+    if lst.tier == TIER_SOFA and is_studio(lst):
+        bed_s = 0.45  # a separate bedroom beats one shared room
     if lst.distances_km:
         avg = sum(lst.distances_km.values()) / len(lst.distances_km)
         prox_s = _lin(avg, sc.get("proximity_full_score_km", 1.5), sc.get("proximity_zero_score_km", 8.0))
@@ -256,6 +266,8 @@ def is_shortlisted(lst: Listing, cfg: dict) -> bool:
     if not lst.within_budget or lst.contacted:
         return False
     if lst.tier == TIER_OTHER and not s.get("include_one_bed_and_studios", False):
+        return False
+    if lst.tier == TIER_SHARED and not include_shared(s):
         return False
     if lst.status != "active" or (lst.duplicate_group and lst.extra.get("_duplicate_secondary")):
         return False

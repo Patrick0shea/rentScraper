@@ -36,6 +36,13 @@ def test_shared_room_cost_is_per_room(cfg):
     assert any("2 rooms needed" in n for n in l.notes)
 
 
+def test_shared_rooms_left_out_unless_switched_on(cfg):
+    l = enrich(make(rent_monthly_eur=900, accommodation=SHARED), cfg, TODAY)
+    assert l.within_budget and not is_shortlisted(l, cfg)
+    cfg["search"]["include_shared"] = True
+    assert is_shortlisted(l, cfg)
+
+
 def test_budget_filter_rejects_over_2000(cfg):
     l = enrich(make(rent_monthly_eur=2001, bedrooms=2), cfg, TODAY)
     assert l.within_budget is False
@@ -47,18 +54,28 @@ def test_shared_room_over_1000_rejected(cfg):
     assert l.within_budget is False
 
 
-def test_two_beds_needed_one_bed_and_studio_excluded(cfg):
+def test_one_bed_and_studio_are_sofa_bed_option(cfg):
     one = enrich(make(sid="1", rent_monthly_eur=1600, bedrooms=1), cfg, TODAY)
-    studio = enrich(make(sid="0", rent_monthly_eur=1400, bedrooms=0, property_type="Studio"), cfg, TODAY)
-    assert one.tier == TIER_OTHER and not is_shortlisted(one, cfg)
-    assert studio.tier == TIER_OTHER and not is_shortlisted(studio, cfg)
-
-
-def test_sofa_bed_fallback_can_be_switched_on(cfg):
-    cfg["search"]["sofa_bed_fallback"] = True
-    one = enrich(make(rent_monthly_eur=1600, bedrooms=1), cfg, TODAY)
+    studio = enrich(make(sid="0", rent_monthly_eur=1600, bedrooms=0, property_type="Studio"), cfg, TODAY)
     assert one.tier == TIER_SOFA and is_shortlisted(one, cfg)
     assert one.tier_label == "1 bed entire property (sofa bed needed)"
+    assert studio.tier == TIER_SOFA and is_shortlisted(studio, cfg)
+    assert any(n.startswith("Studio – one room") for n in studio.notes)
+    assert studio.score < one.score  # a separate bedroom ranks higher
+
+
+def test_studio_detected_from_text_when_bedrooms_unknown(cfg):
+    l = enrich(make(source="daft", accommodation="unknown", rent_monthly_eur=1500, title="Studio apartment, Ringsend"), cfg, TODAY)
+    assert l.tier == TIER_SOFA
+
+
+def test_studios_and_sofa_bed_can_be_switched_off(cfg):
+    cfg["search"]["sofa_bed_includes_studios"] = False
+    studio = enrich(make(sid="0", rent_monthly_eur=1400, bedrooms=0), cfg, TODAY)
+    assert studio.tier == TIER_OTHER and not is_shortlisted(studio, cfg)
+    cfg["search"]["sofa_bed_fallback"] = False
+    one = enrich(make(sid="1", rent_monthly_eur=1600, bedrooms=1), cfg, TODAY)
+    assert one.tier == TIER_OTHER and not is_shortlisted(one, cfg)
 
 
 def four_people(cfg, stretch=10):
