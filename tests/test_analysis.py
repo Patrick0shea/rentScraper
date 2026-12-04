@@ -18,11 +18,11 @@ def make(**kw):
 
 
 def test_entire_property_cost_per_person(cfg):
-    l = enrich(make(rent_monthly_eur=2700, bedrooms=3, latitude=BALLSBRIDGE[0], longitude=BALLSBRIDGE[1]), cfg, TODAY)
+    l = enrich(make(rent_monthly_eur=1800, bedrooms=2, latitude=BALLSBRIDGE[0], longitude=BALLSBRIDGE[1]), cfg, TODAY)
     assert l.cost_per_person_eur == 900
-    assert l.total_monthly_for_group_eur == 2700
+    assert l.total_monthly_for_group_eur == 1800
     assert l.tier == TIER_FULL
-    assert l.tier_label == "3+ bed entire property"
+    assert l.tier_label == "2+ bed entire property"
     assert l.within_budget is True
     assert l.area.startswith("Ballsbridge")
     assert set(l.distances_km) == {"AWS Ballsbridge", "Dogpatch Labs"}
@@ -31,13 +31,13 @@ def test_entire_property_cost_per_person(cfg):
 def test_shared_room_cost_is_per_room(cfg):
     l = enrich(make(rent_monthly_eur=900, accommodation=SHARED, bedrooms=4), cfg, TODAY)
     assert l.cost_per_person_eur == 900
-    assert l.total_monthly_for_group_eur == 2700
+    assert l.total_monthly_for_group_eur == 1800
     assert l.tier == TIER_SHARED
-    assert any("3 rooms needed" in n for n in l.notes)
+    assert any("2 rooms needed" in n for n in l.notes)
 
 
-def test_budget_filter_rejects_over_3000(cfg):
-    l = enrich(make(rent_monthly_eur=3001, bedrooms=3), cfg, TODAY)
+def test_budget_filter_rejects_over_2000(cfg):
+    l = enrich(make(rent_monthly_eur=2001, bedrooms=2), cfg, TODAY)
     assert l.within_budget is False
     assert not is_shortlisted(l, cfg)
 
@@ -47,11 +47,12 @@ def test_shared_room_over_1000_rejected(cfg):
     assert l.within_budget is False
 
 
-def test_two_bed_is_fallback_tier_and_one_bed_excluded(cfg):
-    two = enrich(make(rent_monthly_eur=2400, bedrooms=2), cfg, TODAY)
-    one = enrich(make(rent_monthly_eur=1800, bedrooms=1), cfg, TODAY)
-    assert two.tier == TIER_SOFA and is_shortlisted(two, cfg)
-    assert one.tier == TIER_OTHER and not is_shortlisted(one, cfg)
+def test_one_bed_is_fallback_tier_and_studio_excluded(cfg):
+    one = enrich(make(sid="1", rent_monthly_eur=1600, bedrooms=1), cfg, TODAY)
+    studio = enrich(make(sid="0", rent_monthly_eur=1400, bedrooms=0, property_type="Studio"), cfg, TODAY)
+    assert one.tier == TIER_SOFA and is_shortlisted(one, cfg)
+    assert one.tier_label == "1 bed entire property (sofa bed needed)"
+    assert studio.tier == TIER_OTHER and not is_shortlisted(studio, cfg)
 
 
 def four_people(cfg, stretch=10):
@@ -90,10 +91,10 @@ def test_room_ad_on_general_site_is_classified_shared(cfg):
     assert l.accommodation == SHARED
 
 
-def test_score_prefers_three_bed_close_and_cheap(cfg):
-    a = enrich(make(sid="a", rent_monthly_eur=2600, bedrooms=3, latitude=BALLSBRIDGE[0], longitude=BALLSBRIDGE[1]), cfg, TODAY)
-    b = enrich(make(sid="b", rent_monthly_eur=2600, bedrooms=2, latitude=BALLSBRIDGE[0], longitude=BALLSBRIDGE[1]), cfg, TODAY)
-    c = enrich(make(sid="c", rent_monthly_eur=2600, bedrooms=3, address="Somewhere", latitude=FAR_AWAY[0], longitude=FAR_AWAY[1]), cfg, TODAY)
+def test_score_prefers_two_bed_close_and_cheap(cfg):
+    a = enrich(make(sid="a", rent_monthly_eur=1700, bedrooms=2, latitude=BALLSBRIDGE[0], longitude=BALLSBRIDGE[1]), cfg, TODAY)
+    b = enrich(make(sid="b", rent_monthly_eur=1700, bedrooms=1, latitude=BALLSBRIDGE[0], longitude=BALLSBRIDGE[1]), cfg, TODAY)
+    c = enrich(make(sid="c", rent_monthly_eur=1700, bedrooms=2, address="Somewhere", latitude=FAR_AWAY[0], longitude=FAR_AWAY[1]), cfg, TODAY)
     assert a.score > b.score
     assert a.score > c.score
     assert not is_shortlisted(c, cfg)  # beyond max_distance_km

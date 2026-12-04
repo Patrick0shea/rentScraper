@@ -23,7 +23,7 @@ from .contacted import marker
 # GitHub rejects issue bodies over 65,536 characters.
 MAX_BODY = 60000
 SECTION_LIMITS = {1: 40, 2: 30, 3: 15}
-DEFAULT_OCCUPANTS = 3
+DEFAULT_OCCUPANTS = 2
 
 
 def section_titles(n: int) -> dict[int, str]:
