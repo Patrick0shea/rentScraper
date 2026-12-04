@@ -29,6 +29,11 @@ def tier_labels(occupants: int = DEFAULT_OCCUPANTS) -> dict[int, str]:
     }
 
 
+def sofa_fallback(search_cfg: dict) -> bool:
+    """Whether a place one bedroom short (one person on the sofa bed) still counts."""
+    return bool(search_cfg.get("sofa_bed_fallback", True))
+
+
 def budget_limits(search_cfg: dict) -> tuple[float, float]:
     """Hard (total, per person) limits: the target budget plus the allowed stretch."""
     stretch = 1 + float(search_cfg.get("budget_stretch_pct", 0)) / 100

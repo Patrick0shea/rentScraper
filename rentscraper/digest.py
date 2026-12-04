@@ -38,6 +38,10 @@ def _occupants(report: dict) -> int:
     return int((report.get("search") or {}).get("occupants") or DEFAULT_OCCUPANTS)
 
 
+def _use_sofa(report: dict) -> bool:
+    return (report.get("search") or {}).get("sofa_bed_fallback", True) is not False
+
+
 def _load(out_dir: Path) -> tuple[dict, list[dict]]:
     try:
         report = json.loads((out_dir / "run_report.json").read_text(encoding="utf-8"))
@@ -59,9 +63,11 @@ def headline(out_dir: Path) -> tuple[str, str]:
     shared = [x for x in shortlist if x.get("tier") == 3]
     new = [x for x in shortlist if x.get("is_new")]
     new_full = [x for x in new if x.get("tier") == 1]
-    title = f"Dublin rentals – {date}: {len(full)}× {n}-bed, {len(sofa)}× {n - 1}-bed + sofa, {len(new)} new"
+    sofa_txt = f"{len(sofa)}× {n - 1}-bed + sofa, " if _use_sofa(report) else ""
+    title = f"Dublin rentals – {date}: {len(full)}× {n}-bed, {sofa_txt}{len(new)} new"
+    sofa_txt = f"{len(sofa)} {n - 1}-bed + sofa, " if _use_sofa(report) else ""
     bits = [
-        f"**{len(shortlist)}** matching listings ({len(full)} {n}+ bed, {len(sofa)} {n - 1}-bed + sofa, {len(shared)} shared)",
+        f"**{len(shortlist)}** matching listings ({len(full)} {n}+ bed, {sofa_txt}{len(shared)} shared)",
         f"**{len(new)}** new since the last run" + (f", including **{len(new_full)} {n}+ bed**" if new_full else ""),
         f"{report.get('price_changes', 0)} price changes, {report.get('removed', 0)} removed",
     ]
@@ -134,7 +140,7 @@ def build_body(out_dir: Path, mention: Optional[str], run_url: Optional[str], da
     )
     if links:
         out.append(" · ".join(links) + "\n")
-    for tier in (1, 2, 3):
+    for tier in (1, 2, 3) if _use_sofa(report) else (1, 3):
         items = sorted([x for x in shortlist if x.get("tier") == tier], key=lambda x: -(x.get("score") or 0))
         out.append(f"\n### {titles[tier]} ({len(items)})\n")
         if not items:

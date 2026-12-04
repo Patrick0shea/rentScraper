@@ -35,6 +35,17 @@ def test_title_and_highlights(out):
     assert "€3,200/month (€800 each)](https://example.test/myhome:2)" in hl
 
 
+def test_no_sofa_section_when_fallback_off(out):
+    report = json.loads((out / "run_report.json").read_text())
+    report["search"] = {"occupants": 2, "sofa_bed_fallback": False}
+    (out / "run_report.json").write_text(json.dumps(report))
+    title, hl = digest.headline(out)
+    assert "sofa" not in title and "sofa" not in hl
+    assert "(1 2+ bed, 1 shared)" in hl
+    body = digest.build_body(out, None, None, None)
+    assert "2+ bed entire properties" in body and "sofa" not in body
+
+
 def test_body_has_checkbox_per_listing_with_marker(out):
     body = digest.build_body(out, "someone", "https://github.com/o/r/actions/runs/1", "https://github.com/o/r/blob/scraper-data/summary.md")
     assert body.startswith("@someone")

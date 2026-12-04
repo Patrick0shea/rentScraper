@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from typing import Optional
 
 from ..http import BlockedError, PoliteSession, RobotsDisallowedError, ScrapeError
-from ..models import DEFAULT_OCCUPANTS, Listing, budget_limits
+from ..models import DEFAULT_OCCUPANTS, Listing, budget_limits, sofa_fallback
 
 # Source run statuses
 OK = "ok"  # every configured search page was fetched
@@ -82,7 +82,8 @@ class Source:
     def is_candidate(self, listing: Listing) -> bool:
         """Cheap pre-filter deciding whether a detail page is worth fetching."""
         max_total, max_pp = budget_limits(self.search_cfg)
-        min_beds = max(1, int(self.search_cfg.get("occupants", DEFAULT_OCCUPANTS)) - 1)
+        occupants = int(self.search_cfg.get("occupants", DEFAULT_OCCUPANTS))
+        min_beds = max(1, occupants - 1) if sofa_fallback(self.search_cfg) else occupants
         rent = listing.rent_monthly_eur
         if rent is None:
             return False

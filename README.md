@@ -22,9 +22,9 @@ and removed adverts.
 |---|---|
 | Budget €2,000/month total, €1,000/person | Entire property: rent ÷ 2. Shared: rent is per room, so the total assumes 2 rooms at that price. Anything over either limit is excluded from the shortlist (kept in `all_listings`). |
 | 1st choice: entire 2-bed | Tier 1, highest bedroom score |
-| 2nd choice: entire 1-bed + sofa bed | Tier 2, flagged "one person needs the sofa bed". Studios are excluded. |
+| No 1-beds or studios | Entire places need at least 2 bedrooms; anything smaller is left out of the shortlist (kept in `all_listings`). |
 | Last resort: shared | Tier 3, price per room |
-| Group size | `search.occupants` in `config.json` (now 2). The tiers follow it: N+ beds, then N−1 beds + sofa, then shared rooms. Optional `budget_stretch_pct` (now 0) lets listings up to that % over the budget into the shortlist, marked 💸 *above target*. |
+| Group size | `search.occupants` in `config.json` (now 2). The tiers follow it: N+ beds, then shared rooms. Set `sofa_bed_fallback` to `true` to also shortlist N−1 bed places with one person on the sofa bed. Optional `budget_stretch_pct` (now 0) lets listings up to that % over the budget into the shortlist, marked 💸 *above target*. |
 | Location | Distance to both offices (straight line), plus a bonus for the named areas (Ballsbridge, Donnybrook, Sandymount, Ringsend, Irishtown, Grand Canal Dock, Docklands, IFSC, North Wall, East Wall, Pearse Street) and for Dublin 1/2/4 |
 | Score (0–100) | 35% price per person, 30% bedrooms, 25% proximity, 10% area, minus a penalty for availability risk. Weights are in `config.json`. |
 | Jan–May 2027 availability | Flags: available only after early January; available only until a date before end of May ("till Spring 2027"); minimum lease longer than 5 months ("12 month lease", "1 year lease", "long-term let"); availability not stated. Listings that only become free in May or later are excluded. |
@@ -38,7 +38,7 @@ Status as observed from a cloud server on 16 November 2026.
 
 | Site | Status | How |
 |---|---|---|
-| **MyHome.ie** | ✅ Working | Server-rendered search JSON (`ng-state`) for Dublin 1, 2, 3, 4. Detail pages are fetched for in-budget 1+ bed candidates (description, Eircode). robots.txt allows the clean paths and `?page=N`. It disallows other query strings, so filtering happens locally. |
+| **MyHome.ie** | ✅ Working | Server-rendered search JSON (`ng-state`) for Dublin 1, 2, 3, 4. Detail pages are fetched for in-budget 2+ bed candidates (description, Eircode). robots.txt allows the clean paths and `?page=N`. It disallows other query strings, so filtering happens locally. |
 | **Spotahome** | ✅ Working | Mid-term platform (1–11+ months), well suited to a 5-month let. Listing data comes from the server-rendered page payload, with clean `/page:N` pagination. `?budget=` and `?move-in=` are disallowed by robots.txt, so they are not used. |
 | **HousingAnywhere** | ✅ Working | Mid-term platform. Server-rendered listing cards (about 8 per page). Detail pages give coordinates. `/api/*` is disallowed by robots.txt and is **not** used. |
 | **Daft.ie** | ⛔ Blocked | Cloudflare managed challenge (`cf-mitigated: challenge`) for automated clients, including on `robots.txt`. The scraper reports `blocked` and moves on; it does not bypass the challenge. A parser for Daft's page data is included in case access becomes possible. Daft's partner API needs a key issued by Daft and isn't used. |
@@ -52,7 +52,7 @@ Every run's status for each site is shown at the top of `summary.md` and in
 
 **Using the blocked sites yourself:** Daft.ie, Property.ie and Rent.ie all
 offer free saved-search email alerts. Set up an alert for Dublin 1/2/4,
-1+ beds, max €2,000 to cover those sites without automation.
+2+ beds, max €2,000 to cover those sites without automation.
 
 ### Why no Playwright?
 
@@ -103,7 +103,7 @@ A full run takes about 5–10 minutes because of the delays. Results go to `outp
 
 | File | Contents |
 |---|---|
-| `summary.md` | Readable report: site status, best 2-beds, best 1-beds (+ sofa), shared options, cheapest per person, best locations, near misses (≤10% over budget), new listings, price changes, removed listings. All entries link to the original adverts. |
+| `summary.md` | Readable report: site status, best 2-beds, shared options, cheapest per person, best locations, near misses (≤10% over budget), new listings, price changes, removed listings. All entries link to the original adverts. |
 | `shortlist.csv` / `.json` | Listings that meet the requirements (de-duplicated), best first |
 | `all_listings.csv` / `.json` | Everything collected this run, including over-budget and duplicates |
 | `run_report.json` | Per-site status, counts and errors |

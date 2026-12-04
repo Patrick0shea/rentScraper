@@ -47,17 +47,23 @@ def test_shared_room_over_1000_rejected(cfg):
     assert l.within_budget is False
 
 
-def test_one_bed_is_fallback_tier_and_studio_excluded(cfg):
+def test_two_beds_needed_one_bed_and_studio_excluded(cfg):
     one = enrich(make(sid="1", rent_monthly_eur=1600, bedrooms=1), cfg, TODAY)
     studio = enrich(make(sid="0", rent_monthly_eur=1400, bedrooms=0, property_type="Studio"), cfg, TODAY)
+    assert one.tier == TIER_OTHER and not is_shortlisted(one, cfg)
+    assert studio.tier == TIER_OTHER and not is_shortlisted(studio, cfg)
+
+
+def test_sofa_bed_fallback_can_be_switched_on(cfg):
+    cfg["search"]["sofa_bed_fallback"] = True
+    one = enrich(make(rent_monthly_eur=1600, bedrooms=1), cfg, TODAY)
     assert one.tier == TIER_SOFA and is_shortlisted(one, cfg)
     assert one.tier_label == "1 bed entire property (sofa bed needed)"
-    assert studio.tier == TIER_OTHER and not is_shortlisted(studio, cfg)
 
 
 def four_people(cfg, stretch=10):
     cfg["search"].update(occupants=4, max_total_monthly_rent_eur=4000, max_per_person_monthly_eur=1000,
-                         budget_stretch_pct=stretch)
+                         budget_stretch_pct=stretch, sofa_bed_fallback=True)
     return cfg
 
 

@@ -82,7 +82,7 @@ def test_full_pipeline_offline(offline_cfg):
     uids = {x["uid"] for x in shortlist}
     assert "myhome:4" not in uids  # €3,200 over budget
     assert "myhome:3" not in uids  # studio
-    assert "myhome:2" in uids  # 1-bed + sofa fallback
+    assert "myhome:2" not in uids  # 1 bed: two bedrooms needed
     assert "spotahome:502" in uids  # shared, €900/room
     # the cross-site duplicate appears once in the shortlist
     assert len({"myhome:1", "spotahome:501"} & uids) == 1
@@ -101,8 +101,9 @@ def test_full_pipeline_offline(offline_cfg):
         assert float(row["cost_per_person_eur"]) <= 1000
 
     summary = (out / "summary.md").read_text()
-    for heading in ("Best 2+ bedroom", "Best 1-bedroom alternatives", "Cheapest per person", "Best locations", "Sources this run"):
+    for heading in ("Best 2+ bedroom", "Cheapest per person", "Best locations", "Sources this run"):
         assert heading in summary
+    assert "sofa bed" not in summary
     assert "https://www.myhome.ie/rentals/brochure/test-1/1" in summary or "https://www.spotahome.com/dublin/for-rent:apartments/501" in summary
     assert "blocked" in summary
 
@@ -149,7 +150,7 @@ def test_contacted_listings_hidden_with_their_duplicates(offline_cfg, tmp_path):
     uids = {x["uid"] for x in json.loads((out / "shortlist.json").read_text())}
     # spotahome:501 ticked -> it and its MyHome duplicate (myhome:1) are hidden; 502 hidden via contacted.txt
     assert not uids & {"spotahome:501", "myhome:1", "spotahome:502"}
-    assert "myhome:2" in uids
+    assert "housinganywhere:ut9" in uids
     assert report["contacted_hidden"] == 3
     summary = (out / "summary.md").read_text()
     assert "Already contacted – hidden from the lists above" in summary

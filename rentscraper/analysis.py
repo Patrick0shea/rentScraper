@@ -17,6 +17,7 @@ from .models import (
     UNKNOWN,
     Listing,
     budget_limits,
+    sofa_fallback,
 )
 from .parsing import parse_date
 
@@ -193,7 +194,8 @@ def enrich(lst: Listing, cfg: dict, today: Optional[date] = None) -> Listing:
         lst.tier = TIER_SHARED
     elif lst.accommodation == ENTIRE and lst.bedrooms is not None and lst.bedrooms >= occupants:
         lst.tier = TIER_FULL
-    elif lst.accommodation == ENTIRE and lst.bedrooms is not None and occupants > 1 and lst.bedrooms == occupants - 1:
+    elif (lst.accommodation == ENTIRE and lst.bedrooms is not None and occupants > 1
+          and lst.bedrooms == occupants - 1 and sofa_fallback(s)):
         lst.tier = TIER_SOFA
         lst.notes.append(
             f"{lst.bedrooms} bed – one person needs the sofa bed / couch; check the living room suits"

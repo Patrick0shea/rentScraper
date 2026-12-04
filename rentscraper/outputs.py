@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any, Iterable, Optional
 
 from .analysis import avg_distance
-from .models import DEFAULT_OCCUPANTS, TIER_FULL, TIER_SHARED, TIER_SOFA, Listing, budget_limits
+from .models import DEFAULT_OCCUPANTS, TIER_FULL, TIER_SHARED, TIER_SOFA, Listing, budget_limits, sofa_fallback
 
 CSV_COLUMNS = [
     "score", "tier_label", "title", "address", "area", "rent_monthly_eur", "rent_text",
@@ -113,6 +113,7 @@ def build_summary(
     top = int(cfg.get("output", {}).get("summary_top_n", 10))
     names = [lm["name"] for lm in cfg.get("landmarks", [])]
     n = int(s.get("occupants", DEFAULT_OCCUPANTS))
+    use_sofa = sofa_fallback(s)
     cap_total, cap_pp = budget_limits(s)
     full = sorted([x for x in shortlist if x.tier == TIER_FULL], key=sort_key)
     sofa = sorted([x for x in shortlist if x.tier == TIER_SOFA], key=sort_key)
@@ -153,10 +154,11 @@ def build_summary(
         out.append(f"| {r['source']} | {r['status']} | {r['listings']} | {r['pages_fetched']} | {_md_escape(r['message'])[:160]} |\n")
     out.append(
         f"\nTotal listings collected: **{len(all_listings)}** · Matching requirements (after de-duplication): **{len(shortlist)}** "
-        f"({n}+ bed: {len(full)}, {n - 1}-bed + sofa: {len(sofa)}, shared: {len(shared)})\n"
+        f"({n}+ bed: {len(full)}, " + (f"{n - 1}-bed + sofa: {len(sofa)}, " if use_sofa else "") + f"shared: {len(shared)})\n"
     )
     out.append(f"\n## Best {n}+ bedroom properties\n\n{_table(full[:top], names)}")
-    out.append(f"\n## Best {n - 1}-bedroom alternatives (one person on the sofa bed)\n\n{_table(sofa[:top], names)}")
+    if use_sofa:
+        out.append(f"\n## Best {n - 1}-bedroom alternatives (one person on the sofa bed)\n\n{_table(sofa[:top], names)}")
     out.append(f"\n## Shared accommodation (last resort – price is per room)\n\n{_table(shared[:top], names)}")
     out.append(f"\n## Cheapest per person\n\n{_table(cheapest[:top], names)}")
     out.append(f"\n## Best locations (closest to both offices)\n\n{_table(located[:top], names)}")
@@ -189,8 +191,9 @@ def build_summary(
     out.append(
         "\n## Notes\n\n"
         f"- Shared listings: price shown is per room; total assumes {n} rooms at that price.\n"
-        f"- {n - 1}-bed options assume one person uses a sofa bed / couch – check the living space.\n"
-        f"- Listings between {_eur(s['max_total_monthly_rent_eur'])} and {_eur(cap_total)} are included but score lower on price.\n"
+        + (f"- {n - 1}-bed options assume one person uses a sofa bed / couch – check the living space.\n" if use_sofa
+           else f"- Entire places need at least {n} bedrooms; smaller ones are left out.\n")
+        + f"- Listings between {_eur(s['max_total_monthly_rent_eur'])} and {_eur(cap_total)} are included but score lower on price.\n"
         "- Flags highlight adverts whose stated dates or lease terms may not cover January–May 2027. "
         "Most standard Irish lettings ask for 12 months, so always confirm a 5-month term.\n"
         "- Full data: `shortlist.csv/json` (matches) and `all_listings.csv/json` (everything collected).\n"
