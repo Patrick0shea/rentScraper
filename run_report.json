@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-06T21:16:13+00:00",
+  "run_at": "2026-12-07T01:12:22+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -15,17 +15,17 @@
       "detail_pages_fetched": 59,
       "errors": [],
       "message": "167 listings",
-      "duration_s": 280.9
+      "duration_s": 275.7
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 823,
+      "listings": 822,
       "pages_fetched": 18,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "823 listings",
-      "duration_s": 75.5
+      "message": "822 listings",
+      "duration_s": 76.2
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 33,
       "errors": [],
       "message": "56 listings",
-      "duration_s": 166.5
+      "duration_s": 165.4
     },
     {
       "source": "daft",
@@ -60,7 +60,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.1
+      "duration_s": 0.2
     },
     {
       "source": "rentie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.3
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.6
+      "duration_s": 0.5
     },
     {
       "source": "roomsforrent",
@@ -93,12 +93,12 @@
       "duration_s": 0.1
     }
   ],
-  "total_listings": 1046,
-  "shortlisted": 129,
-  "duplicate_groups": 111,
-  "new": 0,
-  "price_changes": 2,
-  "removed": 30,
-  "relisted": 7,
+  "total_listings": 1045,
+  "shortlisted": 130,
+  "duplicate_groups": 110,
+  "new": 3,
+  "price_changes": 0,
+  "removed": 8,
+  "relisted": 9,
   "contacted_hidden": 0
 }
