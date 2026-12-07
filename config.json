@@ -2,8 +2,8 @@
   "_comment": "Configuration for rentscraper. Every value here can be changed without touching code. Environment variables in .env.example override a few runtime settings.",
 
   "search": {
-    "occupants": 2,
-    "max_total_monthly_rent_eur": 2000,
+    "occupants": 3,
+    "max_total_monthly_rent_eur": 3000,
     "max_per_person_monthly_eur": 1000,
     "budget_stretch_pct": 0,
     "sofa_bed_fallback": true,

@@ -18,7 +18,7 @@ TIER_SOFA = 2  # entire property with one bedroom short (N-1 beds): one person o
 TIER_SHARED = 3  # rooms in a shared property, priced per room
 TIER_OTHER = 9
 
-DEFAULT_OCCUPANTS = 2
+DEFAULT_OCCUPANTS = 3
 
 
 def tier_labels(occupants: int = DEFAULT_OCCUPANTS) -> dict[int, str]:
@@ -59,7 +59,7 @@ def is_studio(lst: "Listing") -> bool:
 def budget_limits(search_cfg: dict) -> tuple[float, float]:
     """Hard (total, per person) limits: the target budget plus the allowed stretch."""
     stretch = 1 + float(search_cfg.get("budget_stretch_pct", 0)) / 100
-    total = float(search_cfg.get("max_total_monthly_rent_eur", 2000))
+    total = float(search_cfg.get("max_total_monthly_rent_eur", 3000))
     per_person = float(search_cfg.get("max_per_person_monthly_eur", 1000))
     return round(total * stretch, 2), round(per_person * stretch, 2)
 
