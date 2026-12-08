@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07T20:50:36+00:00",
+  "run_at": "2026-12-08T02:58:10+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -15,27 +15,27 @@
       "detail_pages_fetched": 58,
       "errors": [],
       "message": "170 listings",
-      "duration_s": 278.9
+      "duration_s": 276.3
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 820,
+      "listings": 821,
       "pages_fetched": 18,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "820 listings",
-      "duration_s": 81.7
+      "message": "821 listings",
+      "duration_s": 79.7
     },
     {
       "source": "housinganywhere",
       "status": "ok",
       "listings": 56,
       "pages_fetched": 7,
-      "detail_pages_fetched": 34,
+      "detail_pages_fetched": 35,
       "errors": [],
       "message": "56 listings",
-      "duration_s": 172.2
+      "duration_s": 175.6
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 16.3
+      "duration_s": 20.0
     },
     {
       "source": "propertyie",
@@ -93,12 +93,12 @@
       "duration_s": 0.1
     }
   ],
-  "total_listings": 1046,
-  "shortlisted": 125,
-  "duplicate_groups": 110,
-  "new": 14,
-  "price_changes": 3,
-  "removed": 15,
-  "relisted": 15,
+  "total_listings": 1047,
+  "shortlisted": 123,
+  "duplicate_groups": 111,
+  "new": 2,
+  "price_changes": 0,
+  "removed": 27,
+  "relisted": 18,
   "contacted_hidden": 0
 }
