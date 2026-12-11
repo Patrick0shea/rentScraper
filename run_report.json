@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T06:35:30+00:00",
+  "run_at": "2026-12-11T09:43:42+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -9,23 +9,23 @@
   "sources": [
     {
       "source": "myhome",
-      "status": "unreachable",
-      "listings": 0,
-      "pages_fetched": 0,
-      "detail_pages_fetched": 0,
+      "status": "ok",
+      "listings": 172,
+      "pages_fetched": 10,
+      "detail_pages_fetched": 58,
       "errors": [],
-      "message": "giving up on https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-1: HTTP 503 for https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-1",
-      "duration_s": 245.5
+      "message": "172 listings",
+      "duration_s": 280.5
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 825,
+      "listings": 827,
       "pages_fetched": 18,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "825 listings",
-      "duration_s": 79.4
+      "message": "827 listings",
+      "duration_s": 82.9
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 40,
       "errors": [],
       "message": "58 listings",
-      "duration_s": 204.7
+      "duration_s": 205.2
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 17.5
+      "duration_s": 16.7
     },
     {
       "source": "propertyie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.1
+      "duration_s": 0.2
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.4
+      "duration_s": 0.9
     },
     {
       "source": "roomsforrent",
@@ -93,12 +93,12 @@
       "duration_s": 0.1
     }
   ],
-  "total_listings": 883,
-  "shortlisted": 71,
-  "duplicate_groups": 108,
-  "new": 3,
+  "total_listings": 1057,
+  "shortlisted": 128,
+  "duplicate_groups": 110,
+  "new": 9,
   "price_changes": 0,
-  "removed": 27,
-  "relisted": 20,
+  "removed": 22,
+  "relisted": 9,
   "contacted_hidden": 0
 }
