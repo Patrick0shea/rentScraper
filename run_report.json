@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-12T06:32:42+00:00",
+  "run_at": "2026-12-12T10:06:58+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -15,7 +15,7 @@
       "detail_pages_fetched": 56,
       "errors": [],
       "message": "170 listings",
-      "duration_s": 269.7
+      "duration_s": 270.9
     },
     {
       "source": "spotahome",
@@ -25,17 +25,17 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "828 listings",
-      "duration_s": 78.7
+      "duration_s": 80.0
     },
     {
       "source": "housinganywhere",
       "status": "ok",
-      "listings": 57,
+      "listings": 58,
       "pages_fetched": 8,
-      "detail_pages_fetched": 38,
+      "detail_pages_fetched": 39,
       "errors": [],
-      "message": "57 listings",
-      "duration_s": 196.4
+      "message": "58 listings",
+      "duration_s": 197.0
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 17.7
+      "duration_s": 17.8
     },
     {
       "source": "propertyie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.1
+      "duration_s": 0.3
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.6
+      "duration_s": 0.4
     },
     {
       "source": "roomsforrent",
@@ -93,12 +93,12 @@
       "duration_s": 0.1
     }
   ],
-  "total_listings": 1055,
-  "shortlisted": 125,
-  "duplicate_groups": 110,
-  "new": 3,
+  "total_listings": 1056,
+  "shortlisted": 126,
+  "duplicate_groups": 111,
+  "new": 2,
   "price_changes": 0,
-  "removed": 19,
-  "relisted": 15,
+  "removed": 21,
+  "relisted": 9,
   "contacted_hidden": 0
 }
