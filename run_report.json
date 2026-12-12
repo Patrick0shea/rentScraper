@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-11T09:43:42+00:00",
+  "run_at": "2026-12-12T00:35:13+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -10,32 +10,32 @@
     {
       "source": "myhome",
       "status": "ok",
-      "listings": 172,
+      "listings": 170,
       "pages_fetched": 10,
-      "detail_pages_fetched": 58,
+      "detail_pages_fetched": 56,
       "errors": [],
-      "message": "172 listings",
-      "duration_s": 280.5
+      "message": "170 listings",
+      "duration_s": 273.9
     },
     {
       "source": "spotahome",
       "status": "ok",
-      "listings": 827,
+      "listings": 828,
       "pages_fetched": 18,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "827 listings",
-      "duration_s": 82.9
+      "message": "828 listings",
+      "duration_s": 76.5
     },
     {
       "source": "housinganywhere",
       "status": "ok",
-      "listings": 58,
+      "listings": 57,
       "pages_fetched": 8,
-      "detail_pages_fetched": 40,
+      "detail_pages_fetched": 38,
       "errors": [],
-      "message": "58 listings",
-      "duration_s": 205.2
+      "message": "57 listings",
+      "duration_s": 186.3
     },
     {
       "source": "daft",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.1
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.9
+      "duration_s": 0.4
     },
     {
       "source": "roomsforrent",
@@ -93,12 +93,12 @@
       "duration_s": 0.1
     }
   ],
-  "total_listings": 1057,
-  "shortlisted": 128,
+  "total_listings": 1055,
+  "shortlisted": 125,
   "duplicate_groups": 110,
-  "new": 9,
-  "price_changes": 0,
-  "removed": 22,
-  "relisted": 9,
+  "new": 4,
+  "price_changes": 1,
+  "removed": 11,
+  "relisted": 15,
   "contacted_hidden": 0
 }
