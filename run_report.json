@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-12T10:06:58+00:00",
+  "run_at": "2026-12-12T23:10:24+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -15,7 +15,7 @@
       "detail_pages_fetched": 56,
       "errors": [],
       "message": "170 listings",
-      "duration_s": 270.9
+      "duration_s": 271.2
     },
     {
       "source": "spotahome",
@@ -25,7 +25,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "828 listings",
-      "duration_s": 80.0
+      "duration_s": 80.7
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 39,
       "errors": [],
       "message": "58 listings",
-      "duration_s": 197.0
+      "duration_s": 204.2
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 17.8
+      "duration_s": 18.3
     },
     {
       "source": "propertyie",
@@ -60,7 +60,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.1
     },
     {
       "source": "rentie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.3
+      "duration_s": 0.2
     },
     {
       "source": "letie",
@@ -94,11 +94,11 @@
     }
   ],
   "total_listings": 1056,
-  "shortlisted": 126,
+  "shortlisted": 125,
   "duplicate_groups": 111,
   "new": 2,
   "price_changes": 0,
-  "removed": 21,
-  "relisted": 9,
+  "removed": 8,
+  "relisted": 6,
   "contacted_hidden": 0
 }
