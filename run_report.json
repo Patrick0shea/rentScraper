@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-15T10:48:26+00:00",
+  "run_at": "2026-12-15T14:40:54+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -10,12 +10,12 @@
     {
       "source": "myhome",
       "status": "ok",
-      "listings": 162,
+      "listings": 161,
       "pages_fetched": 10,
       "detail_pages_fetched": 53,
       "errors": [],
-      "message": "162 listings",
-      "duration_s": 264.3
+      "message": "161 listings",
+      "duration_s": 266.7
     },
     {
       "source": "spotahome",
@@ -25,27 +25,32 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "819 listings",
-      "duration_s": 78.3
+      "duration_s": 88.0
     },
     {
       "source": "housinganywhere",
       "status": "ok",
-      "listings": 56,
-      "pages_fetched": 7,
-      "detail_pages_fetched": 39,
+      "listings": 57,
+      "pages_fetched": 8,
+      "detail_pages_fetched": 40,
       "errors": [],
-      "message": "56 listings",
-      "duration_s": 187.0
+      "message": "57 listings",
+      "duration_s": 204.5
     },
     {
       "source": "daft",
-      "status": "blocked",
+      "status": "partial",
       "listings": 0,
       "pages_fetched": 0,
       "detail_pages_fetched": 0,
-      "errors": [],
-      "message": "https://www.daft.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.1
+      "errors": [
+        "https://www.daft.ie/property-for-rent/dublin-4-dublin: __NEXT_DATA__ not found",
+        "https://www.daft.ie/property-for-rent/dublin-2-dublin: __NEXT_DATA__ not found",
+        "https://www.daft.ie/property-for-rent/dublin-1-dublin: __NEXT_DATA__ not found",
+        "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
+      ],
+      "message": "0 listings",
+      "duration_s": 19.0
     },
     {
       "source": "propertyie",
@@ -55,7 +60,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.0
+      "duration_s": 0.2
     },
     {
       "source": "rentie",
@@ -69,13 +74,13 @@
     },
     {
       "source": "letie",
-      "status": "blocked",
+      "status": "ok",
       "listings": 0,
-      "pages_fetched": 0,
+      "pages_fetched": 1,
       "detail_pages_fetched": 0,
       "errors": [],
-      "message": "https://www.let.ie/ returned a bot-protection challenge (HTTP 403); not bypassing",
-      "duration_s": 0.1
+      "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
+      "duration_s": 0.6
     },
     {
       "source": "roomsforrent",
@@ -85,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.roomsforrent.ie', port=443): Failed to resolve 'www.roomsforrent.ie' ([Errno -2] Name or service not known)\"))",
-      "duration_s": 0.1
+      "duration_s": 0.0
     }
   ],
   "total_listings": 1037,
   "shortlisted": 126,
-  "duplicate_groups": 108,
-  "new": 0,
-  "price_changes": 1,
-  "removed": 31,
+  "duplicate_groups": 109,
+  "new": 4,
+  "price_changes": 0,
+  "removed": 12,
   "relisted": 7,
   "contacted_hidden": 0
 }
