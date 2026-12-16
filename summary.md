@@ -1,6 +1,6 @@
 # Dublin rental search – results
 
-Run: **2026-12-16T08:55:55+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
+Run: **2026-12-16T18:01:43+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
 
 Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0–100 (price, bedrooms, proximity, area). ≈ means the position is estimated from the area name. Every listing comes from the linked advert; nothing is invented. Always confirm details with the advertiser.
 
@@ -8,16 +8,16 @@ Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0
 
 | Source | Status | Listings | Pages | Notes |
 |---|---|---:|---:|---|
-| myhome | ok | 163 | 10 | 163 listings |
-| spotahome | ok | 819 | 18 | 819 listings |
+| myhome | ok | 164 | 10 | 164 listings |
+| spotahome | ok | 810 | 17 | 810 listings |
 | housinganywhere | ok | 57 | 8 | 57 listings |
-| daft | blocked | 0 | 0 | https://www.daft.ie/robots.txt returned a bot-protection challenge (HTTP 403) |
+| daft | partial | 0 | 0 | 0 listings |
 | propertyie | blocked | 0 | 0 | https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403) |
 | rentie | blocked | 0 | 0 | https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403) |
-| letie | blocked | 0 | 0 | https://www.let.ie/ returned a bot-protection challenge (HTTP 403); not bypassing |
+| letie | ok | 0 | 1 | Let.ie redirects to Daft.ie; listings are covered by the daft source |
 | roomsforrent | unreachable | 0 | 0 | could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (C |
 
-Total listings collected: **1039** · Matching requirements (after de-duplication): **128** (3+ bed: 0, 2-bed + sofa: 59, shared: 69)
+Total listings collected: **1031** · Matching requirements (after de-duplication): **126** (3+ bed: 0, 2-bed + sofa: 60, shared: 66)
 
 ## Best 3+ bedroom properties
 
@@ -88,8 +88,8 @@ _None found this run._
 | Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
 |---:|---|---|---:|---:|---:|---:|---:|---|---|
 | 59.6 | [3 beds Apartment – Apartment 73, 16 King`s Inns Street, Dublin 1](https://www.myhome.ie/rentals/brochure/apartment-73-16-king-s-inns-street-dublin-1/4799984) | Dublin 1 | 3 | €3,016 | €1,005 | 3.4 km | 1.2 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
-| 53.0 | [2 beds – Hope Street, Ringsend, Dublin 4](https://www.myhome.ie/rentals/brochure/hope-street-ringsend-dublin-4/5044510) | Ringsend (Dublin 4) | 2 | €3,200 | €1,067 | 1.2 km | 1.4 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 53.0 | [2 beds Apartment – Apartment, Shelbourne Hall, Shelbourne Road, Ballsbridge, Dub](https://www.myhome.ie/rentals/brochure/apartment-shelbourne-hall-shelbourne-road-ballsbridge-dublin-4/5044411) | Shelbourne Road (Dublin 4) | 2 | €3,200 | €1,067 | 0.2 km | 2.3 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
+| 53.0 | [2 beds – Hope Street, Ringsend, Dublin 4](https://www.myhome.ie/rentals/brochure/hope-street-ringsend-dublin-4/5044510) | Ringsend (Dublin 4) | 2 | €3,200 | €1,067 | 1.2 km | 1.4 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 53.0 | [2 beds Terraced House – 26 Malone Gardens, Sandymount, Dublin 4](https://www.myhome.ie/rentals/brochure/26-malone-gardens-sandymount-dublin-4/5044660) | Sandymount (Dublin 4) | 2 | €3,250 | €1,083 | 1.0 km | 1.7 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 52.8 | [2 beds Apartment – Quayside Quarter at Dublin Landings, Docklands, Dublin 1](https://www.myhome.ie/rentals/brochure/quayside-quarter-at-dublin-landings-docklands-dublin-1/4539791) | Docklands (Dublin 1) | 2 | €3,045 | €1,015 | 2.0 km | 1.1 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 50.9 | [2 beds Apartment – Batch House, Holbrook Street, Sandymount, Dublin 4](https://www.myhome.ie/rentals/brochure/batch-house-holbrook-street-sandymount-dublin-4/5041838) | Sandymount (Dublin 4) | 2 | €3,215 | €1,072 | 1.5 km | 2.6 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
@@ -98,14 +98,16 @@ _None found this run._
 | 47.8 | [2 beds Apartment – Earlsfort Court, Hatch Street, South City Centre, Dublin 2, D](https://www.myhome.ie/rentals/brochure/earlsfort-court-hatch-street-south-city-centre-dublin-2-d02wp79/5042347) | Dublin 2 | 2 | €3,200 | €1,067 | 2.0 km ≈ | 1.1 km ≈ | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 | 47.0 | [Large 3-bedroom apartment for rent in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/376154) | Dublin 8 | 3 | €3,200 | €1,067 | 3.2 km | 1.6 km | Available only from 01 Aug 2027 (after 01 Jan 2027) | spotahome |
 
-## New matching listings this run (0)
+## New matching listings this run (1)
 
-_None found this run._
+| Score | Property | Area | Beds | Rent / month | Per person | AWS Ballsbridge | Dogpatch Labs | Flags | Source |
+|---:|---|---|---:|---:|---:|---:|---:|---|---|
+| 55.9 | [2 beds Apartment – 172 The Sweepstakes, Ballsbridge, Dublin 4](https://www.myhome.ie/rentals/brochure/172-the-sweepstakes-ballsbridge-dublin-4/5045212) 🆕 | Ballsbridge (Dublin 4) | 2 | €2,900 | €967 | 0.3 km | 2.4 km | Jan–May 2027 availability not stated – most Irish lets expect 12 months; confirm with landlord | myhome |
 
 ## Removed since last run
 
-- [Studio apartment for rent in Dublin Docklands, Dublin](https://www.spotahome.com/dublin/for-rent:studios/701037) – €2,889, 0 bed, first seen 2026-11-17, last seen 2026-12-16 (spotahome)
-- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766705) – €3,850, 2 bed, first seen 2026-11-17, last seen 2026-12-16 (spotahome)
+- [Studio apartment for rent in Citywest, Dublin](https://www.spotahome.com/dublin/for-rent:studios/635224) – €1,790, 0 bed, first seen 2026-12-13, last seen 2026-12-16 (spotahome)
+- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766701) – €3,850, 2 bed, first seen 2026-11-18, last seen 2026-12-16 (spotahome)
 
 ## Notes
 
