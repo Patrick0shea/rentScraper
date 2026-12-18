@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-17T22:48:46+00:00",
+  "run_at": "2026-12-18T13:58:08+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -10,12 +10,12 @@
     {
       "source": "myhome",
       "status": "ok",
-      "listings": 162,
-      "pages_fetched": 11,
-      "detail_pages_fetched": 53,
+      "listings": 157,
+      "pages_fetched": 10,
+      "detail_pages_fetched": 49,
       "errors": [],
-      "message": "162 listings",
-      "duration_s": 260.4
+      "message": "157 listings",
+      "duration_s": 238.3
     },
     {
       "source": "spotahome",
@@ -25,7 +25,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "802 listings",
-      "duration_s": 75.4
+      "duration_s": 74.8
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 39,
       "errors": [],
       "message": "56 listings",
-      "duration_s": 188.5
+      "duration_s": 189.7
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 17.3
+      "duration_s": 18.7
     },
     {
       "source": "propertyie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.1
+      "duration_s": 0.0
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.7
+      "duration_s": 0.6
     },
     {
       "source": "roomsforrent",
@@ -90,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "could not fetch https://www.roomsforrent.ie/robots.txt: HTTPSConnectionPool(host='www.roomsforrent.ie', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.roomsforrent.ie', port=443): Failed to resolve 'www.roomsforrent.ie' ([Errno -2] Name or service not known)\"))",
-      "duration_s": 0.0
+      "duration_s": 0.1
     }
   ],
-  "total_listings": 1020,
-  "shortlisted": 121,
+  "total_listings": 1015,
+  "shortlisted": 116,
   "duplicate_groups": 108,
-  "new": 0,
+  "new": 4,
   "price_changes": 0,
-  "removed": 9,
-  "relisted": 14,
+  "removed": 15,
+  "relisted": 20,
   "contacted_hidden": 0
 }
