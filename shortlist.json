@@ -18,7 +18,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2020-11-19",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -71,10 +71,10 @@
     "latitude": 53.35952,
     "longitude": -6.25658,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-12-11T00:16:54+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -128,10 +128,10 @@
     "latitude": 53.35952,
     "longitude": -6.25658,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-12-11T00:16:54+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -188,7 +188,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-02T04:35:15+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-01",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -248,7 +248,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Owen Reilly",
@@ -305,7 +305,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-10-22",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -370,7 +370,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-12T00:35:13+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-11",
     "extra": {
       "agent": "Get Property Estate Agents",
@@ -426,7 +426,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2021-06-15",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -482,7 +482,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-02T04:35:15+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-01",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -542,7 +542,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2023-08-14",
     "extra": {
       "agent": "Get Property Estate Agents",
@@ -597,7 +597,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-05-07",
     "extra": {
       "agent": "Owen Reilly",
@@ -653,7 +653,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Eoin O'Neill Property Advisers",
@@ -714,7 +714,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-16",
     "extra": {
       "agent": "Owen Reilly",
@@ -776,7 +776,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-10-08",
     "extra": {
       "agent": "Lisney Sotheby's International Realty Ballsbridge",
@@ -829,10 +829,10 @@
     "latitude": 53.3564,
     "longitude": -6.26852,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -889,7 +889,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-07T20:50:36+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-07",
     "extra": {
       "agent": "Owen Reilly",
@@ -945,7 +945,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2023-11-23",
     "extra": {
       "agent": "Clare Connolly Estate Agents",
@@ -998,10 +998,10 @@
     "latitude": 53.35885,
     "longitude": -6.27302,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1058,7 +1058,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-11T09:43:42+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-10",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1115,10 +1115,10 @@
     "latitude": 53.35683,
     "longitude": -6.26693,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1183,7 +1183,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-19T16:37:53+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-17",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1249,7 +1249,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-17T16:55:59+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-17",
     "extra": {
       "agent": "Lisney Sotheby's International Realty Ballsbridge",
@@ -1305,7 +1305,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2025-11-20",
     "extra": {
       "agent": "DNG Lettings",
@@ -1367,7 +1367,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-02",
     "extra": {
       "agent": "Galvin Property & Finance",
@@ -1431,7 +1431,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-09-17",
     "extra": {
       "agent": "Bartholomew McElhatton",
@@ -1494,7 +1494,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-10-23",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1558,7 +1558,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1623,7 +1623,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-26T17:46:30+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-26",
     "extra": {
       "agent": "Flynn & Associates Castleknock",
@@ -1679,7 +1679,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-23T19:17:00+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2025-04-14",
     "extra": {
       "agent": "Ed Dempsey & Associates",
@@ -1735,7 +1735,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-11",
     "extra": {
       "agent": "Ed Dempsey & Associates",
@@ -1788,10 +1788,10 @@
     "latitude": 53.37477,
     "longitude": -6.26908,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -1848,7 +1848,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-10-05",
     "extra": {
       "agent": "Owen Reilly",
@@ -1905,7 +1905,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-03T09:08:11+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-03",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -1969,7 +1969,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-30",
     "extra": {
       "agent": "Owen Reilly",
@@ -2025,7 +2025,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-16T18:01:43+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-16",
     "extra": {
       "agent": "Doran Estates Auctioneers & Property Management",
@@ -2081,7 +2081,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-19T21:29:58+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2024-01-30",
     "extra": {
       "agent": "Quillsen",
@@ -2137,7 +2137,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-11T09:43:42+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-10",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -2200,7 +2200,7 @@
     "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2237,13 +2237,13 @@
       "https://housinganywhere.com/room/ut1148118/ie/Dublin/blessington-street?page=6",
       "https://housinganywhere.com/room/ut1106702/ie/Dublin/blessington-street?page=6",
       "https://www.spotahome.com/dublin/for-rent:rooms/597207",
+      "https://www.spotahome.com/dublin/for-rent:rooms/609715",
       "https://www.spotahome.com/dublin/for-rent:rooms/609716",
       "https://www.spotahome.com/dublin/for-rent:rooms/609717",
-      "https://www.spotahome.com/dublin/for-rent:rooms/609715",
       "https://www.spotahome.com/dublin/for-rent:rooms/597205",
-      "https://www.spotahome.com/dublin/for-rent:rooms/597206",
       "https://www.spotahome.com/dublin/for-rent:rooms/597203",
       "https://www.spotahome.com/dublin/for-rent:rooms/597204",
+      "https://www.spotahome.com/dublin/for-rent:rooms/597206",
       "https://www.spotahome.com/dublin/for-rent:rooms/597208",
       "https://www.spotahome.com/dublin/for-rent:rooms/609714",
       "https://www.spotahome.com/dublin/for-rent:rooms/609718",
@@ -2276,7 +2276,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2020-05-20",
     "extra": {
       "agent": "Greystar Europe",
@@ -2339,7 +2339,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-11T09:43:42+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-10",
     "extra": {
       "agent": "Eoin O'Neill Property Advisers",
@@ -2394,10 +2394,10 @@
     "latitude": 53.38403,
     "longitude": -6.23068,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2451,10 +2451,10 @@
     "latitude": 53.35597,
     "longitude": -6.27314,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2521,7 +2521,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-10-29",
     "extra": {
       "agent": "Moovingo",
@@ -2576,7 +2576,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-03T20:11:01+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-03",
     "extra": {
       "agent": "Owen Reilly",
@@ -2632,7 +2632,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-21T15:25:40+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2025-10-31",
     "extra": {
       "agent": "Hopkins Ward Estate Agents",
@@ -2688,7 +2688,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2025-08-14",
     "extra": {
       "agent": "Dowling Property",
@@ -2753,10 +2753,10 @@
     "latitude": 53.36265,
     "longitude": -6.27612,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2813,7 +2813,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-15T14:40:54+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-15",
     "extra": {
       "agent": "MFO The Property Professionals",
@@ -2875,7 +2875,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-25T18:00:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-11-25",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -2930,7 +2930,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-07-02",
     "extra": {
       "agent": "Allen & Jacobs",
@@ -2986,8 +2986,8 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
-    "listed_on": "2026-12-18",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
+    "listed_on": "2026-12-19",
     "extra": {
       "agent": "MyHome.ie Users",
       "private_landlord": true,
@@ -3042,7 +3042,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-11T09:43:42+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-10",
     "extra": {
       "agent": "Sherry FitzGerald Lettings Sheehy",
@@ -3105,7 +3105,7 @@
     "available_from": "2027-03-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3167,7 +3167,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2023-10-27",
     "extra": {
       "agent": "Bergins Valuers & Estate Agents Ltd",
@@ -3233,7 +3233,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-03-30",
     "extra": {
       "agent": "Hooke & MacDonald (Lettings)",
@@ -3289,10 +3289,10 @@
     "latitude": 53.34044,
     "longitude": -6.26579,
     "coords_approximate": false,
-    "available_from": "2026-12-19",
+    "available_from": "2026-12-20",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3343,10 +3343,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3406,7 +3406,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-09-11",
     "extra": {
       "agent": "Stokes Property Consultants Ltd",
@@ -3463,7 +3463,7 @@
     "available_from": "2027-02-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3526,8 +3526,8 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
-    "listed_on": "2026-12-18",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
+    "listed_on": "2026-12-19",
     "extra": {
       "agent": "MyHome.ie Users",
       "private_landlord": true,
@@ -3581,7 +3581,7 @@
     "available_from": "2027-01-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -3640,7 +3640,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3698,7 +3698,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3754,7 +3754,7 @@
     "available_from": "2027-03-18",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3822,7 +3822,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-18T13:58:08+00:00",
-    "date_scraped": "2026-12-18T22:45:49+00:00",
+    "date_scraped": "2026-12-19T13:18:44+00:00",
     "listed_on": "2026-12-18",
     "extra": {
       "agent": "Ray Cooke Auctioneers",
@@ -3860,8 +3860,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "931762",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/931762",
+    "source_id": "931761",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/931761",
     "title": "Bed in 7-bedroom flat for rent in Inns Quay, Dublin",
     "rent_monthly_eur": 700.0,
     "rent_text": "from €700 / month",
@@ -3874,10 +3874,10 @@
     "latitude": 53.36063,
     "longitude": -6.27207,
     "coords_approximate": false,
-    "available_from": "2027-02-15",
+    "available_from": "2027-02-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3899,7 +3899,7 @@
     "tier": 3,
     "within_budget": true,
     "availability_flags": [
-      "Available only from 15 Feb 2027 (after 01 Jan 2027)"
+      "Available only from 08 Feb 2027 (after 01 Jan 2027)"
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
@@ -3910,15 +3910,15 @@
     "score": 44.2,
     "duplicate_group": "95b1765184",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/931763",
-      "https://www.spotahome.com/dublin/for-rent:rooms/931761"
+      "https://www.spotahome.com/dublin/for-rent:rooms/931762",
+      "https://www.spotahome.com/dublin/for-rent:rooms/931763"
     ],
     "status": "active",
     "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:931762",
+    "uid": "spotahome:931761",
     "tier_label": "Shared accommodation"
   },
   {
@@ -3940,7 +3940,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3996,7 +3996,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4056,7 +4056,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -4080,8 +4080,8 @@
     "score": 43.2,
     "duplicate_group": "e831a5ea0f",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/609596",
-      "https://www.spotahome.com/dublin/for-rent:rooms/226703"
+      "https://www.spotahome.com/dublin/for-rent:rooms/226703",
+      "https://www.spotahome.com/dublin/for-rent:rooms/609596"
     ],
     "status": "active",
     "price_change": null,
@@ -4110,7 +4110,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4170,7 +4170,7 @@
     "available_from": "2027-03-25",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4204,8 +4204,8 @@
     "duplicate_group": "9660781a7d",
     "duplicate_urls": [
       "https://www.spotahome.com/dublin/for-rent:rooms/609705",
-      "https://www.spotahome.com/dublin/for-rent:rooms/609706",
-      "https://www.spotahome.com/dublin/for-rent:rooms/356649"
+      "https://www.spotahome.com/dublin/for-rent:rooms/356649",
+      "https://www.spotahome.com/dublin/for-rent:rooms/609706"
     ],
     "status": "active",
     "price_change": null,
@@ -4234,7 +4234,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
@@ -4288,7 +4288,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4344,7 +4344,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4386,8 +4386,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "1350062",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1350062",
+    "source_id": "1350061",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1350061",
     "title": "Bed for rent in shared apartment in Dublin",
     "rent_monthly_eur": 693.0,
     "rent_text": "from €693 / month",
@@ -4400,10 +4400,10 @@
     "latitude": 53.37477,
     "longitude": -6.26908,
     "coords_approximate": false,
-    "available_from": "2027-03-08",
+    "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -4425,7 +4425,7 @@
     "tier": 3,
     "within_budget": true,
     "availability_flags": [
-      "Available only from 08 Mar 2027 (after 01 Jan 2027)"
+      "Available only from 01 Mar 2027 (after 01 Jan 2027)"
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
@@ -4436,14 +4436,14 @@
     "score": 40.2,
     "duplicate_group": "e6576e3760",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/1350061"
+      "https://www.spotahome.com/dublin/for-rent:rooms/1350062"
     ],
     "status": "active",
     "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:1350062",
+    "uid": "spotahome:1350061",
     "tier_label": "Shared accommodation"
   },
   {
@@ -4465,7 +4465,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-15T03:45:00+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -4525,7 +4525,7 @@
     "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4579,7 +4579,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4639,7 +4639,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4696,7 +4696,7 @@
     "available_from": "2027-01-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -4752,7 +4752,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4811,7 +4811,7 @@
     "available_from": "2027-03-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4870,7 +4870,7 @@
     "available_from": "2027-03-13",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4930,10 +4930,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4991,10 +4991,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5051,7 +5051,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5108,7 +5108,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5165,7 +5165,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5222,7 +5222,7 @@
     "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5276,7 +5276,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -5331,7 +5331,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5390,7 +5390,7 @@
     "available_from": "2027-02-25",
     "available_to": null,
     "date_found": "2026-11-24T18:56:12+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -5446,7 +5446,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5502,7 +5502,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-15T14:40:54+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "74 m²",
@@ -5554,7 +5554,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5611,7 +5611,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5673,7 +5673,7 @@
     "available_from": "2027-04-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -5730,7 +5730,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5794,7 +5794,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5853,10 +5853,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-18",
+    "available_from": "2026-12-19",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5913,7 +5913,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -5970,7 +5970,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -6022,7 +6022,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6082,7 +6082,7 @@
     "available_from": "2026-12-24",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6142,7 +6142,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -6202,7 +6202,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6259,7 +6259,7 @@
     "available_from": "2027-04-30",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6316,7 +6316,7 @@
     "available_from": "2027-02-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6373,7 +6373,7 @@
     "available_from": "2027-02-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6434,7 +6434,7 @@
     "available_from": "2027-04-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:51:03+00:00",
+    "date_scraped": "2026-12-19T13:23:57+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -6486,7 +6486,7 @@
     "available_from": "2027-04-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6543,7 +6543,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6603,7 +6603,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6660,7 +6660,7 @@
     "available_from": "2026-12-26",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -6715,7 +6715,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-18T22:49:46+00:00",
+    "date_scraped": "2026-12-19T13:22:42+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",

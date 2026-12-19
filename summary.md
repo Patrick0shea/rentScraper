@@ -1,6 +1,6 @@
 # Dublin rental search – results
 
-Run: **2026-12-18T22:45:49+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
+Run: **2026-12-19T13:18:44+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
 
 Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0–100 (price, bedrooms, proximity, area). ≈ means the position is estimated from the area name. Every listing comes from the linked advert; nothing is invented. Always confirm details with the advertiser.
 
@@ -104,19 +104,22 @@ _None found this run._
 
 ## Removed since last run
 
-- [3 beds Apartment – Apartment 73, 16 King`s Inns Street, Dublin 1](https://www.myhome.ie/rentals/brochure/apartment-73-16-king-s-inns-street-dublin-1/4799984) – €3,016, 3 bed, first seen 2026-12-15, last seen 2026-12-18 (myhome)
-- [Room for rent in 3-bedroom apartment in Beaumont, Dublin](https://www.spotahome.com/dublin/for-rent:rooms/1326621) – €800, 3 bed, first seen 2026-11-16, last seen 2026-12-18 (spotahome)
-- [Room in shared apartment in Walkinstown, Dublin](https://www.spotahome.com/dublin/for-rent:rooms/269125) – €700, 3 bed, first seen 2026-11-16, last seen 2026-12-18 (spotahome)
-- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/407226) – €7,200, 2 bed, first seen 2026-11-16, last seen 2026-12-18 (spotahome)
-- [1-bedroom apartment for rent in Saint Kevin's, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/410177) – €5,550, 1 bed, first seen 2026-11-19, last seen 2026-12-18 (spotahome)
-- [1-bedroom apartment for rent in Sandyford, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/412754) – €5,344, 1 bed, first seen 2026-11-18, last seen 2026-12-18 (spotahome)
-- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413761) – €5,550, 1 bed, first seen 2026-11-18, last seen 2026-12-18 (spotahome)
-- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413773) – €7,200, 2 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
-- [Studio apartment for rent in Inchicore, Dublin](https://www.spotahome.com/dublin/for-rent:studios/623277) – €3,191, 0 bed, first seen 2026-12-03, last seen 2026-12-18 (spotahome)
-- [Studio apartment for rent in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:studios/753796) – €5,460, 0 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
-- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766694) – €3,850, 2 bed, first seen 2026-11-25, last seen 2026-12-18 (spotahome)
-- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766698) – €3,850, 2 bed, first seen 2026-11-22, last seen 2026-12-18 (spotahome)
-- [Serviced studio apartment for rent in North City, Dublin](https://www.spotahome.com/dublin/for-rent:studios/866932) – €5,763, 0 bed, first seen 2026-11-18, last seen 2026-12-18 (spotahome)
+- [Room to rent in Student Hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/395123) – €1,126, 5 bed, first seen 2026-11-16, last seen 2026-12-18 (spotahome)
+- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/406902) – €5,550, 1 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
+- [Studio for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:studios/407207) – €5,100, 0 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
+- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/407227) – €7,200, 2 bed, first seen 2026-11-21, last seen 2026-12-18 (spotahome)
+- [1-bedroom apartment for rent in Saint Kevin's, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/410179) – €5,550, 1 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
+- [1-bedroom apartment for rent in Sandyford, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/412751) – €5,344, 1 bed, first seen 2026-11-18, last seen 2026-12-18 (spotahome)
+- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413756) – €5,550, 1 bed, first seen 2026-11-21, last seen 2026-12-18 (spotahome)
+- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413767) – €7,200, 2 bed, first seen 2026-11-18, last seen 2026-12-18 (spotahome)
+- [Room for rent in a Residence in Northside, Dublin](https://www.spotahome.com/dublin/for-rent:residences/443401) – €1,196, 1 bed, first seen 2026-11-26, last seen 2026-12-18 (spotahome)
+- [Ensuite Rooms in Student Residence in Dublin 1](https://www.spotahome.com/dublin/for-rent:residences/519929) – €1,180, 8 bed, first seen 2026-11-16, last seen 2026-12-18 (spotahome)
+- [Studio apartment for rent in Dublin Docklands, Dublin](https://www.spotahome.com/dublin/for-rent:studios/701039) – €2,889, 0 bed, first seen 2026-11-28, last seen 2026-12-18 (spotahome)
+- [Studio apartment for rent in Dublin](https://www.spotahome.com/dublin/for-rent:studios/753596) – €5,460, 0 bed, first seen 2026-11-19, last seen 2026-12-18 (spotahome)
+- [Studio apartment for rent in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:studios/753793) – €5,460, 0 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
+- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766693) – €3,850, 2 bed, first seen 2026-11-22, last seen 2026-12-18 (spotahome)
+- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766701) – €3,850, 2 bed, first seen 2026-11-18, last seen 2026-12-18 (spotahome)
+- [Serviced studio apartment for rent in North City, Dublin](https://www.spotahome.com/dublin/for-rent:studios/866935) – €5,763, 0 bed, first seen 2026-11-17, last seen 2026-12-18 (spotahome)
 
 ## Notes
 
