@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-21T16:56:02+00:00",
+  "run_at": "2026-12-21T21:39:49+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -10,12 +10,12 @@
     {
       "source": "myhome",
       "status": "ok",
-      "listings": 156,
+      "listings": 157,
       "pages_fetched": 10,
       "detail_pages_fetched": 50,
       "errors": [],
-      "message": "156 listings",
-      "duration_s": 246.4
+      "message": "157 listings",
+      "duration_s": 244.5
     },
     {
       "source": "spotahome",
@@ -25,7 +25,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "799 listings",
-      "duration_s": 78.7
+      "duration_s": 77.9
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 40,
       "errors": [],
       "message": "59 listings",
-      "duration_s": 206.5
+      "duration_s": 199.3
     },
     {
       "source": "daft",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 1.0
+      "duration_s": 0.6
     },
     {
       "source": "roomsforrent",
@@ -90,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "pages fetched but no listings recognised",
-      "duration_s": 4.4
+      "duration_s": 5.0
     }
   ],
-  "total_listings": 1014,
-  "shortlisted": 118,
+  "total_listings": 1015,
+  "shortlisted": 117,
   "duplicate_groups": 106,
-  "new": 4,
-  "price_changes": 3,
-  "removed": 14,
-  "relisted": 32,
+  "new": 2,
+  "price_changes": 0,
+  "removed": 31,
+  "relisted": 13,
   "contacted_hidden": 0
 }
