@@ -1,6 +1,6 @@
 # Dublin rental search – results
 
-Run: **2026-12-24T19:30:40+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
+Run: **2026-12-24T23:27:30+00:00** · Group of 3 · Budget around €3,000/month total (€1,000 per person) · Period 2027-01-01 → 2027-05-31
 
 Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0–100 (price, bedrooms, proximity, area). ≈ means the position is estimated from the area name. Every listing comes from the linked advert; nothing is invented. Always confirm details with the advertiser.
 
@@ -9,7 +9,7 @@ Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0
 | Source | Status | Listings | Pages | Notes |
 |---|---|---:|---:|---|
 | myhome | ok | 155 | 10 | 155 listings |
-| spotahome | ok | 787 | 17 | 787 listings |
+| spotahome | ok | 791 | 17 | 791 listings |
 | housinganywhere | ok | 58 | 8 | 58 listings |
 | daft | partial | 0 | 0 | 0 listings |
 | propertyie | blocked | 0 | 0 | https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403) |
@@ -17,7 +17,7 @@ Distances are straight-line from AWS Ballsbridge and Dogpatch Labs. Scores are 0
 | letie | ok | 0 | 1 | Let.ie redirects to Daft.ie; listings are covered by the daft source |
 | roomsforrent | ok | 0 | 1 | pages fetched but no listings recognised |
 
-Total listings collected: **1000** · Matching requirements (after de-duplication): **120** (3+ bed: 1, 2-bed + sofa: 52, shared: 67)
+Total listings collected: **1004** · Matching requirements (after de-duplication): **120** (3+ bed: 1, 2-bed + sofa: 52, shared: 67)
 
 ## Best 3+ bedroom properties
 
@@ -106,27 +106,12 @@ _None found this run._
 
 ## Removed since last run
 
-- [Apartment in Saint Joseph's Avenue, Dublin](https://housinganywhere.com/room/ut1243561/ie/Dublin/saint-joseph-s-avenue?page=5) – €1,880, 1 bed, first seen 2026-11-26, last seen 2026-12-23 (housinganywhere)
-- [Apartment in Pembroke Row, Dublin](https://housinganywhere.com/room/ut1375370/ie/Dublin/pembroke-row?page=8) – €6,000, 2 bed, first seen 2026-11-20, last seen 2026-12-23 (housinganywhere)
-- [3-bedroom apartment for rent in Pimlico, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/1761172) – €4,787, 3 bed, first seen 2026-11-26, last seen 2026-12-23 (spotahome)
-- [Room for rent in residence hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/394934) – €1,079, 18 bed, first seen 2026-11-16, last seen 2026-12-23 (spotahome)
-- [Room to rent in Student Hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/395123) – €1,126, 5 bed, first seen 2026-11-16, last seen 2026-12-23 (spotahome)
-- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/406897) – €5,550, 1 bed, first seen 2026-11-22, last seen 2026-12-23 (spotahome)
-- [Studio for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:studios/407210) – €5,100, 0 bed, first seen 2026-11-20, last seen 2026-12-23 (spotahome)
-- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/407225) – €7,200, 2 bed, first seen 2026-11-25, last seen 2026-12-23 (spotahome)
-- [1-bedroom apartment for rent in Saint Kevin's, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/410161) – €5,550, 1 bed, first seen 2026-12-03, last seen 2026-12-23 (spotahome)
-- [2-bedroom apartment for rent in Saint Kevin's, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/410185) – €7,200, 2 bed, first seen 2026-11-18, last seen 2026-12-23 (spotahome)
-- [1-bedroom apartment for rent in Sandyford, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/412749) – €5,344, 1 bed, first seen 2026-11-20, last seen 2026-12-23 (spotahome)
-- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413758) – €5,550, 1 bed, first seen 2026-11-19, last seen 2026-12-23 (spotahome)
-- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413769) – €7,200, 2 bed, first seen 2026-11-19, last seen 2026-12-23 (spotahome)
-- [Room for rent in a Residence in Northside, Dublin](https://www.spotahome.com/dublin/for-rent:residences/443441) – €1,148, 1 bed, first seen 2026-12-02, last seen 2026-12-23 (spotahome)
-- [Ensuite Rooms in Student Residence in Dublin 1](https://www.spotahome.com/dublin/for-rent:residences/519930) – €1,180, 8 bed, first seen 2026-11-17, last seen 2026-12-23 (spotahome)
-- [Studio apartment for rent in Citywest, Dublin](https://www.spotahome.com/dublin/for-rent:studios/635073) – €1,645, 0 bed, first seen 2026-12-15, last seen 2026-12-23 (spotahome)
-- [Studio apartment for rent in Citywest, Dublin](https://www.spotahome.com/dublin/for-rent:studios/635132) – €1,790, 0 bed, first seen 2026-12-23, last seen 2026-12-23 (spotahome)
-- [4-bedroom apartment for rent in Grangegorman, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/655119) – €8,060, 4 bed, first seen 2026-11-16, last seen 2026-12-23 (spotahome)
-- [Studio apartment for rent in Dublin](https://www.spotahome.com/dublin/for-rent:studios/753600) – €5,460, 0 bed, first seen 2026-11-18, last seen 2026-12-23 (spotahome)
-- [Studio apartment for rent in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:studios/753794) – €5,460, 0 bed, first seen 2026-11-17, last seen 2026-12-23 (spotahome)
-- [2-bedroom apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766688) – €3,850, 2 bed, first seen 2026-11-16, last seen 2026-12-23 (spotahome)
+- [Room to rent in Student Hall in The Liberties, Dublin](https://www.spotahome.com/dublin/for-rent:residences/395079) – €1,040, 30 bed, first seen 2026-12-11, last seen 2026-12-24 (spotahome)
+- [1-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/406908) – €5,550, 1 bed, first seen 2026-11-19, last seen 2026-12-24 (spotahome)
+- [1-bedroom apartment for rent in Saint Kevin's, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/410167) – €5,550, 1 bed, first seen 2026-11-24, last seen 2026-12-24 (spotahome)
+- [2-bedroom apartment for rent in Donnybrook, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/413767) – €7,200, 2 bed, first seen 2026-11-18, last seen 2026-12-24 (spotahome)
+- [Studio apartment for rent in Dublin Docklands, Dublin](https://www.spotahome.com/dublin/for-rent:studios/701041) – €2,889, 0 bed, first seen 2026-12-13, last seen 2026-12-24 (spotahome)
+- [Apartment for rent in Docklands North, Dublin](https://www.spotahome.com/dublin/for-rent:apartments/766692) – €3,850, 2 bed, first seen 2026-11-18, last seen 2026-12-24 (spotahome)
 
 ## Notes
 
