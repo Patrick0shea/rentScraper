@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-25T19:18:35+00:00",
+  "run_at": "2026-12-25T23:26:20+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -15,7 +15,7 @@
       "detail_pages_fetched": 48,
       "errors": [],
       "message": "155 listings",
-      "duration_s": 237.0
+      "duration_s": 242.5
     },
     {
       "source": "spotahome",
@@ -25,7 +25,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "790 listings",
-      "duration_s": 77.0
+      "duration_s": 77.2
     },
     {
       "source": "housinganywhere",
@@ -35,7 +35,7 @@
       "detail_pages_fetched": 40,
       "errors": [],
       "message": "59 listings",
-      "duration_s": 196.6
+      "duration_s": 209.9
     },
     {
       "source": "daft",
@@ -50,7 +50,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 18.4
+      "duration_s": 17.8
     },
     {
       "source": "propertyie",
@@ -70,7 +70,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.1
     },
     {
       "source": "letie",
@@ -80,7 +80,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.6
+      "duration_s": 0.4
     },
     {
       "source": "roomsforrent",
@@ -90,15 +90,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "pages fetched but no listings recognised",
-      "duration_s": 4.2
+      "duration_s": 4.1
     }
   ],
   "total_listings": 1004,
-  "shortlisted": 118,
-  "duplicate_groups": 109,
-  "new": 0,
+  "shortlisted": 119,
+  "duplicate_groups": 110,
+  "new": 1,
   "price_changes": 0,
-  "removed": 28,
-  "relisted": 13,
+  "removed": 9,
+  "relisted": 9,
   "contacted_hidden": 0
 }
