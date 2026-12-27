@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-27T18:28:46+00:00",
+  "run_at": "2026-12-27T22:52:01+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -9,13 +9,18 @@
   "sources": [
     {
       "source": "myhome",
-      "status": "unreachable",
+      "status": "partial",
       "listings": 0,
       "pages_fetched": 0,
       "detail_pages_fetched": 0,
-      "errors": [],
-      "message": "giving up on https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-1: HTTP 503 for https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-1",
-      "duration_s": 247.1
+      "errors": [
+        "https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-1: ng-state JSON not found (page layout may have changed)",
+        "https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-2: ng-state JSON not found (page layout may have changed)",
+        "https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-3: ng-state JSON not found (page layout may have changed)",
+        "https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-4: ng-state JSON not found (page layout may have changed)"
+      ],
+      "message": "0 listings",
+      "duration_s": 18.3
     },
     {
       "source": "spotahome",
@@ -25,7 +30,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "790 listings",
-      "duration_s": 75.8
+      "duration_s": 83.8
     },
     {
       "source": "housinganywhere",
@@ -35,7 +40,7 @@
       "detail_pages_fetched": 40,
       "errors": [],
       "message": "60 listings",
-      "duration_s": 200.8
+      "duration_s": 205.6
     },
     {
       "source": "daft",
@@ -50,7 +55,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 15.1
+      "duration_s": 17.3
     },
     {
       "source": "propertyie",
@@ -60,7 +65,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.4
     },
     {
       "source": "rentie",
@@ -70,7 +75,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.rent.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.2
+      "duration_s": 0.1
     },
     {
       "source": "letie",
@@ -80,7 +85,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "Let.ie redirects to Daft.ie; listings are covered by the daft source",
-      "duration_s": 0.5
+      "duration_s": 0.6
     },
     {
       "source": "roomsforrent",
@@ -94,11 +99,11 @@
     }
   ],
   "total_listings": 850,
-  "shortlisted": 73,
+  "shortlisted": 74,
   "duplicate_groups": 107,
   "new": 0,
-  "price_changes": 0,
-  "removed": 27,
+  "price_changes": 1,
+  "removed": 0,
   "relisted": 0,
   "contacted_hidden": 0
 }
