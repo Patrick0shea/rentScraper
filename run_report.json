@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-28T17:54:07+00:00",
+  "run_at": "2026-12-28T23:22:02+00:00",
   "search": {
     "occupants": 3,
     "max_total_monthly_rent_eur": 3000,
@@ -20,7 +20,7 @@
         "https://www.myhome.ie/rentals/dublin/property-to-rent-in-dublin-4: ng-state JSON not found (page layout may have changed)"
       ],
       "message": "0 listings",
-      "duration_s": 17.8
+      "duration_s": 15.8
     },
     {
       "source": "spotahome",
@@ -30,7 +30,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "790 listings",
-      "duration_s": 78.7
+      "duration_s": 74.7
     },
     {
       "source": "housinganywhere",
@@ -40,7 +40,7 @@
       "detail_pages_fetched": 40,
       "errors": [],
       "message": "60 listings",
-      "duration_s": 201.8
+      "duration_s": 203.2
     },
     {
       "source": "daft",
@@ -55,7 +55,7 @@
         "https://www.daft.ie/sharing/dublin-4-dublin: __NEXT_DATA__ not found"
       ],
       "message": "0 listings",
-      "duration_s": 18.4
+      "duration_s": 17.4
     },
     {
       "source": "propertyie",
@@ -65,7 +65,7 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "https://www.property.ie/robots.txt returned a bot-protection challenge (HTTP 403)",
-      "duration_s": 0.3
+      "duration_s": 0.2
     },
     {
       "source": "rentie",
@@ -95,15 +95,15 @@
       "detail_pages_fetched": 0,
       "errors": [],
       "message": "pages fetched but no listings recognised",
-      "duration_s": 4.7
+      "duration_s": 5.0
     }
   ],
   "total_listings": 850,
-  "shortlisted": 72,
+  "shortlisted": 71,
   "duplicate_groups": 106,
-  "new": 1,
-  "price_changes": 1,
-  "removed": 0,
-  "relisted": 26,
+  "new": 0,
+  "price_changes": 0,
+  "removed": 27,
+  "relisted": 9,
   "contacted_hidden": 0
 }

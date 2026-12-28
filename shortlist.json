@@ -18,7 +18,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-12-11T00:16:54+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -75,7 +75,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -132,7 +132,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -189,7 +189,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -246,7 +246,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -303,7 +303,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -362,7 +362,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -419,7 +419,7 @@
     "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -441,7 +441,7 @@
       "Also advertised on: spotahome"
     ],
     "score": 55.2,
-    "duplicate_group": "fc5edfe754",
+    "duplicate_group": "7dd9fada86",
     "duplicate_urls": [
       "https://www.spotahome.com/dublin/for-rent:rooms/608345",
       "https://www.spotahome.com/dublin/for-rent:rooms/608344",
@@ -450,17 +450,16 @@
       "https://housinganywhere.com/room/ut1099564/ie/Dublin/blessington-street?page=6",
       "https://housinganywhere.com/room/ut1148118/ie/Dublin/blessington-street?page=6",
       "https://housinganywhere.com/room/ut1106702/ie/Dublin/blessington-street?page=6",
-      "https://housinganywhere.com/room/ut1091275/ie/Dublin/blessington-street?page=7",
       "https://www.spotahome.com/dublin/for-rent:rooms/609715",
       "https://www.spotahome.com/dublin/for-rent:rooms/597207",
       "https://www.spotahome.com/dublin/for-rent:rooms/609717",
       "https://www.spotahome.com/dublin/for-rent:rooms/609718",
+      "https://www.spotahome.com/dublin/for-rent:rooms/597203",
       "https://www.spotahome.com/dublin/for-rent:rooms/597204",
       "https://www.spotahome.com/dublin/for-rent:rooms/597206",
       "https://www.spotahome.com/dublin/for-rent:rooms/597208",
       "https://www.spotahome.com/dublin/for-rent:rooms/609714",
       "https://www.spotahome.com/dublin/for-rent:rooms/610045",
-      "https://www.spotahome.com/dublin/for-rent:rooms/597203",
       "https://www.spotahome.com/dublin/for-rent:rooms/597205"
     ],
     "status": "active",
@@ -490,7 +489,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -549,7 +548,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -606,7 +605,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -672,7 +671,7 @@
     "available_from": "2027-02-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -735,7 +734,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-27T21:57:41+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -790,7 +789,7 @@
     "available_from": "2027-03-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -852,7 +851,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -907,7 +906,7 @@
     "available_from": "2026-12-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -961,7 +960,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1021,7 +1020,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1077,7 +1076,7 @@
     "available_from": "2027-03-18",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1146,7 +1145,7 @@
     "available_from": "2027-02-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1209,7 +1208,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1265,7 +1264,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1325,7 +1324,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -1379,7 +1378,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1440,7 +1439,7 @@
     "available_from": "2027-03-25",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1504,7 +1503,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
@@ -1558,7 +1557,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1614,7 +1613,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1673,7 +1672,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -1735,7 +1734,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-15T03:45:00+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -1791,7 +1790,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1818,80 +1817,25 @@
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
       "This is a bed in a shared bedroom",
-      "Spotahome shows a 'from' price; actual price can depend on dates"
+      "Spotahome shows a 'from' price; actual price can depend on dates",
+      "Also advertised on: housinganywhere"
     ],
     "score": 39.0,
-    "duplicate_group": null,
-    "duplicate_urls": [],
+    "duplicate_group": "7076b5f20a",
+    "duplicate_urls": [
+      "https://www.spotahome.com/dublin/for-rent:rooms/394336",
+      "https://www.spotahome.com/dublin/for-rent:rooms/227639",
+      "https://www.spotahome.com/dublin/for-rent:rooms/392301",
+      "https://www.spotahome.com/dublin/for-rent:rooms/227636",
+      "https://www.spotahome.com/dublin/for-rent:rooms/392302",
+      "https://housinganywhere.com/room/ut1191017/ie/Dublin/the-rise?page=6"
+    ],
     "status": "active",
     "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 3,
     "uid": "spotahome:226699",
-    "tier_label": "Shared accommodation"
-  },
-  {
-    "source": "spotahome",
-    "source_id": "227639",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/227639",
-    "title": "Bed in shared 4-bedroom flat for rent in Whitehall, Dublin",
-    "rent_monthly_eur": 693.0,
-    "rent_text": "from €693 / month",
-    "address": "The Rise, D09 XE48, Dublin 9 (Whitehall)",
-    "bedrooms": 6,
-    "bathrooms": 2,
-    "property_type": "Room in shared property",
-    "description": "This is a fantastic opportunity to live in Whitehall, Dublin, in a fully furnished private room within a shared 6-bedroom apartment. The apartment features a fully equipped kitchen, a balcony/terrace, and shared access to common amenities such as a washing machine and dryer. Apartments checked by Spotahome ensure trust and quality. Bills for water, gas, heating, WiFi, and council tax are included, providing a convenient solution for tenants. Whitehall is a vibrant neighborhood with proximity to several points of interest. Anderson's Food Hall & Cafe, The Merrion Tree Bistro, and Lin Kee are nearby, offering diverse dining options. This well-located accommodation ensures a comfortable urban experience.",
-    "accommodation": "shared",
-    "latitude": 53.37958,
-    "longitude": -6.26183,
-    "coords_approximate": false,
-    "available_from": "2027-02-03",
-    "available_to": null,
-    "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
-    "listed_on": null,
-    "extra": {
-      "bills_included": "some",
-      "capacity": null,
-      "allows_permanent_contract": false,
-      "verified": true,
-      "price_is_from": true,
-      "flat_bedrooms": 6,
-      "bed_in_shared_room": true
-    },
-    "area": "Dublin 9",
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 5.92,
-      "Dogpatch Labs": 3.54
-    },
-    "total_monthly_for_group_eur": 2079.0,
-    "cost_per_person_eur": 693.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 03 Feb 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)",
-      "This is a bed in a shared bedroom",
-      "Spotahome shows a 'from' price; actual price can depend on dates",
-      "3 near-identical adverts merged"
-    ],
-    "score": 38.9,
-    "duplicate_group": "1deac099aa",
-    "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/227636",
-      "https://www.spotahome.com/dublin/for-rent:rooms/392302"
-    ],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "spotahome:227639",
     "tier_label": "Shared accommodation"
   },
   {
@@ -1913,7 +1857,7 @@
     "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1967,7 +1911,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2027,7 +1971,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2084,7 +2028,7 @@
     "available_from": "2027-01-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -2141,7 +2085,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2200,7 +2144,7 @@
     "available_from": "2027-03-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2259,7 +2203,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2319,7 +2263,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2374,7 +2318,7 @@
     "available_from": "2027-01-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "100 m²",
@@ -2424,7 +2368,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2481,7 +2425,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2538,7 +2482,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2595,7 +2539,7 @@
     "available_from": "2027-01-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2655,7 +2599,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -2710,7 +2654,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2764,10 +2708,10 @@
     "latitude": 53.33223,
     "longitude": -6.32482,
     "coords_approximate": false,
-    "available_from": "2026-12-28",
+    "available_from": "2026-12-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2803,55 +2747,6 @@
     "tier_label": "2 bed entire property (sofa bed needed)"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1095732",
-    "url": "https://housinganywhere.com/room/ut1095732/ie/Dublin/carmanhall-road?page=7",
-    "title": "Apartment in Carmanhall Road, Dublin",
-    "rent_monthly_eur": 2900.0,
-    "rent_text": "€2900 /month, incl. some utilities",
-    "address": "Carmanhall Road, Dublin",
-    "bedrooms": 2,
-    "bathrooms": null,
-    "property_type": "Apartment",
-    "description": null,
-    "accommodation": "entire",
-    "latitude": null,
-    "longitude": null,
-    "coords_approximate": false,
-    "available_from": null,
-    "available_to": null,
-    "date_found": "2026-12-15T14:40:54+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "74 m²",
-      "availability_text": "Available now"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {},
-    "total_monthly_for_group_eur": 2900.0,
-    "cost_per_person_eur": 966.67,
-    "tier": 2,
-    "within_budget": true,
-    "availability_flags": [
-      "Dates not stated in search data – check availability for Jan–May 2027 on the site"
-    ],
-    "notes": [
-      "2 bed – one person needs the sofa bed / couch; check the living room suits"
-    ],
-    "score": 25.9,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "housinganywhere:ut1095732",
-    "tier_label": "2 bed entire property (sofa bed needed)"
-  },
-  {
     "source": "spotahome",
     "source_id": "322549",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/322549",
@@ -2870,7 +2765,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2929,7 +2824,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -2986,7 +2881,7 @@
     "available_from": "2027-02-25",
     "available_to": null,
     "date_found": "2026-11-24T18:56:12+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -3042,7 +2937,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3080,6 +2975,58 @@
     "tier_label": "2 bed entire property (sofa bed needed)"
   },
   {
+    "source": "housinganywhere",
+    "source_id": "ut1095732",
+    "url": "https://housinganywhere.com/room/ut1095732/ie/Dublin/carmanhall-road?page=7",
+    "title": "Apartment in Carmanhall Road, Dublin",
+    "rent_monthly_eur": 2900.0,
+    "rent_text": "€2900 /month, incl. some utilities",
+    "address": "Carmanhall Road, Dublin",
+    "bedrooms": 2,
+    "bathrooms": null,
+    "property_type": "Apartment",
+    "description": "Apartment for rent for €2900 per month in Dublin, Carmanhall Road: Furnished, 2 bedroom(s), Private bathroom, Private kitchen, WiFi, Student and working professionals.",
+    "accommodation": "entire",
+    "latitude": 53.27826,
+    "longitude": -6.21296,
+    "coords_approximate": false,
+    "available_from": null,
+    "available_to": null,
+    "date_found": "2026-12-15T14:40:54+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "74 m²",
+      "availability_text": "Available now"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 5.83,
+      "Dogpatch Labs": 8.19
+    },
+    "total_monthly_for_group_eur": 2900.0,
+    "cost_per_person_eur": 966.67,
+    "tier": 2,
+    "within_budget": true,
+    "availability_flags": [
+      "Dates not stated in search data – check availability for Jan–May 2027 on the site"
+    ],
+    "notes": [
+      "2 bed – one person needs the sofa bed / couch; check the living room suits"
+    ],
+    "score": 24.7,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "housinganywhere:ut1095732",
+    "tier_label": "2 bed entire property (sofa bed needed)"
+  },
+  {
     "source": "spotahome",
     "source_id": "117779",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/117779",
@@ -3098,7 +3045,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3155,7 +3102,7 @@
     "available_from": "2027-02-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3219,7 +3166,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3276,7 +3223,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3333,7 +3280,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-30T20:19:12+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -3385,7 +3332,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3445,7 +3392,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3505,7 +3452,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3564,7 +3511,7 @@
     "available_from": "2027-04-30",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3621,7 +3568,7 @@
     "available_from": "2027-02-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3678,7 +3625,7 @@
     "available_from": "2027-01-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3738,7 +3685,7 @@
     "available_from": "2027-02-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3799,7 +3746,7 @@
     "available_from": "2027-01-14",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -3828,7 +3775,7 @@
     "duplicate_group": null,
     "duplicate_urls": [],
     "status": "active",
-    "price_change": "€1,100 → €1,000 (−€100)",
+    "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 3,
@@ -3854,7 +3801,7 @@
     "available_from": "2027-02-17",
     "available_to": null,
     "date_found": "2026-12-22T01:23:05+00:00",
-    "date_scraped": "2026-12-28T17:55:43+00:00",
+    "date_scraped": "2026-12-28T23:23:32+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -3909,7 +3856,7 @@
     "available_from": "2027-04-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3966,7 +3913,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4026,7 +3973,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4083,7 +4030,7 @@
     "available_from": "2026-12-28",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4138,7 +4085,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-28T17:54:25+00:00",
+    "date_scraped": "2026-12-28T23:22:18+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
