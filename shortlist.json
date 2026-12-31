@@ -1,6 +1,63 @@
 [
   {
     "source": "spotahome",
+    "source_id": "1496095",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1496095",
+    "title": "Shared room in shared flat in Ballybough, Dublin",
+    "rent_monthly_eur": 550.0,
+    "rent_text": "from €550 / month",
+    "address": "Portland St N, D01Y157, Dublin (Ballybough)",
+    "bedrooms": 8,
+    "bathrooms": 2,
+    "property_type": "Room in shared property",
+    "description": "The apartment has 2 quadruple bedroom and offer 8 beds in total, a fully furnished experience perfect for professionals and males. It features an equipped kitchen, a balcony, two shared bathrooms and appliances like a washing machine and dishwasher, ensuring a comfortable stay. All Spotahome landlords undergo vetting procedures, and this property is checked by a Spotahome homechecker, ensuring reliability. The apartment is situated in Ballybough, Dublin, a location enriched with many attractions. Around the area, you can find restaurants like Peter's Traditional Fish & Chips and Bread & Butter Food Hall & Deli. Notable landmarks such as Croke Park Stadium and Skyline Croke Park are nearby, along with Saint Francis Xavier's Church and Mountjoy Square Park.",
+    "accommodation": "shared",
+    "latitude": 53.35952,
+    "longitude": -6.25658,
+    "coords_approximate": false,
+    "available_from": "2026-12-31",
+    "available_to": null,
+    "date_found": "2026-12-11T00:16:54+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
+    "listed_on": null,
+    "extra": {
+      "bills_included": "some",
+      "capacity": null,
+      "allows_permanent_contract": false,
+      "verified": true,
+      "price_is_from": true,
+      "flat_bedrooms": 8,
+      "bed_in_shared_room": true
+    },
+    "area": "Dublin 1",
+    "area_priority": 2,
+    "distances_km": {
+      "AWS Ballsbridge": 3.74,
+      "Dogpatch Labs": 1.3
+    },
+    "total_monthly_for_group_eur": 1650.0,
+    "cost_per_person_eur": 550.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [],
+    "notes": [
+      "Price is per room – 3 rooms needed (assumes same price each)",
+      "This is a bed in a shared bedroom",
+      "Spotahome shows a 'from' price; actual price can depend on dates"
+    ],
+    "score": 71.1,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "spotahome:1496095",
+    "tier_label": "Shared accommodation"
+  },
+  {
+    "source": "spotahome",
     "source_id": "1496096",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/1496096",
     "title": "Bed in shared room in a 2-bedroom (quadriple rooms)",
@@ -18,7 +75,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-12-11T00:16:54+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -75,7 +132,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -132,7 +189,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -189,7 +246,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -246,7 +303,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -303,7 +360,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -327,13 +384,12 @@
       "Also advertised on: spotahome"
     ],
     "score": 57.6,
-    "duplicate_group": "be27f36d25",
+    "duplicate_group": "455743e025",
     "duplicate_urls": [
       "https://www.spotahome.com/dublin/for-rent:rooms/356646",
-      "https://www.spotahome.com/dublin/for-rent:residences/997646",
       "https://www.spotahome.com/dublin/for-rent:residences/997647",
       "https://www.spotahome.com/dublin/for-rent:residences/997648",
-      "https://housinganywhere.com/room/ut1221652/ie/Dublin/royal-canal-terrace?page=3"
+      "https://www.spotahome.com/dublin/for-rent:residences/997646"
     ],
     "status": "active",
     "price_change": null,
@@ -362,7 +418,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -419,7 +475,7 @@
     "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "12 m²",
@@ -441,19 +497,17 @@
       "Also advertised on: spotahome"
     ],
     "score": 55.2,
-    "duplicate_group": "5b855c3096",
+    "duplicate_group": "c96abffdd8",
     "duplicate_urls": [
       "https://housinganywhere.com/room/ut1199468/ie/Dublin/blessington-street?page=5",
       "https://www.spotahome.com/dublin/for-rent:rooms/609716",
       "https://housinganywhere.com/room/ut1185375/ie/Dublin/blessington-street?page=5",
       "https://housinganywhere.com/room/ut1099564/ie/Dublin/blessington-street?page=6",
-      "https://housinganywhere.com/room/ut1148118/ie/Dublin/blessington-street?page=6",
-      "https://housinganywhere.com/room/ut1106702/ie/Dublin/blessington-street?page=6",
+      "https://www.spotahome.com/dublin/for-rent:rooms/609717",
       "https://www.spotahome.com/dublin/for-rent:rooms/608345",
       "https://www.spotahome.com/dublin/for-rent:rooms/609715",
       "https://www.spotahome.com/dublin/for-rent:rooms/597207",
       "https://www.spotahome.com/dublin/for-rent:rooms/608344",
-      "https://www.spotahome.com/dublin/for-rent:rooms/609717",
       "https://www.spotahome.com/dublin/for-rent:rooms/597205",
       "https://www.spotahome.com/dublin/for-rent:rooms/597208",
       "https://www.spotahome.com/dublin/for-rent:rooms/609718",
@@ -490,7 +544,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -549,7 +603,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -606,7 +660,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -635,7 +689,7 @@
       "Also advertised on: housinganywhere"
     ],
     "score": 53.3,
-    "duplicate_group": "ea41ab09ec",
+    "duplicate_group": "0374253dfb",
     "duplicate_urls": [
       "https://housinganywhere.com/room/ut1175452/ie/Dublin/royal-canal-terrace?page=6",
       "https://www.spotahome.com/dublin/for-rent:residences/997651",
@@ -644,8 +698,10 @@
       "https://www.spotahome.com/dublin/for-rent:residences/997642",
       "https://www.spotahome.com/dublin/for-rent:residences/997643",
       "https://www.spotahome.com/dublin/for-rent:residences/997650",
-      "https://housinganywhere.com/room/ut1370208/ie/Dublin/royal-canal-terrace?page=4",
-      "https://housinganywhere.com/room/ut1370101/ie/Dublin/royal-canal-terrace?page=6"
+      "https://housinganywhere.com/room/ut1374928/ie/Dublin/royal-canal-terrace?page=4",
+      "https://housinganywhere.com/room/ut1375191/ie/Dublin/royal-canal-terrace?page=4",
+      "https://housinganywhere.com/room/ut1370621/ie/Dublin/royal-canal-terrace?page=4",
+      "https://housinganywhere.com/room/ut1370101/ie/Dublin/royal-canal-terrace?page=4"
     ],
     "status": "active",
     "price_change": null,
@@ -674,7 +730,7 @@
     "available_from": "2027-02-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -731,7 +787,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -793,7 +849,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-27T21:57:41+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -848,7 +904,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -907,7 +963,7 @@
     "available_from": "2027-03-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -969,7 +1025,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1024,7 +1080,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1086,7 +1142,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1140,7 +1196,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1200,7 +1256,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1258,7 +1314,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-12-29T15:50:06+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -1282,8 +1338,10 @@
       "Also advertised on: spotahome"
     ],
     "score": 46.1,
-    "duplicate_group": "3e171e657b",
+    "duplicate_group": "ab60473128",
     "duplicate_urls": [
+      "https://housinganywhere.com/room/ut1597528/ie/Dublin/glasnevin-hill",
+      "https://housinganywhere.com/room/ut1597527/ie/Dublin/glasnevin-hill?page=3",
       "https://www.spotahome.com/dublin/for-rent:rooms/1350065",
       "https://www.spotahome.com/dublin/for-rent:rooms/1350066"
     ],
@@ -1314,7 +1372,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1353,77 +1411,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "267496",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/267496",
-    "title": "Bed in shared 9-bedroom flat for rent, Inns Quay.",
-    "rent_monthly_eur": 693.0,
-    "rent_text": "from €693 / month",
-    "address": "Royal canal terrace Phibsborough dublin 7, D07 P7W1, Phibsborough (Inns Quay)",
-    "bedrooms": 14,
-    "bathrooms": 3,
-    "property_type": "Room in shared property",
-    "description": "Looking for comfortable shared accommodation in Dublin? This room in a shared 14-bedroom apartment located in Inns Quay might be the ideal choice for you. The apartment is fully furnished with a well-equipped kitchen and includes shared amenities like a washing machine and dryer, ensuring convenience during your stay. Note that pets and smoking are not allowed, and it is suited for professionals or couples. Plus, this property has been verified by Spotahome for added peace of mind. Inns Quay boasts a vibrant locality with attractions close by such as Dalymount Park and the Brendan Behan Sculpture. You'll also find plentiful dining options nearby including Camile, Zamzam Halal, BXFLD, and Hidden Dojo Asian Street Food. Grocery shopping is convenient with Gala market nearby, making Inns Quay a well-connected and lively area to reside in.",
-    "accommodation": "shared",
-    "latitude": 53.35885,
-    "longitude": -6.27302,
-    "coords_approximate": false,
-    "available_from": "2027-03-18",
-    "available_to": null,
-    "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
-    "listed_on": null,
-    "extra": {
-      "bills_included": "some",
-      "capacity": null,
-      "allows_permanent_contract": false,
-      "verified": true,
-      "price_is_from": true,
-      "flat_bedrooms": 14,
-      "bed_in_shared_room": true
-    },
-    "area": "Dublin 7",
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 4.28,
-      "Dogpatch Labs": 1.93
-    },
-    "total_monthly_for_group_eur": 2079.0,
-    "cost_per_person_eur": 693.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 18 Mar 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)",
-      "This is a bed in a shared bedroom",
-      "Spotahome shows a 'from' price; actual price can depend on dates",
-      "Also advertised on: housinganywhere"
-    ],
-    "score": 45.2,
-    "duplicate_group": "b51bfb2a95",
-    "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/606590",
-      "https://www.spotahome.com/dublin/for-rent:rooms/609681",
-      "https://www.spotahome.com/dublin/for-rent:rooms/267501",
-      "https://www.spotahome.com/dublin/for-rent:rooms/609648",
-      "https://housinganywhere.com/room/ut1254558/ie/Dublin/phibsborough-road?page=3",
-      "https://housinganywhere.com/room/ut1255083/ie/Dublin/phibsborough-road?page=3",
-      "https://housinganywhere.com/room/ut1255049/ie/Dublin/phibsborough-road?page=3",
-      "https://www.spotahome.com/dublin/for-rent:rooms/779327"
-    ],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "spotahome:267496",
-    "tier_label": "Shared accommodation"
-  },
-  {
-    "source": "spotahome",
-    "source_id": "931762",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/931762",
+    "source_id": "931763",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/931763",
     "title": "Bed in 7-bedroom flat for rent in Inns Quay, Dublin",
     "rent_monthly_eur": 700.0,
     "rent_text": "from €700 / month",
@@ -1436,10 +1425,10 @@
     "latitude": 53.36063,
     "longitude": -6.27207,
     "coords_approximate": false,
-    "available_from": "2027-02-15",
+    "available_from": "2027-02-10",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1461,7 +1450,7 @@
     "tier": 3,
     "within_budget": true,
     "availability_flags": [
-      "Available only from 15 Feb 2027 (after 01 Jan 2027)"
+      "Available only from 10 Feb 2027 (after 01 Jan 2027)"
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
@@ -1472,7 +1461,7 @@
     "score": 44.2,
     "duplicate_group": "95b1765184",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/931763",
+      "https://www.spotahome.com/dublin/for-rent:rooms/931762",
       "https://www.spotahome.com/dublin/for-rent:rooms/931761"
     ],
     "status": "active",
@@ -1480,7 +1469,7 @@
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:931762",
+    "uid": "spotahome:931763",
     "tier_label": "Shared accommodation"
   },
   {
@@ -1502,7 +1491,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1558,7 +1547,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1618,7 +1607,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -1672,7 +1661,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1698,13 +1687,12 @@
       "Price is per room – 3 rooms needed (assumes same price each)",
       "This is a bed in a shared bedroom",
       "Spotahome shows a 'from' price; actual price can depend on dates",
-      "Also advertised on: housinganywhere"
+      "2 near-identical adverts merged"
     ],
     "score": 43.2,
-    "duplicate_group": "b792dac80c",
+    "duplicate_group": "72582a4cf0",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/1711478",
-      "https://housinganywhere.com/room/ut1745701/ie/Whitehall/high-park"
+      "https://www.spotahome.com/dublin/for-rent:rooms/1711478"
     ],
     "status": "active",
     "price_change": null,
@@ -1733,7 +1721,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
@@ -1769,62 +1757,6 @@
     "tier_label": "Shared accommodation"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1145912",
-    "url": "https://housinganywhere.com/room/ut1145912/ie/Dublin/phibsborough-road?page=5",
-    "title": "Shared room in Phibsborough Road, Dublin",
-    "rent_monthly_eur": 737.0,
-    "rent_text": "€737 /month, incl. some utilities",
-    "address": "Phibsborough Road, Dublin",
-    "bedrooms": null,
-    "bathrooms": null,
-    "property_type": "Shared room",
-    "description": "Shared room for rent for €737 per month in Dublin, Phibsborough Road: Furnished, 1 bedroom(s), Shared bathroom , Shared kitchen, WiFi, Student and working professionals.",
-    "accommodation": "shared",
-    "latitude": 53.3601549,
-    "longitude": -6.2726595,
-    "coords_approximate": false,
-    "available_from": "2027-03-25",
-    "available_to": null,
-    "date_found": "2026-11-18T01:36:42+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "14 m²",
-      "availability_text": "Available from 25 March 2027"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 4.38,
-      "Dogpatch Labs": 2.0
-    },
-    "total_monthly_for_group_eur": 2211.0,
-    "cost_per_person_eur": 737.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 25 Mar 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)",
-      "3 near-identical adverts merged"
-    ],
-    "score": 41.0,
-    "duplicate_group": "3947a3f12f",
-    "duplicate_urls": [
-      "https://housinganywhere.com/room/ut1342545/ie/Dublin/phibsborough-road?page=4",
-      "https://housinganywhere.com/room/ut1361433/ie/Dublin/phibsborough-road?page=4"
-    ],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "housinganywhere:ut1145912",
-    "tier_label": "Shared accommodation"
-  },
-  {
     "source": "spotahome",
     "source_id": "1074070",
     "url": "https://www.spotahome.com/dublin/for-rent:apartments/1074070",
@@ -1843,7 +1775,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1899,7 +1831,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1941,8 +1873,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "1350061",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1350061",
+    "source_id": "1350062",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1350062",
     "title": "Bed for rent in shared apartment in Dublin",
     "rent_monthly_eur": 693.0,
     "rent_text": "from €693 / month",
@@ -1955,10 +1887,10 @@
     "latitude": 53.37477,
     "longitude": -6.26908,
     "coords_approximate": false,
-    "available_from": "2027-03-01",
+    "available_from": "2027-03-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -1980,7 +1912,7 @@
     "tier": 3,
     "within_budget": true,
     "availability_flags": [
-      "Available only from 01 Mar 2027 (after 01 Jan 2027)"
+      "Available only from 08 Mar 2027 (after 01 Jan 2027)"
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
@@ -1991,14 +1923,14 @@
     "score": 40.2,
     "duplicate_group": "e6576e3760",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/1350062"
+      "https://www.spotahome.com/dublin/for-rent:rooms/1350061"
     ],
     "status": "active",
     "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:1350061",
+    "uid": "spotahome:1350062",
     "tier_label": "Shared accommodation"
   },
   {
@@ -2020,7 +1952,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-15T03:45:00+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -2044,12 +1976,10 @@
       "Also advertised on: spotahome"
     ],
     "score": 39.4,
-    "duplicate_group": "f56877ce05",
+    "duplicate_group": "0e24d1dc06",
     "duplicate_urls": [
       "https://www.spotahome.com/dublin/for-rent:rooms/1757496",
-      "https://www.spotahome.com/dublin/for-rent:rooms/1757497",
-      "https://housinganywhere.com/room/ut1754317/ie/Beaumont/shanowen-drive?page=2",
-      "https://housinganywhere.com/room/ut1754320/ie/Beaumont/shanowen-drive?page=2"
+      "https://www.spotahome.com/dublin/for-rent:rooms/1757497"
     ],
     "status": "active",
     "price_change": null,
@@ -2078,7 +2008,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2109,14 +2039,14 @@
       "Also advertised on: housinganywhere"
     ],
     "score": 39.0,
-    "duplicate_group": "7076b5f20a",
+    "duplicate_group": "eb59ddce3f",
     "duplicate_urls": [
       "https://www.spotahome.com/dublin/for-rent:rooms/394336",
       "https://www.spotahome.com/dublin/for-rent:rooms/227639",
       "https://www.spotahome.com/dublin/for-rent:rooms/227636",
-      "https://www.spotahome.com/dublin/for-rent:rooms/392301",
       "https://www.spotahome.com/dublin/for-rent:rooms/392302",
-      "https://housinganywhere.com/room/ut1191017/ie/Dublin/the-rise?page=6"
+      "https://www.spotahome.com/dublin/for-rent:rooms/392301",
+      "https://housinganywhere.com/room/ut735190/ie/Dublin/the-rise?page=4"
     ],
     "status": "active",
     "price_change": null,
@@ -2145,7 +2075,7 @@
     "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2199,7 +2129,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2259,7 +2189,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2316,7 +2246,7 @@
     "available_from": "2027-01-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -2374,7 +2304,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2433,7 +2363,7 @@
     "available_from": "2027-03-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2492,7 +2422,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2552,7 +2482,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2589,6 +2519,57 @@
     "tier_label": "Shared accommodation"
   },
   {
+    "source": "housinganywhere",
+    "source_id": "ut1683631",
+    "url": "https://housinganywhere.com/room/ut1683631/ie/Dublin/ballymun-road?page=2",
+    "title": "House in Ballymun Road, Dublin",
+    "rent_monthly_eur": 2800.0,
+    "rent_text": "€2800 /month, incl. some utilities",
+    "address": "Ballymun Road, Dublin",
+    "bedrooms": 2,
+    "bathrooms": null,
+    "property_type": "House",
+    "description": "House for rent for €2800 per month in Dublin, Ballymun Road: Furnished, 2 bedroom(s), Shared kitchen, WiFi, Student and working professionals.",
+    "accommodation": "entire",
+    "latitude": 53.3853859,
+    "longitude": -6.2651986,
+    "coords_approximate": false,
+    "available_from": "2027-01-06",
+    "available_to": null,
+    "date_found": "2026-11-16T14:07:04+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
+    "listed_on": null,
+    "extra": {
+      "size": "100 m²",
+      "availability_text": "Available from 6 January 2027"
+    },
+    "area": null,
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 6.61,
+      "Dogpatch Labs": 4.22
+    },
+    "total_monthly_for_group_eur": 2800.0,
+    "cost_per_person_eur": 933.33,
+    "tier": 2,
+    "within_budget": true,
+    "availability_flags": [],
+    "notes": [
+      "2 bed – one person needs the sofa bed / couch; check the living room suits",
+      "Relisted (was removed 2026-12-30)"
+    ],
+    "score": 33.8,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "housinganywhere:ut1683631",
+    "tier_label": "2 bed entire property (sofa bed needed)"
+  },
+  {
     "source": "spotahome",
     "source_id": "1483978",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/1483978",
@@ -2607,7 +2588,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2664,7 +2645,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2721,7 +2702,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2778,7 +2759,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2835,7 +2816,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2893,7 +2874,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -2948,7 +2929,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3005,7 +2986,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3041,55 +3022,6 @@
     "tier_label": "2 bed entire property (sofa bed needed)"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1095732",
-    "url": "https://housinganywhere.com/room/ut1095732/ie/Dublin/carmanhall-road?page=7",
-    "title": "Apartment in Carmanhall Road, Dublin",
-    "rent_monthly_eur": 2900.0,
-    "rent_text": "€2900 /month, incl. some utilities",
-    "address": "Carmanhall Road, Dublin",
-    "bedrooms": 2,
-    "bathrooms": null,
-    "property_type": "Apartment",
-    "description": null,
-    "accommodation": "entire",
-    "latitude": null,
-    "longitude": null,
-    "coords_approximate": false,
-    "available_from": null,
-    "available_to": null,
-    "date_found": "2026-12-15T14:40:54+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "74 m²",
-      "availability_text": "Available now"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {},
-    "total_monthly_for_group_eur": 2900.0,
-    "cost_per_person_eur": 966.67,
-    "tier": 2,
-    "within_budget": true,
-    "availability_flags": [
-      "Dates not stated in search data – check availability for Jan–May 2027 on the site"
-    ],
-    "notes": [
-      "2 bed – one person needs the sofa bed / couch; check the living room suits"
-    ],
-    "score": 25.9,
-    "duplicate_group": null,
-    "duplicate_urls": [],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "housinganywhere:ut1095732",
-    "tier_label": "2 bed entire property (sofa bed needed)"
-  },
-  {
     "source": "spotahome",
     "source_id": "322549",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/322549",
@@ -3108,7 +3040,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3167,7 +3099,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -3206,62 +3138,6 @@
     "tier_label": "Shared accommodation"
   },
   {
-    "source": "housinganywhere",
-    "source_id": "ut1734545",
-    "url": "https://housinganywhere.com/room/ut1734545/ie/Whitehall/high-park?page=4",
-    "title": "Private room in High Park, Whitehall",
-    "rent_monthly_eur": 860.0,
-    "rent_text": "€860 /month, incl. some utilities",
-    "address": "High Park, Whitehall",
-    "bedrooms": null,
-    "bathrooms": null,
-    "property_type": "Private room",
-    "description": "Private room for rent for €860 per month in Whitehall, High Park: Furnished, 1 bedroom(s), Shared kitchen, WiFi, Student and working professionals.",
-    "accommodation": "shared",
-    "latitude": 53.38023949999999,
-    "longitude": -6.241762599999999,
-    "coords_approximate": false,
-    "available_from": "2027-02-25",
-    "available_to": null,
-    "date_found": "2026-11-24T18:56:12+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
-    "listed_on": null,
-    "extra": {
-      "size": "15 m²",
-      "availability_text": "Available from 25 February 2027",
-      "minimum_stay": "3 months"
-    },
-    "area": null,
-    "area_priority": 0,
-    "distances_km": {
-      "AWS Ballsbridge": 5.68,
-      "Dogpatch Labs": 3.56
-    },
-    "total_monthly_for_group_eur": 2580.0,
-    "cost_per_person_eur": 860.0,
-    "tier": 3,
-    "within_budget": true,
-    "availability_flags": [
-      "Available only from 25 Feb 2027 (after 01 Jan 2027)"
-    ],
-    "notes": [
-      "Price is per room – 3 rooms needed (assumes same price each)",
-      "Also advertised on: spotahome"
-    ],
-    "score": 24.8,
-    "duplicate_group": "837c67eca3",
-    "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/1711473"
-    ],
-    "status": "active",
-    "price_change": null,
-    "is_new": false,
-    "contacted": false,
-    "occupants": 3,
-    "uid": "housinganywhere:ut1734545",
-    "tier_label": "Shared accommodation"
-  },
-  {
     "source": "spotahome",
     "source_id": "997097",
     "url": "https://www.spotahome.com/dublin/for-rent:apartments/997097",
@@ -3280,7 +3156,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3319,6 +3195,63 @@
   },
   {
     "source": "spotahome",
+    "source_id": "1711473",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/1711473",
+    "title": "Room in shared apartment for rent in Artane-Coolock, Dublin.",
+    "rent_monthly_eur": 860.0,
+    "rent_text": "from €860 / month",
+    "address": "High Park, D09 X0C1, Dublin 9 (Artane-Coolock)",
+    "bedrooms": 6,
+    "bathrooms": 4,
+    "property_type": "Room in shared property",
+    "description": "Discover this inviting room in a shared 6-bedroom apartment located in the Artane-Coolock neighborhood of Dublin. This furnished apartment offers key features such as a central heating system and a fully equipped kitchen featuring modern appliances like a dishwasher and an oven. It provides a comfortable space suitable for both students and professionals. While this property has not been personally checked by Spotahome, rest assured that all Spotahome landlords are fully vetted for reliability and trustworthiness. The apartment's location in Artane-Coolock offers easy access to multiple amenities and attractions. Dining options abound with Gourmet Kitchen and Rimini Takeaway just a short distance away. For grocery shopping, nearby markets like Gala, Costcutter, and SPAR provide convenience. Additionally, Whitehall Chinese Fast Food is also close for varied food preferences. Perfectly situated, this location ensures daily needs and leisure activities are within reach.",
+    "accommodation": "shared",
+    "latitude": 53.38031,
+    "longitude": -6.24223,
+    "coords_approximate": false,
+    "available_from": "2027-02-25",
+    "available_to": null,
+    "date_found": "2026-11-16T14:07:04+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
+    "listed_on": null,
+    "extra": {
+      "bills_included": "some",
+      "capacity": null,
+      "allows_permanent_contract": false,
+      "verified": false,
+      "price_is_from": true,
+      "flat_bedrooms": 6
+    },
+    "area": "Dublin 9",
+    "area_priority": 0,
+    "distances_km": {
+      "AWS Ballsbridge": 5.69,
+      "Dogpatch Labs": 3.56
+    },
+    "total_monthly_for_group_eur": 2580.0,
+    "cost_per_person_eur": 860.0,
+    "tier": 3,
+    "within_budget": true,
+    "availability_flags": [
+      "Available only from 25 Feb 2027 (after 01 Jan 2027)"
+    ],
+    "notes": [
+      "Price is per room – 3 rooms needed (assumes same price each)",
+      "Spotahome shows a 'from' price; actual price can depend on dates"
+    ],
+    "score": 24.7,
+    "duplicate_group": null,
+    "duplicate_urls": [],
+    "status": "active",
+    "price_change": null,
+    "is_new": false,
+    "contacted": false,
+    "occupants": 3,
+    "uid": "spotahome:1711473",
+    "tier_label": "Shared accommodation"
+  },
+  {
+    "source": "spotahome",
     "source_id": "445878",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/445878",
     "title": "Room in shared apartment in Dublin",
@@ -3336,7 +3269,7 @@
     "available_from": "2027-04-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3393,7 +3326,7 @@
     "available_from": "2027-01-14",
     "available_to": null,
     "date_found": "2026-12-29T15:50:06+00:00",
-    "date_scraped": "2026-12-31T00:33:37+00:00",
+    "date_scraped": "2026-12-31T15:27:35+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -3446,7 +3379,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3503,7 +3436,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3563,7 +3496,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3623,7 +3556,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3683,7 +3616,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3742,7 +3675,7 @@
     "available_from": "2027-04-30",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3799,7 +3732,7 @@
     "available_from": "2027-02-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3856,7 +3789,7 @@
     "available_from": "2027-01-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3916,7 +3849,7 @@
     "available_from": "2027-02-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3977,7 +3910,7 @@
     "available_from": "2027-01-14",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -4032,7 +3965,7 @@
     "available_from": "2027-04-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4072,8 +4005,8 @@
   },
   {
     "source": "spotahome",
-    "source_id": "988031",
-    "url": "https://www.spotahome.com/dublin/for-rent:rooms/988031",
+    "source_id": "988032",
+    "url": "https://www.spotahome.com/dublin/for-rent:rooms/988032",
     "title": "Room for rent in Ballymun-Whitehall, Dublin",
     "rent_monthly_eur": 850.0,
     "rent_text": "from €850 / month",
@@ -4089,7 +4022,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4120,50 +4053,51 @@
     "score": 15.6,
     "duplicate_group": "21ca9c9fa9",
     "duplicate_urls": [
-      "https://www.spotahome.com/dublin/for-rent:rooms/988032"
+      "https://www.spotahome.com/dublin/for-rent:rooms/988031"
     ],
     "status": "active",
     "price_change": null,
     "is_new": false,
     "contacted": false,
     "occupants": 3,
-    "uid": "spotahome:988031",
+    "uid": "spotahome:988032",
     "tier_label": "Shared accommodation"
   },
   {
     "source": "spotahome",
     "source_id": "200348",
     "url": "https://www.spotahome.com/dublin/for-rent:rooms/200348",
-    "title": "Room in shared apartment for rent, Northside",
+    "title": "Shared room for rent in Northside, Dublin",
     "rent_monthly_eur": 900.0,
     "rent_text": "from €900 / month",
-    "address": "Belmont Park, D05 XK26, Dublin 5 (Northside)",
+    "address": "Belmont Park, D05 XK26, Dublin (Northside)",
     "bedrooms": 3,
     "bathrooms": 2,
     "property_type": "Room in shared property",
-    "description": "This furnished room is in a 3-bedroom shared apartment with an equipped kitchen, terrace, parking, dishwasher, oven and TV. A private washing machine and dryer are available, along with included meal service, periodic cleaning and bed linen. Smoking is permitted, but pets and couples are not allowed. Professionals and students are welcome. This property has been checked by Spotahome.",
+    "description": "This furnished shared room is in a 3-bedroom apartment with an equipped kitchen, balcony or terrace, parking, a dishwasher, oven and TV. A private washing machine and dryer are available. All bills are included, and bed linen is provided. Smoking is allowed, while pets and couples are not allowed. Suitable for professionals and students. This property has been checked by Spotahome.",
     "accommodation": "shared",
-    "latitude": 53.38363,
-    "longitude": -6.16956,
+    "latitude": 53.38359,
+    "longitude": -6.16992,
     "coords_approximate": false,
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
-      "bills_included": "some",
+      "bills_included": "all",
       "capacity": null,
       "allows_permanent_contract": false,
       "verified": true,
       "price_is_from": true,
-      "flat_bedrooms": 3
+      "flat_bedrooms": 3,
+      "bed_in_shared_room": true
     },
     "area": "Dublin 5",
     "area_priority": 0,
     "distances_km": {
-      "AWS Ballsbridge": 7.26,
-      "Dogpatch Labs": 6.59
+      "AWS Ballsbridge": 7.24,
+      "Dogpatch Labs": 6.56
     },
     "total_monthly_for_group_eur": 2700.0,
     "cost_per_person_eur": 900.0,
@@ -4174,9 +4108,10 @@
     ],
     "notes": [
       "Price is per room – 3 rooms needed (assumes same price each)",
+      "This is a bed in a shared bedroom",
       "Spotahome shows a 'from' price; actual price can depend on dates"
     ],
-    "score": 12.4,
+    "score": 12.5,
     "duplicate_group": null,
     "duplicate_urls": [],
     "status": "active",
@@ -4206,7 +4141,7 @@
     "available_from": "2026-12-31",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4261,7 +4196,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T00:32:16+00:00",
+    "date_scraped": "2026-12-31T15:26:17+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
