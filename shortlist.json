@@ -15,10 +15,10 @@
     "latitude": 53.35952,
     "longitude": -6.25658,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-12-11T00:16:54+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -72,10 +72,10 @@
     "latitude": 53.35952,
     "longitude": -6.25658,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-12-11T00:16:54+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -129,10 +129,10 @@
     "latitude": 53.35683,
     "longitude": -6.26693,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -186,10 +186,10 @@
     "latitude": 53.3564,
     "longitude": -6.26852,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -243,10 +243,10 @@
     "latitude": 53.35597,
     "longitude": -6.27314,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -300,10 +300,10 @@
     "latitude": 53.35885,
     "longitude": -6.27302,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -360,7 +360,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
@@ -415,10 +415,10 @@
     "latitude": 53.37477,
     "longitude": -6.26908,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -475,11 +475,11 @@
     "available_from": "2027-01-08",
     "available_to": null,
     "date_found": "2026-11-17T02:28:55+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "12 m²",
-      "availability_text": "Available from 8 January 2027"
+      "availability_text": "Available from 8 January"
     },
     "area": null,
     "area_priority": 0,
@@ -509,12 +509,12 @@
       "https://www.spotahome.com/dublin/for-rent:rooms/609715",
       "https://www.spotahome.com/dublin/for-rent:rooms/608344",
       "https://www.spotahome.com/dublin/for-rent:rooms/597205",
-      "https://www.spotahome.com/dublin/for-rent:rooms/597208",
       "https://www.spotahome.com/dublin/for-rent:rooms/609718",
       "https://www.spotahome.com/dublin/for-rent:rooms/610045",
       "https://www.spotahome.com/dublin/for-rent:rooms/597203",
       "https://www.spotahome.com/dublin/for-rent:rooms/597204",
       "https://www.spotahome.com/dublin/for-rent:rooms/597206",
+      "https://www.spotahome.com/dublin/for-rent:rooms/597208",
       "https://www.spotahome.com/dublin/for-rent:rooms/609714"
     ],
     "status": "active",
@@ -544,7 +544,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -600,10 +600,10 @@
     "latitude": 53.38403,
     "longitude": -6.23068,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -657,10 +657,10 @@
     "latitude": 53.35597,
     "longitude": -6.27314,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -730,7 +730,7 @@
     "available_from": "2027-02-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -787,7 +787,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -849,7 +849,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-27T21:57:41+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -904,7 +904,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -963,7 +963,7 @@
     "available_from": "2027-03-12",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1025,7 +1025,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1077,10 +1077,10 @@
     "latitude": 53.35572,
     "longitude": -6.2742,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1139,10 +1139,10 @@
     "latitude": 53.34044,
     "longitude": -6.26579,
     "coords_approximate": false,
-    "available_from": "2027-01-01",
+    "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1193,10 +1193,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1256,7 +1256,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1314,11 +1314,11 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-12-29T15:50:06+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
-      "availability_text": "Available from 29 March 2027"
+      "availability_text": "Available from 29 March"
     },
     "area": null,
     "area_priority": 0,
@@ -1372,7 +1372,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1428,7 +1428,7 @@
     "available_from": "2027-02-10",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1491,7 +1491,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1547,7 +1547,7 @@
     "available_from": "2027-01-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1607,11 +1607,11 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
-      "availability_text": "Available from 15 January 2027"
+      "availability_text": "Available from 15 January"
     },
     "area": null,
     "area_priority": 0,
@@ -1661,7 +1661,7 @@
     "available_from": "2027-01-15",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1721,11 +1721,11 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "18 m²",
-      "availability_text": "Available from 4 January 2027",
+      "availability_text": "Available from 4 January",
       "minimum_stay": "3 months"
     },
     "area": null,
@@ -1775,7 +1775,7 @@
     "available_from": "2027-02-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1831,7 +1831,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -1890,7 +1890,7 @@
     "available_from": "2027-03-08",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -1952,7 +1952,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-12-15T03:45:00+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "14 m²",
@@ -2008,7 +2008,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2044,8 +2044,8 @@
       "https://www.spotahome.com/dublin/for-rent:rooms/394336",
       "https://www.spotahome.com/dublin/for-rent:rooms/227639",
       "https://www.spotahome.com/dublin/for-rent:rooms/227636",
-      "https://www.spotahome.com/dublin/for-rent:rooms/392302",
       "https://www.spotahome.com/dublin/for-rent:rooms/392301",
+      "https://www.spotahome.com/dublin/for-rent:rooms/392302",
       "https://housinganywhere.com/room/ut735190/ie/Dublin/the-rise?page=4"
     ],
     "status": "active",
@@ -2075,7 +2075,7 @@
     "available_from": "2027-01-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2129,7 +2129,7 @@
     "available_from": "2027-01-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2189,7 +2189,7 @@
     "available_from": "2027-03-03",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2246,11 +2246,11 @@
     "available_from": "2027-01-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
-      "availability_text": "Available from 29 January 2027"
+      "availability_text": "Available from 29 January"
     },
     "area": null,
     "area_priority": 0,
@@ -2304,7 +2304,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2363,7 +2363,7 @@
     "available_from": "2027-03-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2419,10 +2419,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2479,10 +2479,10 @@
     "latitude": 53.37928,
     "longitude": -6.26269,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2537,11 +2537,11 @@
     "available_from": "2027-01-06",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "100 m²",
-      "availability_text": "Available from 6 January 2027"
+      "availability_text": "Available from 6 January"
     },
     "area": null,
     "area_priority": 0,
@@ -2584,10 +2584,10 @@
     "latitude": 53.40034,
     "longitude": -6.27575,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2641,10 +2641,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -2701,7 +2701,7 @@
     "available_from": "2027-04-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2758,7 +2758,7 @@
     "available_from": "2027-03-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2812,10 +2812,10 @@
     "latitude": 53.38282,
     "longitude": -6.28803,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2873,7 +2873,7 @@
     "available_from": null,
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "15 m²",
@@ -2928,7 +2928,7 @@
     "available_from": "2027-04-05",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -2982,10 +2982,10 @@
     "latitude": 53.33223,
     "longitude": -6.32482,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3039,7 +3039,7 @@
     "available_from": "2027-03-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3098,7 +3098,7 @@
     "available_from": "2027-03-29",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -3155,7 +3155,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3211,7 +3211,7 @@
     "available_from": "2027-02-25",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3268,7 +3268,7 @@
     "available_from": "2027-04-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3325,11 +3325,11 @@
     "available_from": "2027-01-14",
     "available_to": null,
     "date_found": "2026-12-29T15:50:06+00:00",
-    "date_scraped": "2026-12-31T20:36:37+00:00",
+    "date_scraped": "2027-01-01T00:37:43+00:00",
     "listed_on": null,
     "extra": {
       "size": "10 m²",
-      "availability_text": "Available from 14 January 2027"
+      "availability_text": "Available from 14 January"
     },
     "area": null,
     "area_priority": 0,
@@ -3375,10 +3375,10 @@
     "latitude": 53.38941,
     "longitude": -6.24833,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-20T16:12:59+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3435,7 +3435,7 @@
     "available_from": "2027-03-02",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3495,7 +3495,7 @@
     "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3555,7 +3555,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3615,7 +3615,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3674,7 +3674,7 @@
     "available_from": "2027-04-30",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3731,7 +3731,7 @@
     "available_from": "2027-02-04",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3788,7 +3788,7 @@
     "available_from": "2027-01-22",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -3848,7 +3848,7 @@
     "available_from": "2027-02-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -3909,7 +3909,7 @@
     "available_from": "2027-01-14",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "none",
@@ -3964,7 +3964,7 @@
     "available_from": "2027-04-17",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4021,7 +4021,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4081,7 +4081,7 @@
     "available_from": "2027-04-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "all",
@@ -4137,10 +4137,10 @@
     "latitude": 53.37778,
     "longitude": -6.31973,
     "coords_approximate": false,
-    "available_from": "2026-12-31",
+    "available_from": "2027-01-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
@@ -4195,7 +4195,7 @@
     "available_from": "2027-05-01",
     "available_to": null,
     "date_found": "2026-11-16T14:07:04+00:00",
-    "date_scraped": "2026-12-31T20:35:22+00:00",
+    "date_scraped": "2027-01-01T00:36:20+00:00",
     "listed_on": null,
     "extra": {
       "bills_included": "some",
